@@ -1,7 +1,5 @@
 # 원문 및 작업 자료
 
-확보한 논문 원문과 참고 자료를 이 폴더에 보관합니다. 문헌을 분석할 때는 저장소의 `.agents/skills/literature-evidence/SKILL.md`를 따르고, 문헌별 요약과 인용 근거는 `docs/literature/notes/`에 별도로 작성합니다.
+이 폴더에는 저장소에 이미 추가된 제안서와 참고 자료가 있다. 새 세션에서 문헌 원문과 공식 Word 양식을 찾을 때는 [저장소 작업 지침](../AGENTS.md)의 OneDrive 경로를 사용한다. 논문 원문은 `references/`, TIIS 양식은 `TIIS official/`에 있다.
 
-교수 강의자료는 기술 흐름을 이해하고 원출처를 찾는 데 활용하며, 논문의 참고문헌으로 직접 인용하지 않습니다. 출판본과 프리프린트를 구분해 주세요.
-
-GitHub에 파일을 올리기 전에는 저장소 공개 범위와 각 자료의 공유 권한을 확인해 주세요.
+문헌 검토는 [literature-evidence](../.agents/skills/literature-evidence/SKILL.md)를 따르고, 확보·검증 상태 및 인용번호는 [통합 문헌 목록](../docs/manuscript/reference-inventory.md)에서 확인한다.

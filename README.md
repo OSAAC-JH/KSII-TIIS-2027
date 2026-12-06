@@ -1,38 +1,29 @@
 # KSII-TIIS-2027
 
-This repository contains working files for a survey proposal to **KSII Transactions on Internet and Information Systems (TIIS)**.
+This repository contains the working manuscript for **KSII Transactions on Internet and Information Systems (TIIS)**.
 
 > **Internet-Connected Generative AI for Human Making in Craft: A Critical Review of In-Process Feedback and Learning**
 > JooHyun Lee (Yonsei University) and Junheon Lee (KB Securities)
 
-The proposal is a follow-up to our previous TIIS survey, *Generative AI Features and Limitations in Support of Inclusive XR Immersive Learning Environments for Aging and Creative Community Applications* (TIIS-S1-2025-Nov-1354.R1; vol. 20, no. 4, 2026; [doi:10.3837/tiis.2026.04.027](http://doi.org/10.3837/tiis.2026.04.027)). It takes the earlier survey's questions on multimodal alignment, feedback reliability, and learning evaluation and applies them to physical craft making.
+The manuscript builds on the authors’ previous TIIS survey of generative AI and immersive learning. It applies related questions about feedback and learning to physical craft. [Previous TIIS survey](https://doi.org/10.3837/tiis.2026.04.027)
 
-## Research Questions
+## Start or resume manuscript work
 
-- **RQ1. Observation and representation.** How does AI observe and represent making actions, material states, and maker intent?
-- **RQ2. Feedback and judgment.** What supports AI advice, and how does the maker decide to change, preserve, or extend a variation?
-- **RQ3. Performance and learning.** What changes in independent understanding, judgment, or skill do studies test after AI support?
+Work on `claude/vibrant-hawking-l3nb7h`. Read the [repository instructions](AGENTS.md) first. They identify the current writing workflow, local OneDrive materials, and rules for evidence, citations, figures, and GitHub updates.
 
-## Repository Layout
+| Document | What it governs |
+|---|---|
+| [Session handoff](docs/manuscript/handoff.md) | Copyable prompt, current progress, and next task |
+| [TIIS Word template guide](docs/manuscript/tiis-template-notes.md) | Submission layout, citation formatting, and items to verify with TIIS |
+| [Submission outline](docs/manuscript/submission-outline.md) | Scope, research questions, and intended section structure |
+| [Section 1](docs/manuscript/introduction-draft.md) and [Section 2](docs/manuscript/background-and-scope-draft.md) | Current English drafts and numbered references |
+| [Reference inventory](docs/manuscript/reference-inventory.md) | Reference IDs, citation numbers, source access, and inclusion decisions |
+| [Literature evidence skill](.agents/skills/literature-evidence/SKILL.md) | How to verify a claim and record it in `docs/literature/notes/` |
 
-```
-proposal/
-  TIIS_Craft_GenAI_Proposal_Draft.docx    Proposal draft in the TIIS Word template
-  TIIS_Craft_GenAI_Proposal_Slides.html   Proposal slides
-docs/
-  email/editing-staff-review-request.md   Review request email to the Editing Staff (English and Korean)
-figures/
-  fig1_analytical_frame.png               Fig. 1: analytical frame (RQ1-RQ3)
-data/
-  seed_dois.txt                           DOIs of the 30 seed studies (R01-R30)
-  crossref_check.json                     Bibliographic metadata of the seed studies
-```
+## Research questions
 
-## Open Items
+- **RQ1. Observation and representation.** What information about makers' actions, material states, and intentions do the systems capture, retrieve, or infer?
+- **RQ2. Feedback and judgment.** What evidence supports their advice, and how are decisions to correct, preserve, or extend a variation distributed between the system and the maker?
+- **RQ3. Performance and learning.** What evidence is available for performance with assistance and for independent understanding, judgment, retention, or transfer?
 
-- The draft marks open items as `[TBD]`:
-  - author order and corresponding author
-  - funding
-  - search period and query strings
-  - final corpus size
-- Four references still need final volume or page data: R09, R10, R23, and R29 (page numbers).
+The [Section 2 figure](docs/manuscript/figures/craft-feedback-framework.svg) is the manuscript’s Fig. 1. The older diagram in `figures/` and documents in `proposal/` belong to the proposal. `data/` contains the seed DOI list and saved Crossref metadata. The manuscript’s source and citation status is maintained in the reference inventory.
