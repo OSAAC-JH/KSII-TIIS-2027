@@ -2,7 +2,7 @@
 
 ## 목표와 맥락
 
-기존 제안서에서 TIIS 투고를 목표로 하는 서베이 논문으로 발전시킨다. 최신 제공 초고는 `references/TIIS_Craft_GenAI_Proposal_Draft_v3.docx`이다. 기존 초고의 30건과 달리 v3에는 31건의 참고문헌이 있다. 목록은 `docs/manuscript/reference-inventory.md`, 교수 추천 12건의 분류는 `docs/manuscript/professor-recommendations.md`, 잠정 목차는 `docs/manuscript/submission-outline.md`에 있다.
+기존 제안서에서 TIIS 투고를 목표로 하는 서베이 논문으로 발전시킨다. 최신 제공 초고는 `references/TIIS_Craft_GenAI_Proposal_Draft_v3.docx`이다. 기존 초고의 30건과 달리 v3에는 31건의 참고문헌이 있다. 서지정보와 교수 추천 12건을 포함하는 유일한 문헌 등록부는 `docs/manuscript/reference-inventory.md`, 잠정 목차는 `docs/manuscript/submission-outline.md`에 있다.
 
 ## 저자 지시 및 교수 의견
 

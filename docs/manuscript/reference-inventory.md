@@ -1,4 +1,4 @@
-# 참고문헌 작업 목록 — v3 기준
+# 통합 문헌 목록
 
 출처: `references/TIIS_Craft_GenAI_Proposal_Draft_v3.docx`의 참고문헌 31건. 원문을 확보한 목록이 아니며 최종 인용·채택 여부는 미확정이다. 제안서 인용 번호와 시드 식별자 Rxx는 다르다. DOI는 저장된 메타데이터 및 v3 링크에서 가져왔고 독립 검증되지 않았다.
 
@@ -38,9 +38,33 @@
 30. **[R26]** R. Sigrist, G. Rauter, R. Riener, and P. Wolf, “Augmented Visual, Auditory, Haptic, and Multimodal Feedback in Motor Learning: A Review,” Psychon. Bull. Rev., vol. 20, no. 1, pp. 21-53, 2013. DOI: https://doi.org/10.3758/s13423-012-0333-8
 31. **[V31]** W. Kang, H.-S. Lee, and J.-H. Hong, “AI-assisted design communication in ceramic-crafts education: Investigating image generation tools for concept representation and pedagogical practice,” Computers & Education, vol. 239, Art. no. 105419, Dec. 2025. DOI: https://doi.org/10.1016/j.compedu.2025.105419
 
-## 교수 추천 문헌과 기술 배경
+## 교수 추천 문헌: 분류·활용 및 확인할 사항
 
-추천 12건 및 기존 문헌과의 중복·활용 위치·검증 상태는 [교수 추천 문헌 검토](professor-recommendations.md)를 참조한다. 추천 1–3은 v3의 [1], [2], [8]과 각각 동일한 제목이다. 추천 내용은 원문 검증 전까지 후보이다.
+추천 출처: `references/261129 additional references.txt`. 이 문서가 서지정보·추천 여부·확보 및 검증 상태를 관리하는 기준이다. A1–A3은 위 v3 항목의 식별자만 참조하며 중복 항목이 아니다. A4–A6, B7–B12는 신규 후보로 서지정보와 내용은 원문 확인 전이다. 활용 위치는 잠정적이다.
+
+| 번호 | 추천 문헌 / 링크 | v3 대조 | 잠정 활용 | 원문 확보 후 확인할 핵심 |
+|---|---|---|---|---|
+| A1 | **R01** | 기존 [1] / R01 | Introduction, RQ1·RQ2, 지원 중 수행 | 관측한 상태·피드백의 근거·대상 및 평가 조건; 유지·전이 여부. `references`에는 원문 없음. |
+| A2 | **R02** | 기존 [2] / R02 | RQ1·RQ2, 전문가 기록과 현재 상태 구분 | 검색 대상·입력 모달리티·평가 데이터 및 실제 학습자 상태 측정 여부. |
+| A3 | **R05** | 기존 [8] / R05 | RQ1 및 비교: 지식 표현·시뮬레이션 | 시스템과 학습 평가의 범위; 비생성형·가상 사례를 실제 GenAI 또는 물리 공예와 구별. |
+| A4 | *TD-GAE: A Multimodal Large Language Model Framework for Adaptive and Explainable Guided Art Learning* (2026), [추천 DOI](https://doi.org/10.1007/s44443-026-01270-9) | 신규 후보 | RQ1·RQ2, 예술교육 비교 | DOI·제목·저자, 실제 평가 설계, 학습자 주체성의 측정, 공예와의 차이. |
+| A5 | *Is Hands-on Learning Still Necessary in the Age of AI? A Thematic Review* (2026), [추천 DOI](https://doi.org/10.3389/fpsyg.2026.1897168) | 신규 후보 | Discussion: 신체화·인지적 활동 및 인간의 역할 | 서지정보·리뷰의 근거와 범위; 개념적 종합을 학습 효과의 실증으로 해석하지 않기. |
+| A6 | *Enhancing Craftsmanship: Evaluation of AR-Assisted Learning of Work Steps in Woodworking* (2025), [추천 DOI](https://doi.org/10.1007/s10606-025-09532-2) | 신규 후보 | RQ3, 비GenAI AR 비교 | 비교군, 평가 조건, 독립 수행·유지·전이 여부. |
+
+## B. 기술 배경과 향후 연구 방향
+
+이 자료들은 공예교육 효과를 입증하는 핵심 실증 문헌과 분리한다. 아래 설명은 추천서의 기술 분류에 따른 **활용 가설**이다.
+
+| 번호 | 추천 문헌 | 잠정 활용 | 검증할 경계 |
+|---|---|---|---|
+| B7 | *Large Action Models: From Inception to Implementation*, [arXiv](https://arxiv.org/abs/2412.10047) | 행동 계획·실행 관련 배경 | 출판 상태와 행동 모델 정의; 공예 학습 효과로 확대 금지. |
+| B8 | *Agentic Reasoning for Large Language Models*, [arXiv](https://arxiv.org/abs/2601.12538) | 계획, 도구, 피드백의 기술적 분류 | 버전과 검증 수준; 자율성·안전 및 사용자 통제. |
+| B9 | *RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control*, [학회 PDF](https://proceedings.mlr.press/v229/zitkovich23a/zitkovich23a.pdf) | 비전·언어·행동 연결의 배경 | 로봇 작업과 인간 교육을 구분; 실제 데이터·실험 범위 확인. |
+| B10 | *3D-VLA: A 3D Vision-Language-Action Generative World Model*, [학회 페이지](https://proceedings.mlr.press/v235/zhen24a.html) | 공간·행동 예측의 가능성과 한계 | 세계모델의 정의·실험 환경; 재료의 실제 물성 이해나 교육 효과로 일반화 금지. |
+| B11 | *Thinking in Space: How Multimodal Large Language Models See, Remember, and Recall Spaces*, [학회 페이지](https://openaccess.thecvf.com/content/CVPR2025/html/Yang_Thinking_in_Space_How_Multimodal_Large_Language_Models_See_Remember_CVPR_2025_paper.html) | 공간 관계 추론의 평가·한계 | 벤치마크 조건과 실제 공예 공간으로의 일반화 가능성. |
+| B12 | *Toward Large Reasoning Models: A Survey of Reinforced Reasoning with Large Language Models*, [추천 전문](https://pmc.ncbi.nlm.nih.gov/articles/PMC12546433/) | 추론 기술 배경 | 링크의 논문 식별·출판 상태 및 실제 능력 검증. |
+
+
 
 ## 추가 배경 교재
 
@@ -53,3 +77,9 @@
 - v3 문헌의 개별 원문은 이 저장소에 아직 없음. 논문별 접근 가능성, 출판 상태, 인용 주장과 쪽수 확인이 필요하다.
 - 교수 추천의 URL·서술은 추천 문서에서 옮긴 것으로 논문 원문 확인을 뜻하지 않는다. 외부 Crossref, arXiv, MDPI, PMC 접근 시 403이 발생했다.
 - 교재·강의자료의 PDF는 확보했다. 전체 독파는 하지 않았으며 관련 부분만 검토했다.
+
+## 관리 및 확보 절차
+
+- 추천 A1–A5부터 확보하고 제목·DOI·버전과 추천 내용을 대조한다. 출판본과 프리프린트를 구분하고 원문 확인 여부를 갱신한다.
+- 본 목록을 유일한 문헌 등록부로 사용한다. 신규 문헌, 서지 수정, 추천·확보·검증 상태는 이 문서에만 기록한다. 연구별 근거는 `docs/literature/notes/`에 기록하고 안정적인 ID로 이 목록에 연결한다.
+- 강의자료 자체는 참고문헌으로 인용하지 않는다. 각 주장에 적합한 출판 원문을 확인한다.
