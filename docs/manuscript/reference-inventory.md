@@ -1,22 +1,22 @@
-# 참고문헌 작업 목록 — 임시 기준
+# 참고문헌 작업 목록 — v3 기준
 
-> 현재 저장소의 이전 제안서에서 추출한 목록이다. 사용자가 지정한 draft_v3, 교수 추가 목록 및 강의자료는 아직 확보하지 못했다. 이것은 제출용 확정 목록이나 v3의 목록이 아니다. 원문과 서지정보의 독립 확인은 아직 수행하지 않았다.
+출처: `references/TIIS_Craft_GenAI_Proposal_Draft_v3.docx`의 참고문헌 31건. 원문을 확보한 목록이 아니며 최종 인용·채택 여부는 미확정이다. 제안서 인용 번호와 시드 식별자 Rxx는 다르다. DOI는 저장된 메타데이터 및 v3 링크에서 가져왔고 독립 검증되지 않았다.
 
-대괄호 번호는 이전 제안서의 순서이며 `Rxx`는 `data/seed_dois.txt`의 식별자다. 양자는 다르므로 최종 원고에서 재번호를 매긴다. DOI는 저장소의 기존 메타데이터에서 가져왔으며 원문 확인을 뜻하지 않는다. R12는 저장된 메타데이터에 제목이 없어 일치 여부를 재확인해야 한다.
+이전 30건 대비 v3의 [31]이 추가되었다. v3 [6]은 2161–2190쪽, [11]은 2026년으로 표시되어 이전 제안서와 다르므로 출판본에서 검증한다. R12는 기존 Crossref 저장본의 제목이 비어 있어 DOI–제목 대조가 필요하다.
 
-## 이전 제안서에 수록된 문헌
+## v3 참고문헌
 
 1. **[R01]** H. Ji, P. Hu, and D. EL-Zanfaly, “Reshaping Craft Learning: Insights from Designing an AI-Augmented MR System for Wheel-Throwing,” in Proc. of the 2025 ACM Designing Interactive Systems Conference (DIS ’25), Madeira, Portugal, pp. 2549-2573, 2025. DOI: https://doi.org/10.1145/3715336.3735844
 2. **[R02]** T. Akbas, A. Glushkova, and S. Manitsaris, “Cross-Modal Retrieval-Augmented Generation for Craft Gestures Learning: Enabling Dialogue with Multimodal Pedagogical Contents,” in Proc. of the 10th Int. Conf. on Movement and Computing (MOCO ’26), Montpellier, France, pp. 1-5, 2026. DOI: https://doi.org/10.1145/3802842.3802892
 3. **[R08]** S. Fışgın Korkmaz, “Ceramic Design and the Role of Generative AI: A Practice-Based Exploration,” Arts, vol. 15, no. 11, Art. no. 252, Oct. 2026. DOI: https://doi.org/10.3390/arts15110252
 4. **[R09]** H. Xu, J. Li, N. Hou, X. Ding, and G. Liu, “Result-Oriented Generation Meets Process-Oriented Creation: Understanding the Tension Between Generative AI and Craft Practice,” Int. J. Hum.–Comput. Interact., pp. 1-24, Sep. 2026 (published online). DOI: https://doi.org/10.1080/10447318.2026.2732483
 5. **[R03]** X. Zabulis, N. Partarakis, V. Manikaki, I. Demeridou, A. Dubois, I. Moreno, V. Bartalesi, N. Pratelli, C. Meghini, S. Manitsaris, and G. Senteri, “A Digitally Enhanced Ethnography for Craft Action and Process Understanding,” Applied Sciences, vol. 15, no. 10, Art. no. 5408, May 2025. DOI: https://doi.org/10.3390/app15105408
-6. **[R29]** J. H. Lee and J. Lee, “Generative AI Features and Limitations in Support of Inclusive XR Immersive Learning Environments for Aging and Creative Community Applications,” KSII Transactions on Internet and Information Systems, vol. 20, no. 4, pp. [TBD], Apr. 2026. DOI: https://doi.org/10.3837/tiis.2026.04.027
+6. **[R29]** J. H. Lee and J. Lee, “Generative AI Features and Limitations in Support of Inclusive XR Immersive Learning Environments for Aging and Creative Community Applications,” KSII Transactions on Internet and Information Systems, vol. 20, no. 4, pp. 2161-2190, Apr. 2026. DOI: https://doi.org/10.3837/tiis.2026.04.027
 7. **[R30]** J. H. Lee and H.-K. Lee, “A Study on the Strategic Collaboration System between Craftspeople and Enterprises for Sustainable Development in the Center of Creative Metropolitan City,” Archives of Design Research, vol. 35, no. 4, pp. 73-89, Nov. 2022. DOI: https://doi.org/10.15187/adr.2022.11.35.4.73
 8. **[R05]** N. Partarakis, P. Koutlemanis, I. Demeridou, D. Zourarakis, A. Makris, A. Roussos, and X. Zabulis, “Externalizing Tacit Craft Knowledge Through Semantic Graphs and Real-Time VR Simulation,” Electronics, vol. 15, no. 6, Art. no. 1294, Mar. 2026. DOI: https://doi.org/10.3390/electronics15061294
 9. **[R12]** S. Ahn, “Generative Restoration of Traditional Ceramics,” International Journal of Asia Digital Art and Design Association, vol. 29, no. 2, pp. 45-52, 2025. DOI: https://doi.org/10.20668/adada.29.2_45 **[제목–DOI 대조 필요]**
 10. **[R23]** H. Park and S. Kim, “Development of an LLM-Based Multi-Agent System for Sewing Sequence Planning,” Clothing and Textiles Research Journal, Sep. 2026 (OnlineFirst). DOI: https://doi.org/10.1177/0887302X261487373
-11. **[R14]** H.-C. Lin, “A Generative AI-Supported Flipped Classroom Model for Personalized Skill Training in Engineering Woodworking Education,” in Innovative Technologies and Learning (ICITL 2025), Lecture Notes in Computer Science, vol. 15914, Cham, Switzerland: Springer, pp. 366-376, 2025. DOI: https://doi.org/10.1007/978-3-031-98197-5_39
+11. **[R14]** H.-C. Lin, “A Generative AI-Supported Flipped Classroom Model for Personalized Skill Training in Engineering Woodworking Education,” in Innovative Technologies and Learning (ICITL 2025), Lecture Notes in Computer Science, vol. 15914, Cham, Switzerland: Springer, pp. 366-376, 2026. DOI: https://doi.org/10.1007/978-3-031-98197-5_39
 12. **[R15]** H. Vartiainen and M. Tedre, “Using Artificial Intelligence in Craft Education: Crafting with Text-to-Image Generative Models,” Digital Creativity, vol. 34, no. 1, pp. 1-21, 2023. DOI: https://doi.org/10.1080/14626268.2023.2174557
 13. **[R16]** D. Jung and S. Suh, “Enhancing Soft Skills through Generative AI in Sustainable Fashion Textile Design Education,” Sustainability, vol. 16, no. 16, Art. no. 6973, Aug. 2024. DOI: https://doi.org/10.3390/su16166973
 14. **[R27]** N. C. Soderstrom and R. A. Bjork, “Learning Versus Performance: An Integrative Review,” Perspect. Psychol. Sci., vol. 10, no. 2, pp. 176-199, Mar. 2015. DOI: https://doi.org/10.1177/1745691615569000
@@ -36,11 +36,20 @@
 28. **[R22]** R. Dias and K. Karim, “Translation of User Crochet Patterns to CrochetPARADE Syntax Using Large Language Models,” Proc. AAAI Symp. Ser., vol. 6, no. 1, pp. 200-208, Aug. 2025. DOI: https://doi.org/10.1609/aaaiss.v6i1.36054
 29. **[R25]** K. Pu, T. Zhang, N. Sendhilnathan, S. Freitag, R. Sodhi, and T. R. Jonker, “ProMemAssist: Exploring Timely Proactive Assistance Through Working Memory Modeling in Multi-Modal Wearable Devices,” in Proc. of the 38th Annual ACM Symp. on User Interface Software and Technology (UIST ’25), Busan, Republic of Korea, pp. 1-19, 2025. DOI: https://doi.org/10.1145/3746059.3747770
 30. **[R26]** R. Sigrist, G. Rauter, R. Riener, and P. Wolf, “Augmented Visual, Auditory, Haptic, and Multimodal Feedback in Motor Learning: A Review,” Psychon. Bull. Rev., vol. 20, no. 1, pp. 21-53, 2013. DOI: https://doi.org/10.3758/s13423-012-0333-8
+31. **[V31]** W. Kang, H.-S. Lee, and J.-H. Hong, “AI-assisted design communication in ceramic-crafts education: Investigating image generation tools for concept representation and pedagogical practice,” Computers & Education, vol. 239, Art. no. 105419, Dec. 2025. DOI: https://doi.org/10.1016/j.compedu.2025.105419
 
-## 추가 문헌 및 변경 사항
+## 교수 추천 문헌과 기술 배경
 
-- **대기:** `TIIS_Craft_GenAI_Proposal_Draft_v3.docx` 참고문헌 추출 및 기존 목록과 비교.
-- **대기:** `261129 additional references.txt` 전체 항목 추출, 중복 식별 및 확보 우선순위 부여.
-- **대기:** `20261129 (정종문 연세대학교) Advanced AI Technologies.pdf`에서 기술 발전 흐름과 원출처 후보 확인. 강의자료는 참고문헌으로 인용하지 않는다.
-- 개별 논문의 확보, 원문 검토, 주장별 근거 및 최종 인용 여부는 모두 미확인. 원문 확보 후 `.agents/skills/literature-evidence/SKILL.md`에 따라 노트를 작성한다.
-- 기존 제안서가 명시한 권·쪽수 등 미해결 서지사항을 재검증한다. 출판본과 프리프린트를 구분한다.
+추천 12건 및 기존 문헌과의 중복·활용 위치·검증 상태는 [교수 추천 문헌 검토](professor-recommendations.md)를 참조한다. 추천 1–3은 v3의 [1], [2], [8]과 각각 동일한 제목이다. 추천 내용은 원문 검증 전까지 후보이다.
+
+## 추가 배경 교재
+
+- Jong-Moon Chung, *Emerging Metaverse XR and Video Multimedia Technologies: Modern Streaming and Multimedia Systems and Applications*, Apress, 2023. DOI: https://doi.org/10.1007/978-1-4842-8928-0. 책 판권면 기준; 파일명의 2022와 다름.
+- Jong-Moon Chung, *Emerging Secure Networks, Blockchains and Smart Contract Technologies*, Springer Nature Switzerland, 2024. DOI: https://doi.org/10.1007/978-3-031-65866-2. 책 판권면 기준.
+- 강의자료는 인용 대상이 아니라 출처 탐색을 위한 내부 자료로 사용한다.
+
+## 검증 및 확보 상태
+
+- v3 문헌의 개별 원문은 이 저장소에 아직 없음. 논문별 접근 가능성, 출판 상태, 인용 주장과 쪽수 확인이 필요하다.
+- 교수 추천의 URL·서술은 추천 문서에서 옮긴 것으로 논문 원문 확인을 뜻하지 않는다. 외부 Crossref, arXiv, MDPI, PMC 접근 시 403이 발생했다.
+- 교재·강의자료의 PDF는 확보했다. 전체 독파는 하지 않았으며 관련 부분만 검토했다.
