@@ -9,6 +9,7 @@
 - 저자가 `references/`에 원문을 저장할 예정. 원문별 표준 요약과 인용 근거는 `.agents/skills/literature-evidence/SKILL.md`를 따른다.
 - 정종문 교수의 제안: Introduction에서 AI 기술의 발전을 약 1~1.5문단으로 간결히 설명한 뒤, 왜 현재의 연구 주제로 확장했는지 연결한다.
 - 교수의 강의자료는 흐름 파악 및 원출처 발견에만 사용한다. 강의자료 자체는 참고문헌으로 인용하지 않는다. 확인한 원논문 또는 적절한 출판 자료를 인용한다.
+- 저자가 교수의 두 교재 `Emerging Secure Networks, Blockchains and Smart Contract Technologies` (2024)와 `Emerging Metaverse XR and Video Multimedia Technologies` (2022)의 Introduction 활용을 제안했다. 각 책의 저자·편집자·출판정보와 관련 페이지 및 본 연구와의 관련성을 확인한 뒤 적합한 배경 주장에만 인용한다. 강의자료와 교재를 혼동하지 않는다. 현재 파일 내용 미확인.
 - 교수의 추가 추천 목록을 우선 대조하고 가능한 원문을 확보한다. 확보 여부와 출판본/프리프린트를 구분한다.
 
 ## 아직 필요한 사용자 자료
@@ -18,6 +19,7 @@
 1. `TIIS_Craft_GenAI_Proposal_Draft_v3.docx` — 최신 본문과 참고문헌 추출.
 2. `261129 additional references.txt` — 교수 추천 문헌 전부 수집 및 기존 목록과 중복 대조.
 3. `20261129 (정종문 연세대학교) Advanced AI Technologies.pdf` — 기술 발전의 흐름과 인용된 원출처 식별.
+4. 위 두 교재 PDF — 서지정보 및 Introduction에 활용할 정확한 근거 확인.
 
 ## 다음 작업
 
