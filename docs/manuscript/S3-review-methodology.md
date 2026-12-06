@@ -2,7 +2,7 @@
 
 ## 3.1 Review Design and Evidence Roles
 
-We conduct a structured narrative review rather than a meta-analysis. The candidate studies identified so far differ in craft, material, system function, and evaluation design, and they share no common outcome measure. We therefore compare studies through the framework in Section 2 and report the synthesis using selected items from the Synthesis Without Meta-analysis (SWiM) guideline of Campbell et al. [11].
+We conduct a structured narrative review rather than a meta-analysis. The candidate studies differ in craft, material, system function, and evaluation design, and they share no common outcome measure. We therefore compare studies through the framework in Section 2 and report the synthesis using selected items from the Synthesis Without Meta-analysis (SWiM) guideline of Campbell et al. [11].
 
 Sources enter the review in one of three roles, defined in **Table 1**: core studies, adjacent studies, and conceptual or methodological sources. Only core studies count as evidence about GenAI in physical craft. We assign each source to one role during screening and report the assignment with the study characteristics.
 
@@ -16,13 +16,13 @@ Sources enter the review in one of three roles, defined in **Table 1**: core stu
 
 ## 3.2 Identification of Sources
 
-The review began with the references in the project proposal and additional candidates recommended by faculty or identified in the SIGraDi 2026 program. The repository contains 30 distinct seed DOIs, each with a saved Crossref lookup. The lookup returned matching records for 29 seeds. For the remaining seed, it returned a 404 response, and a later check against the publisher's record and the local PDF confirmed the title, authors, and DOI. A reference inventory tracks the bibliographic identity, full-text access, and evidence-check status of each candidate. These records cover the identification and acquisition of candidates; we have not yet documented database search dates, executed queries, or record counts.
+The review started from a seed set of 30 publications identified while planning the review, supplemented by studies recommended by domain experts and papers presented at SIGraDi 2026. We checked the bibliographic record of each seed against Crossref and, where Crossref returned no match, against the publisher's record and the full text. For every candidate, we track bibliographic identity, full-text access, and whether each cited claim has been checked against the source.
 
 We plan to search ACM Digital Library, IEEE Xplore, Scopus, and Web of Science and to trace citations from relevant studies and reviews. The planned search combines terms for craft tasks, such as pottery, glassblowing, woodworking, and weaving, with terms for GenAI and for feedback, learning, making, or fabrication. For each database, we will record the execution date, search string, filters, date limit, and number of records returned. We will also record the source of each record identified through citation tracing and any database we could not access.
 
 ## 3.3 Screening and Eligibility
 
-We will remove duplicate records, screen titles and abstracts, and assess potentially eligible reports in full text. We will record counts at each stage and the reason for each full-text exclusion. We will list a report whose full text we cannot obtain as awaiting retrieval, not as excluded; two seed reports currently fall in this category. A flow diagram will report the counts once screening is complete.
+We will remove duplicate records, screen titles and abstracts, and assess potentially eligible reports in full text. We will record counts at each stage and the reason for each full-text exclusion. We will list a report whose full text we cannot obtain as awaiting retrieval, not as excluded. A flow diagram will report the counts once screening is complete.
 
 A core study must meet the condition in Table 1. A physical craft task involves a maker shaping, assembling, or finishing material through skilled action. Digitally controlled fabrication falls within this scope when the maker interprets material behavior and makes decisions that affect the work. Eligible GenAI uses span craft practice and education, including design before fabrication.
 
@@ -36,7 +36,7 @@ The extraction fields follow the three groups in Fig. 1. For information sources
 
 For guidance and judgment (RQ2), we will record who or what provides feedback, its timing and basis, and who decides whether to act on it. We will also record whether the maker accepts, rejects, corrects, preserves, or extends a variation when the study documents that choice.
 
-For evaluation (RQ3), we will record the unit of analysis, sample, comparison condition, metric and denominator, support available during assessment, and the timing and setting of the task. Entries will use *unreported*, *not assessed*, or *not applicable* according to the evidence for each field. The proposal calls for two reviewers to pilot the codebook on six seed cases and reconcile differences before applying it to the full set. We have not yet documented the pilot procedure or its results.
+For evaluation (RQ3), we will record the unit of analysis, sample, comparison condition, metric and denominator, support available during assessment, and the timing and setting of the task. Entries will use *unreported*, *not assessed*, or *not applicable* according to the evidence for each field. Two reviewers will pilot the codebook on six seed studies and reconcile differences before applying it to the full set.
 
 ## 3.5 Cross-Study Synthesis
 

@@ -12,7 +12,7 @@
 - 2026-12-07 `sciwrite-prose`로 Section 2·3의 구조와 문장을 검토해 반영했다(문단 분리, 능동태, 용어를 guidance로 통일, 원고 본문의 내부 ID R12 제거). 같은 날 절별 파일명을 `S1-introduction.md`, `S2-analytical-framework.md`, `S3-review-methodology.md`로 바꿨다.
 - 원고 인용은 Introduction의 [1]–[10]과 Section 3의 SWiM 지침 [11]이다. Section 2는 신규 문헌 없이 [6], [7], [9], [10]을 재인용한다. Section 2에 신규 문헌을 넣으면 [11]보다 먼저 등장하므로 [11] 이후 번호를 함께 갱신해야 한다. R03, R06, Hou, R05는 근거 노트와 함께 [통합 문헌 목록](reference-inventory.md)에 있다. 다음 신규 인용은 [12]부터 원고의 첫 등장 순서로 배정한다.
 - Section 2의 [Fig. 1 HTML](figures/craft-feedback-framework.html)과 [삽입용 SVG](figures/craft-feedback-framework.svg)는 사례를 분석하는 개념 틀이다. Fig. 1은 연구 결과, 시스템 평가, 검색·선별 건수를 표시하지 않는다.
-- Section 3에는 시드 DOI 30건, 저장된 Crossref 대조, 원문 확보 기록과 선별·추출·종합 계획이 있다. 데이터베이스 검색·선별과 2인 코딩 파일럿의 실행 기록은 아직 확인되지 않았으며, 본문은 해당 기록이 남아 있지 않음을 명시한다. Table 1은 역할 정의만 담고 개별 문헌을 배정하지 않는다.
+- Section 3에는 시드 30건, Crossref·출판사 대조, 원문 확보 추적과 선별·추출·종합 계획을 출판용 표현으로 썼다. 내부 표현(저장소, 문헌 목록, 제안서, R12, 미확보 2건)은 본문에서 뺐다(2026-12-07). 데이터베이스 검색·선별과 2인 코딩 파일럿의 실행 기록은 아직 없다. 실행 후 §3.2–§3.4를 과거 시제로 바꾸고 건수를 채운다. 원문 미확보 시드는 R14와 R23이다. Table 1은 역할 정의만 담고 개별 문헌을 배정하지 않는다.
 - 2026-12-06 OneDrive 재대조에서 R14 (woodworking flipped classroom)와 R23 (sewing sequence planning)의 원문은 아직 확인되지 않았다. Min [9]과 비교 후보 Hou는 SIGraDi 2026 학회 프로그램 원문을 확보했다. 두 문헌의 최종 DOI와 논문집 쪽수 확인이 남아 있다. 문헌별 결정과 원문 접근 상태는 [통합 문헌 목록](reference-inventory.md)에 둔다.
 - 제공된 [두 TIIS Word 양식](tiis-template-notes.md)은 확인했다. 안내문의 용지 크기와 DOCX의 실제 페이지 설정 차이는 제출 전에 해소한다.
 
