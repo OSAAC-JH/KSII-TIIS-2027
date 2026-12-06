@@ -18,7 +18,7 @@
 
 ### Sections 1–3 초안의 임시 번호 대조
 
-번호순 참고문헌 [1]–[10]은 [Introduction 초안](introduction-draft.md#references-for-this-introduction), [11]은 [Review Methodology 초안](review-methodology-draft.md#new-reference-first-cited-in-section-3)에 있다. 본문 편집으로 첫 등장 순서가 바뀌면 본문·참고문헌·대조표를 함께 확인한다.
+번호순 참고문헌 [1]–[10]은 [Introduction 초안](introduction-draft.md#references-for-this-introduction), [11]은 [Review Methodology 초안](review-methodology-draft.md#new-reference-first-cited-in-section-3)에 있다. Section 2의 소절 2.1–2.3은 신규 문헌 없이 [6], [7], [9], [10]을 재인용하며, 2026-12-07에 R01·R02의 해당 지면을 다시 확인해 근거 노트에 E04–E07(R01)과 E05(R02)를 추가했다. Section 3은 §3.1과 §3.5에서 [11]을 인용한다. 본문 편집으로 첫 등장 순서가 바뀌면 본문·참고문헌·대조표를 함께 확인한다.
 
 | 임시 번호 | 문헌 ID | 원문과 근거 |
 |---|---|---|

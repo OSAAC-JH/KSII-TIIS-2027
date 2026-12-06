@@ -16,7 +16,7 @@ Work on `claude/vibrant-hawking-l3nb7h`. Read the [repository instructions](AGEN
 | [Session handoff](docs/manuscript/handoff.md) | Copyable prompt, current progress, and next task |
 | [TIIS Word template guide](docs/manuscript/tiis-template-notes.md) | Submission layout, citation formatting, and items to verify with TIIS |
 | [Submission outline](docs/manuscript/submission-outline.md) | Scope, research questions, and intended section structure |
-| [Section 1](docs/manuscript/introduction-draft.md), [Section 2 (Analytical Framework)](docs/manuscript/background-and-scope-draft.md), and [Section 3](docs/manuscript/review-methodology-draft.md) | Current English drafts and numbered references |
+| [Section 1](docs/manuscript/introduction-draft.md), [Section 2 (Analytical Framework, §2.1–2.3)](docs/manuscript/background-and-scope-draft.md), and [Section 3 (Review Methodology, §3.1–3.5)](docs/manuscript/review-methodology-draft.md) | Current English drafts and numbered references |
 | [Reference inventory](docs/manuscript/reference-inventory.md) | Reference IDs, citation numbers, source access, and inclusion decisions |
 | [Literature evidence skill](.agents/skills/literature-evidence/SKILL.md) | How to verify a claim and record it in `docs/literature/notes/` |
 
