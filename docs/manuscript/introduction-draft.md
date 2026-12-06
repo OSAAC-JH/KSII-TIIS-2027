@@ -12,7 +12,7 @@ An educational assessment requires a further distinction between performance dur
 
 ## 1.2 Research Questions
 
-This review examines how empirical studies use GenAI in physical craft tasks, including design before fabrication and guidance during making. We examine whether guidance delivered during making draws on information from the current task. We trace reported uses of internet connectivity, such as access to a remote model or retrieval from a remotely hosted collection. Related studies provide comparisons where they clarify material observation, maker judgment, or evaluation. Three questions guide the review.
+This review examines how GenAI supports physical craft, from design to guidance during making. Three questions guide the review.
 
 - **RQ1:** What information about makers' actions, material states, and intentions do the systems capture, retrieve, or infer?
 - **RQ2:** What evidence supports their advice, and how are decisions to correct, preserve, or extend a variation distributed between the system and the maker?
@@ -22,7 +22,7 @@ This review examines how empirical studies use GenAI in physical craft tasks, in
 
 The review links the information a system can access to the advice it gives, the decisions open to the maker, and the outcomes a study measures. Comparing these links across tasks and evaluation designs clarifies which uses of GenAI the evidence supports and where further evaluation is needed for craft education and practice.
 
-The remainder of this paper is organized as follows. Section 2 introduces the background and scope of the review, and Section 3 describes its review methodology. Sections 4, 5, and 6 address RQ1, RQ2, and RQ3, respectively. Section 7 integrates the findings and discusses implications for responsible AI integration, and Section 8 concludes the paper.
+The remainder of this paper is organized as follows. Section 2 presents the analytical framework, and Section 3 describes the review methodology. Sections 4, 5, and 6 address RQ1, RQ2, and RQ3, respectively. Section 7 integrates the findings and discusses implications for responsible AI integration, and Section 8 concludes the paper.
 
 ## References for this Introduction
 

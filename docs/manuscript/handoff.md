@@ -4,12 +4,19 @@
 
 > KSII-TIIS-2027 서베이 원고를 이어서 작업해 줘. `OSAAC-JH/KSII-TIIS-2027`의 `claude/vibrant-hawking-l3nb7h` 최신 브랜치에서 먼저 `AGENTS.md`와 `docs/manuscript/handoff.md`를 읽어. `AGENTS.md`의 링크를 따라 공식 TIIS 양식, 아웃라인, 기존 초안, 원문 근거와 인용번호를 확인해. 작업 지시가 따로 없으면 이어쓰기 문서의 다음 작업부터 진행하고 변경은 지정 브랜치에 반영해.
 
-## 현재 원고 상태와 다음 작업
+## 현재 원고 상태
 
 - 잠정 제목은 *Internet-Connected Generative AI for Human Making in Craft: A Critical Review of In-Process Feedback and Learning*이다. 세 연구 질문은 관찰·표현, 피드백·제작자 판단, 수행·학습이다.
-- [Introduction](introduction-draft.md)과 [Background and Scope](background-and-scope-draft.md)에서 제작 전 설계의 포함 범위와 제작 중 피드백의 근거 기준을 맞췄다. 유리불기 연구 [7]의 원문에서 문서 임베딩의 외부 API 사용을 확인해 Section 2와 [근거 노트](../literature/notes/R02.md)에 반영했다.
-- Introduction의 [1]–[10]과 Background and Scope의 [11]–[14]에 이어 [Review Methodology](review-methodology-draft.md)에 보고 방법의 참고문헌 [15]를 추가했다. 다음 신규 인용번호는 현재 [16]이며 최신 번호는 [통합 문헌 목록](reference-inventory.md)을 기준으로 한다.
+- [Introduction](introduction-draft.md)은 연구 동기와 세 RQ를 제시한다. [Analytical Framework](background-and-scope-draft.md)는 제작 중 피드백의 정의, 인터넷 연결의 역할, Fig. 1을 세 문단에서 설명한다. 문헌 포함 기준은 [§3.1](review-methodology-draft.md#31-literature-search-and-selection)에 모았다.
+- 원고 인용은 Introduction의 [1]–[10]과 Section 3의 SWiM 지침 [11]이다. Section 2는 [7]과 [10]을 재인용한다. R03, R06, Hou, R05는 근거 노트와 함께 [통합 문헌 목록](reference-inventory.md)에 있다. 다음 신규 인용은 [12]부터 원고의 첫 등장 순서로 배정한다.
 - Section 2의 [Fig. 1 HTML](figures/craft-feedback-framework.html)과 [삽입용 SVG](figures/craft-feedback-framework.svg)는 사례를 분석하는 개념 틀이다. Fig. 1은 연구 결과, 시스템 평가, 검색·선별 건수를 표시하지 않는다.
-- Section 3에 시드 DOI 30건, 저장된 Crossref 대조, 원문 확보 기록과 선별·추출·종합 계획을 작성했다. 다음 작업은 데이터베이스별 검색식과 기간을 확정·실행하고 검색일·결과·중복 제거·선별 사유를 기록하는 것이다. 제안서의 2인 코딩 파일럿은 실행 기록을 남기고 실제 절차에 맞춰 본문을 갱신한다. 초록과 결론은 문헌 종합 결과에 맞춰 작성한다.
-- 2026-12-06 OneDrive 재대조에서 R14 (woodworking flipped classroom)와 R23 (sewing sequence planning)의 원문은 아직 확인되지 않았다. SIGraDi 2026의 Min과 Hou는 학회 프로그램 원문을 인용했고 최종 DOI와 논문집 쪽수 확인이 남아 있다. 문헌별 결정과 원문 접근 상태는 [통합 문헌 목록](reference-inventory.md)에 둔다.
+- [Review Methodology](review-methodology-draft.md)에는 시드 DOI 30건, 저장된 Crossref 대조, 원문 확보 기록과 선별·추출·종합 계획이 있다. 데이터베이스 검색·선별과 2인 코딩 파일럿의 실행 기록은 아직 확인되지 않았다.
+- 2026-12-06 OneDrive 재대조에서 R14 (woodworking flipped classroom)와 R23 (sewing sequence planning)의 원문은 아직 확인되지 않았다. Min [9]과 비교 후보 Hou는 SIGraDi 2026 학회 프로그램 원문을 확보했다. 두 문헌의 최종 DOI와 논문집 쪽수 확인이 남아 있다. 문헌별 결정과 원문 접근 상태는 [통합 문헌 목록](reference-inventory.md)에 둔다.
 - 제공된 [두 TIIS Word 양식](tiis-template-notes.md)은 확인했다. 안내문의 용지 크기와 DOCX의 실제 페이지 설정 차이는 제출 전에 해소한다.
+
+## 새 세션에서 이어서 할 일
+
+1. 제안서 v3의 ACM Digital Library, IEEE Xplore, Scopus, Web of Science 계획을 기준으로 데이터베이스별 검색식과 기간을 확정한다. 검색을 실행하면서 실행일, 검색식, 필터, 반환 건수와 인용 추적 출처를 저장한다. 접근하지 못한 데이터베이스의 상태도 기록한다.
+2. 중복 제거와 제목·초록, 원문 선별을 기록한다. §3.1의 기준을 적용하고 원문 배제 사유와 미확보 상태를 구분한다. R14와 R23의 접근 상태를 다시 확인하고 통합 문헌 목록을 갱신한다.
+3. 제안서 v3의 시드 사례 6건에 대한 2인 코딩 파일럿을 진행할 때 코딩 차이, 합의 내용, 코드북 수정을 기록한다. 확인된 검색·선별·파일럿 기록으로 Section 3을 갱신한다. 실제 선별 건수가 확보되면 검색 흐름도를 작성한다.
+4. 원문 근거와 평가 조건을 확인한 뒤 RQ1–RQ3 절을 작성한다. R03, R06, Hou, R05의 활용 여부와 첫 인용번호는 해당 절에서 확정한다. 문헌 종합을 마친 뒤 초록과 결론을 작성한다.

@@ -6,7 +6,9 @@ The review began with the references in the project proposal and additional cand
 
 We plan to search ACM Digital Library, IEEE Xplore, Scopus, and Web of Science and trace citations from relevant studies and reviews. The planned search combines terms for craft tasks, such as pottery, glassblowing, woodworking, and weaving, with terms for GenAI and for feedback, learning, making, or fabrication. We will record each database, execution date, search string, and date limit. We will remove duplicate records before screening titles and abstracts, assess potentially eligible reports in full text, and record counts at each stage and reasons for full-text exclusion. The inventory will retain access status for reports awaiting full text.
 
-Core studies must apply GenAI to a defined physical craft task and report an implementation, making activity, or educational evaluation tied to that task. Eligible uses include design before fabrication. We will code a report as evidence of in-process feedback when it identifies what information about the current task informed the guidance and when the maker received it during physical work. Internet use will be recorded for each relevant function where the report specifies it. Adjacent cases, including virtual practice and non-GenAI process control, will inform specific comparisons. Conceptual and methodological sources will support definitions and interpretation.
+Core studies must apply GenAI to a defined physical craft task and report an implementation, making activity, or educational evaluation tied to that task. A physical craft task involves a maker shaping, assembling, or finishing material through skilled action. Digitally controlled fabrication falls within this scope when the maker interprets material behavior and makes decisions that affect the work. Eligible GenAI uses span craft practice and education, including design before fabrication.
+
+We will record evidence of in-process feedback when a report identifies what information about the current task informed the guidance and when the maker received it during physical work (Section 2). Studies of virtual practice or non-GenAI process control can provide adjacent evidence for specific comparisons. Conceptual and methodological sources support definitions and interpretation.
 
 ## 3.2 Data Extraction
 
@@ -18,10 +20,10 @@ For evaluation, we will record the unit of analysis, sample, comparison conditio
 
 ## 3.3 Cross-Study Synthesis
 
-We will use a structured narrative synthesis organized by the three research questions. We will explain the study groupings and comparison methods, identify which studies contribute to each comparison, and discuss limitations of the synthesis, drawing on these selected reporting items from Campbell et al. [15].
+We will use a structured narrative synthesis organized by the three research questions. We will explain the study groupings and comparison methods, identify which studies contribute to each comparison, and discuss limitations of the synthesis, drawing on these selected reporting items from Campbell et al. [11].
 
 For RQ1, we will compare the sources, timing, and coverage of information a system uses with the states or actions its advice addresses. For RQ2, we will compare who sets the criteria for correction, who interprets the variation, and who decides how to act. For design and fabrication studies, we will trace validation from generated representations to the procedures and physical outcomes that the study reports. For RQ3, we will compare technical performance, maker experience, and physical task performance alongside any assessments of independent judgment, delayed retention, or transfer. Each comparison will preserve the reported units, denominators, and evaluation conditions and identify where differences in study design limit inference.
 
 ## New Reference First Cited in Section 3
 
-[15] M. Campbell, J. E. McKenzie, A. Sowden, S. V. Katikireddi, S. E. Brennan, S. Ellis, J. Hartmann-Boyce, R. Ryan, S. Shepperd, J. Thomas, V. Welch, and H. Thomson, “Synthesis Without Meta-analysis (SWiM) in Systematic Reviews: Reporting Guideline,” *BMJ*, vol. 368, Art. no. l6890, Jan. 2020. [Article (CrossRef Link)](https://doi.org/10.1136/bmj.l6890).
+[11] M. Campbell, J. E. McKenzie, A. Sowden, S. V. Katikireddi, S. E. Brennan, S. Ellis, J. Hartmann-Boyce, R. Ryan, S. Shepperd, J. Thomas, V. Welch, and H. Thomson, “Synthesis Without Meta-analysis (SWiM) in Systematic Reviews: Reporting Guideline,” *BMJ*, vol. 368, Art. no. l6890, Jan. 2020. [Article (CrossRef Link)](https://doi.org/10.1136/bmj.l6890).
