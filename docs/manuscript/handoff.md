@@ -1,34 +1,23 @@
-# 다음 세션을 위한 작업 기록
+# KSII-TIIS 2027 원고 이어쓰기 지시문
 
-## 목표와 맥락
+아래 인용 블록을 새 Codex 세션에 붙여넣어 작업을 이어간다.
 
-기존 제안서에서 TIIS 투고를 목표로 하는 서베이 논문으로 발전시킨다. 최신 제공 초고는 `references/TIIS_Craft_GenAI_Proposal_Draft_v3.docx`이다. 기존 초고의 30건과 달리 v3에는 31건의 참고문헌이 있다. 서지정보와 교수 추천 12건을 포함하는 유일한 문헌 등록부는 `docs/manuscript/reference-inventory.md`, 잠정 목차는 `docs/manuscript/submission-outline.md`에 있다.
+> KSII-TIIS-2027 서베이 원고를 이어서 작성해 줘. GitHub는 `OSAAC-JH/KSII-TIIS-2027`의 `claude/vibrant-hawking-l3nb7h` 브랜치를 기준으로 삼아. 원문과 공식 양식은 `D:\OneDrive\ASAAC\출판-202701-TIIS Survey Paper`의 `references`와 `TIIS official`에 있어. 교수 검토 제안서 `TIIS_Craft_GenAI_Proposal_Draft_v3.docx`는 OneDrive 폴더 최상위에 있어.
+>
+> 먼저 저장소 `README.md`, `docs/manuscript/handoff.md`, `docs/manuscript/submission-outline.md`, `docs/manuscript/introduction-draft.md`, `docs/manuscript/background-and-scope-draft.md`, `docs/manuscript/reference-inventory.md`, `docs/manuscript/tiis-template-notes.md` 및 `.agents/skills/literature-evidence/SKILL.md`를 읽어. 현재 작성 지시가 따로 없으면 Section 3 (Review Methodology)에서 실제로 확인 가능한 검색·선별 기록부터 정리하고, 그 기록에 맞춰 초안을 이어가. 연구 절차의 계획과 실행 상태를 구별하고 검색일·검색식·포함/제외 건수·평가 결과를 만들어내지 마.
+>
+> 문체는 JooHyun Lee와 Junheon Lee의 선행 TIIS 논문(`https://itiis.org/digital-library/106298`, DOI `10.3837/tiis.2026.04.027`)을 참고해. 공식 Word 양식의 절 구성과 참고문헌 표기를 우선 적용해. 영어 논문 문장과 서베이 구성에는 설치된 `sciwrite-prose`, `sciwrite-proposals`의 리뷰 지침, 필요에 따라 `sciwrite-process`를 사용해. [scientific-writing-skills](https://github.com/dvdsosa/scientific-writing-skills)의 다른 스킬은 맡은 작업에 맞춰 사용해.
+>
+> 인용하려는 주장은 해당 문헌의 원문 본문과 표·그림을 직접 확인하고, `literature-evidence`에 따라 원문 버전·페이지·절·인용 근거와 한계를 기존 문헌별 노트에 남겨. 교수 강의자료는 기술 흐름과 원출처를 찾는 데만 사용해. 학회 프로그램에만 있는 SIGraDi 문헌은 프로그램 원문 링크와 임시 서지를 쓰고, 확인 전에는 DOI와 최종 논문집 쪽수를 기재하지 마.
+>
+> 기존 인용 [1]–[14]는 같은 번호로 재인용하고, Section 3에서 처음 인용하는 문헌은 등장 순서대로 [15]부터 배정해. 기존 문헌의 중복 참고문헌 항목을 만들지 마. Rxx와 저자–연도 식별자를 문헌 목록에서 유지하고, 새 번호와 해당 원문 근거를 연결해. 원고 순서를 재구성할 때는 모든 절과 References의 첫 등장 순서를 함께 다시 검사해. 변경은 지정 GitHub 브랜치에 반영해.
+>
+> 필요한 그림에는 `diagram-design`을 사용해. 이 프로젝트의 승인된 스타일은 TIIS 공식 양식을 따른 흰 배경과 파란색 강조다. Fig. 1의 편집용 HTML과 삽입용 SVG는 `docs/manuscript/figures/`에 있어. 실제 선별 기록이 있을 때만 검색 흐름도를 작성하고, 그림 번호와 캡션은 본문 첫 등장 순서로 관리해. OneDrive 문헌 파일은 원문 근거를 확인하는 데 사용해.
 
-## 저자 지시 및 교수 의견
+## 현재 원고 상태
 
-- 저자가 `references/`에 원문을 저장할 예정. 원문별 표준 요약과 인용 근거는 `.agents/skills/literature-evidence/SKILL.md`를 따른다.
-- 정종문 교수의 제안: Introduction에서 AI 기술의 발전을 약 1~1.5문단으로 간결히 설명한 뒤, 왜 현재의 연구 주제로 확장했는지 연결한다.
-- 교수의 강의자료는 흐름 파악 및 원출처 발견에만 사용한다. 강의자료 자체는 참고문헌으로 인용하지 않는다. 확인한 원논문 또는 적절한 출판 자료를 인용한다.
-- 저자가 교수의 두 교재 `Emerging Secure Networks, Blockchains and Smart Contract Technologies` (2024)와 `Emerging Metaverse XR and Video Multimedia Technologies` (파일명 2022, 실제 판권 2023)의 Introduction 활용을 제안했다. 판권면·목차와 관련 부분을 확인했으며, 추가로 본 연구와 연결되는 구체적 페이지의 주장을 확인한 뒤 적합한 배경에만 인용한다. 강의자료와 교재를 혼동하지 않는다.
-- 교수의 추가 추천 목록을 우선 대조하고 가능한 원문을 확보한다. 확보 여부와 출판본/프리프린트를 구분한다.
-
-## 확보된 자료와 제약
-
-아래 파일은 `references/`에 업로드되어 확인했다. 강의자료와 교재는 관련 부분만 확인했으며 문헌 논문 원문은 아직 확보하지 못했다.
-
-1. `TIIS_Craft_GenAI_Proposal_Draft_v3.docx` — 최신 본문과 참고문헌 추출.
-2. `261129 additional references.txt` — 교수 추천 문헌 전부 수집 및 기존 목록과 중복 대조.
-3. `20261129 (정종문 연세대학교) Advanced AI Technologies.pdf` — 기술 발전의 흐름과 인용된 원출처 식별.
-4. 두 교재 PDF — 판권면과 목차 확인. XR 교재는 파일명 2022와 달리 판권면 2023, DOI 10.1007/978-1-4842-8928-0. 보안 교재는 2024, DOI 10.1007/978-3-031-65866-2. 관련 본문 페이지와 주장 확인을 이어간다.
-
-추천 1–3은 v3 [1], [2], [8]과 중복. 추천 4–12는 신규 후보이며 강의자료는 참고문헌에 넣지 않는다. 1–6은 공예·예술 교육 및 관련 비교, 7–12는 기술 배경·향후 연구로 분리한다. 현재 외부 Crossref·arXiv·MDPI·PMC 접근 시 403으로 원문 및 서지 검증이 차단됐다. 추천 1–5 원문을 우선 확보해야 한다. 추천서의 논문 설명과 v3의 수치는 원문 검증 전이다.
-
-## 다음 작업
-
-1. 교수 추천 1–5의 원문을 확보하고 DOI·버전·추천서의 주장과 v3 수치를 확인한다. 원문을 읽기 전에는 근거가 검증됐다고 표시하지 않는다.
-2. 강의자료에 나온 기술 흐름을 파악하고 관련 출판물 원문을 확보·확인해 Introduction 문단의 근거를 정리한다. 교수 추천 문헌에 우선순위를 둔다.
-3. 참고문헌별 표준 노트와 페이지·절 단위의 인용 근거를 만들고, RQ별 비교와 원고 outline을 수정한다.
-4. 검색식·검색일·포함/제외 기준과 선별 과정을 실제 작업에 맞춰 정하고 기록한다. 결과나 표본 수를 만들어내지 않는다.
-5. AI 생성 문장과 인용의 정확성, 저널 투고 지침, 저자·교신저자·지원금 정보는 저자가 확인한다.
-
-기존 서지자료의 R01–R30은 식별자이며 제안서 본문의 인용 번호와 다르다. `references/`의 자료는 저작권과 공유 권한을 확인하기 전 공개 저장소로 올리지 않는다.
+- 잠정 제목은 *Internet-Connected Generative AI for Human Making in Craft: A Critical Review of In-Process Feedback and Learning*이다. 세 연구 질문은 관찰·표현, 피드백·제작자 판단, 수행·학습이다.
+- Introduction에 [1]–[10], Background and Scope에 새 [11]–[14]를 배정했다. 문헌별 원문 근거와 서지는 [통합 문헌 목록](reference-inventory.md)에서 찾는다.
+- Section 2의 [Fig. 1 HTML](figures/craft-feedback-framework.html)과 [삽입용 SVG](figures/craft-feedback-framework.svg)는 사례를 분석하는 개념 틀이다. Fig. 1은 연구 결과, 시스템 평가, 검색·선별 건수를 표시하지 않는다.
+- 초기 OneDrive 대조에서 원문을 확보하지 못한 R14 (woodworking flipped classroom)와 R23 (sewing sequence planning)은 확보 여부부터 다시 확인한다. SIGraDi 2026의 Min과 Hou는 학회 프로그램 원문을 근거로 사용했고 최종 DOI와 논문집 쪽수 확인이 남아 있다.
+- `references`에 둔 두 교수 교재는 출판된 자료다. 사용하려는 주장의 구체적인 원문 페이지를 확인했을 때 배경으로 인용할 수 있다. 초록과 결론은 실제 문헌 종합 결과에 맞춰 후속 작성한다.
