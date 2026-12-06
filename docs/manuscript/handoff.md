@@ -12,7 +12,7 @@
 - 2026-12-07 `sciwrite-prose`로 Section 2·3의 구조와 문장을 검토해 반영했다(문단 분리, 능동태, 용어를 guidance로 통일, 원고 본문의 내부 ID R12 제거). 같은 날 절별 파일명을 `S1-introduction.md`, `S2-analytical-framework.md`, `S3-review-methodology.md`로 바꿨다.
 - 2026-12-07 [아웃라인](submission-outline.md)의 S4–S8을 S1–S3에 맞춰 다시 짰다. 절 제목을 RQ 라벨에 맞추고, 설계 단계 연구의 자리(5.4), 네트워크 기능 소절(4.4), 사례별 잠정 역할 표시([핵심]/[인접]/[개념])를 넣었다. 5절의 중심 대비는 R01과 Min이며 Hou는 인접 비교다. §3.5도 같은 기준으로 고쳤다. 같은 날 S3.4도 4.3에 맞춰 정보 출처(현재 측정, 전문가 기록, 제작자 입력)와 도출 표현(시뮬레이션, 모델 추론, 생성 설계)을 따로 코딩하도록 고쳤고, §3.5의 RQ1 비교에 도출 표현을 넣었다.
 - 2026-12-07 Section 3을 계획 단계 방법론으로 완성했다. §3.4에 연결 항목(구성요소별 원격 모델 추론·원격 자료 검색·사람 사이 정보 교환, 처리 위치, 모델·버전·연구 시점, 학습 플랫폼 역할, 보고된 지연·장애 동작)과 조언 주체 항목(시스템 / 교수자·전문가 / 다른 제작자 / 조합, 사람의 출력 검토·재구성, 판단과 제공의 분리)을 넣고, 여섯 묶음의 추출 항목을 **Table 2**로 정리했다. 이에 따라 아웃라인의 4–6절 표는 Table 3–5로 바뀌었다. §3.2에 v3 검색어 예시, §3.3에 중복 제거 일치 규칙과 "연결은 포함 조건이 아님"을, §3.5에 RQ1 교차표와 RQ2의 시스템 직접 조언 대 교수자 매개 조언 비교를 넣었다. 신규 인용은 없다.
-- Section 3에서 저자 결정이 남은 항목: (1) 제목·초록과 원문 선별을 2인이 독립 수행할지, 1인 선별과 2인 확인으로 할지 §3.3에 아직 쓰지 않았다. (2) 데이터베이스 검색의 기간 제한. (3) v3 파일럿 6건(R01, R02, R08, R05, R14, V31) 중 R14는 원문 미확보이므로, 파일럿 전에 확보하거나 같은 역할(과정 중 형성 피드백)의 시드로 바꾼다. (4) 교수자 매개 조언의 근거 중 R08은 2026-12-07 PDF 7쪽에서 확인했다(교수자 기법 지도, 연구자 결정). V31·R14는 아직 확인하지 않았다.
+- Section 3에서 저자 결정이 남은 항목(선택지·권고·영문 초안은 아래 [저자 결정 대기](#저자-결정-대기-선별-담당-방식과-검색-기간-제한) 절): (1) 제목·초록과 원문 선별을 2인이 독립 수행할지, 1인 선별과 2인 확인으로 할지 §3.3에 아직 쓰지 않았다. (2) 데이터베이스 검색의 기간 제한. (3) v3 파일럿 6건(R01, R02, R08, R05, R14, V31) 중 R14는 원문 미확보이므로, 파일럿 전에 확보하거나 같은 역할(과정 중 형성 피드백)의 시드로 바꾼다. (4) 교수자 매개 조언의 근거 중 R08은 2026-12-07 PDF 7쪽에서 확인했다(교수자 기법 지도, 연구자 결정). V31·R14는 아직 확인하지 않았다.
 - [Section 4 초안](S4-observation-and-representation.md)은 원문을 확인한 여섯 사례의 정보 출처, 도출 표현, 네트워크 기능과 관찰 한계를 다룬다. **Table 3**은 사례 비교표다. [Fig. 2 편집용 HTML](figures/rq1-information-paths.html)과 [삽입용 SVG](figures/rq1-information-paths.svg)는 물레 성형 [6]과 유리불기 [7]의 정보 경로를 비교한다. 검색·선별 이후 코퍼스와 근거가 확정되면 4절을 갱신한다. 2026-12-07 검토 반영: R08의 연구자·교수자 역할 구분, Table 3을 S3.4 코드(연결 기능, 처리 위치, 모델·연구 시점)로 재작성, Reyes·Hou·R05를 본문과 표에서 [인접]으로 표기, 4절 도입에 사례 범위(핵심 3, 인접 3) 명시, Fig. 2에 정보 시점·원격 서비스 표기 추가, [9] Min 서지를 [12]·[13]과 같은 프로그램본 형식으로 통일하고 작업 메모를 뺐다. 4절의 여섯 사례(R01, R02, R08, Reyes, Hou, R05)는 선별 전 사례이며 §3.4 파일럿 6건(R01, R02, R08, R05, R14, V31)과 다르다. 최종 원고 전에 선별된 코퍼스로 4절의 사례 범위 문장과 Table 3을 바꾼다.
 - 원고 인용은 Introduction의 [1]–[10], Section 3의 SWiM [11], Section 4의 Reyes [12]·Hou [13]·Partarakis [14]다. 다음 신규 인용은 [15]부터 첫 등장 순서로 배정한다. 최종 번호는 [통합 문헌 목록](reference-inventory.md)과 대조한다.
 - Section 2의 [Fig. 1 HTML](figures/craft-feedback-framework.html)과 [삽입용 SVG](figures/craft-feedback-framework.svg)는 사례를 분석하는 개념 틀이다. Fig. 1은 연구 결과, 시스템 평가, 검색·선별 건수를 표시하지 않는다.
@@ -20,9 +20,67 @@
 - 2026-12-06 OneDrive 재대조에서 R14 (woodworking flipped classroom)와 R23 (sewing sequence planning)의 원문은 아직 확인되지 않았다. Min [9]과 비교 후보 Hou는 SIGraDi 2026 학회 프로그램 원문을 확보했다. 두 문헌의 최종 DOI와 논문집 쪽수 확인이 남아 있다. 문헌별 결정과 원문 접근 상태는 [통합 문헌 목록](reference-inventory.md)에 둔다.
 - 제공된 [두 TIIS Word 양식](tiis-template-notes.md)은 확인했다. 안내문의 용지 크기와 DOCX의 실제 페이지 설정 차이는 제출 전에 해소한다.
 
+## 저자 결정 대기: 선별 담당 방식과 검색 기간 제한
+
+두 항목은 검색을 실행하기 전에 저자가 정한다. 정한 뒤에는 아래 영문 초안 중 하나를 §3.2와 §3.3에 넣고, 이 절과 위 "Section 3에서 저자 결정이 남은 항목"의 (1)·(2)를 결정 내용으로 바꾼다. 진행 상태에 해당하므로 `AGENTS.md`가 아니라 이 문서에 둔다.
+
+### 1. 선별 담당 방식 (§3.3)
+
+현재 §3.3은 중복 제거, 제목·초록 선별, 원문 평가의 순서만 쓰고 누가 선별하는지는 쓰지 않았다. §3.4는 이미 "두 검토자가 시드 6건으로 코드북 파일럿"을 계획 시제로 쓰고 있다. 검토자는 저자 2인(JooHyun Lee, Junheon Lee)이다.
+
+| 선택지 | 방식 | 장점 | 부담·한계 |
+|---|---|---|---|
+| **A. 전 단계 2인 독립 선별** | 두 사람이 제목·초록과 원문을 각각 독립적으로 판단하고 불일치는 논의로 해소한다. | 선별 편향을 가장 잘 줄이고 심사자 질문에 대응하기 쉽다. | 레코드가 많으면 작업량이 두 배가 된다. |
+| **B. 제목·초록 1인 + 확인, 원문 2인 독립** | 한 사람이 제목·초록을 선별하고 다른 사람이 배제 레코드를 확인한다(전체 또는 무작위 표본). 원문 평가는 두 사람이 독립적으로 한다. | 작업량을 줄이면서 포함 판단이 실제로 갈리는 원문 단계는 2인으로 유지한다. | 배제 확인을 표본으로 하면 표본 비율과 추출 방법을 미리 정해 기록해야 한다. |
+| **C. 전 단계 1인 + 표본 확인** | 한 사람이 선별하고 다른 사람이 일부만 확인한다. | 가장 빠르다. | 서베이 방법론으로 가장 약하고 심사에서 지적받기 쉽다. 권장하지 않는다. |
+
+**권고:** 중복 제거 뒤 레코드 수가 두 사람이 나눠 읽을 수 있는 규모이면 A, 많으면 B. 어느 쪽이든 다음 규칙을 함께 둔다.
+- 제목·초록 단계에서는 한 사람이라도 "포함 가능"으로 보면 원문 평가로 넘긴다(과포함 규칙).
+- 원문 단계의 불일치는 두 사람의 논의로 해소하고, 단계별 불일치 건수를 기록한다. 일치도 통계(예: Cohen's kappa)는 쓸지 따로 정한다.
+- 원문을 구하지 못한 보고서는 지금 §3.3처럼 배제하지 않고 "awaiting retrieval"로 둔다.
+
+**§3.3 영문 초안 (A안)**
+
+> Two reviewers will independently screen each title and abstract, and a record will proceed to full-text assessment if either reviewer judges it potentially eligible. The same reviewers will independently assess each full-text report against the criteria below and resolve disagreements by discussion. We will report the number of disagreements at each stage.
+
+**§3.3 영문 초안 (B안)**
+
+> One reviewer will screen titles and abstracts, and a second reviewer will check [all records marked for exclusion / a random sample of N% of them]. Two reviewers will independently assess each full-text report against the criteria below and resolve disagreements by discussion. We will report the number of disagreements at the full-text stage.
+
+넣을 위치: §3.3 첫 문단의 "We will remove duplicate records using a recorded matching rule, screen titles and abstracts, and assess potentially eligible reports in full text." 바로 뒤.
+
+### 2. 검색 기간 제한 (§3.2)
+
+현재 §3.2는 데이터베이스마다 기간 제한(date limit)을 기록한다고만 쓰고, 기간 자체는 정하지 않았다. 판단에 쓸 사실:
+- S1은 GenAI의 기술 배경을 Transformer(2017) [1], 확산 모델(2020) [2], RAG(2020) [3], 시각 지시 학습(2023) [4]으로 소개한다. GAN이나 VAE는 다루지 않는다.
+- 계획한 검색어(§3.2)에는 generative AI, large language model\*, vision-language model\*, text-to-image가 있고 GAN·VAE 용어는 없다. 따라서 시작 연도를 2014년 무렵까지 넓혀도 GAN 시기 연구는 거의 검색되지 않는다.
+- 시드 문헌 중 GenAI를 공예에 적용한 실증 연구는 가장 이른 것이 2023년(R15)이고, 나머지는 2024–2026년이다. 2020년 이전 시드(R27 2015, R13 2018, R20·R26 2013, R11 2016)는 개념·방법론 자료나 비교 자료여서 데이터베이스 검색이 아니라 인용 추적으로 들어온다.
+
+| 선택지 | 시작 시점 | 근거 | 한계 |
+|---|---|---|---|
+| A | 2017년 1월 | S1 [1] Transformer | 검색어에 GAN이 없어 2017–2019년의 GenAI 공예 연구는 거의 잡히지 않고 잡음만 는다. |
+| **B (권고)** | **2020년 1월** | S1 [2]·[3]의 확산 모델과 RAG. 시드의 가장 이른 핵심 연구(2023년)보다 3년 앞서, ChatGPT 공개 이전의 텍스트–이미지·LLM 공예 연구까지 포함한다. | 2020년 이전 GAN 기반 생성 설계 연구는 빠진다. 7.5 한계에 적는다. |
+| C | 2022년 말(ChatGPT 공개 무렵) | 대중적 GenAI 도구의 등장 | 2022년의 텍스트–이미지 공예 연구를 놓칠 수 있고, 시작 시점을 특정 제품에 맞춘 이유를 설명해야 한다. |
+
+끝 시점은 데이터베이스마다 실제 검색을 실행한 날로 하고, §3.2에 이미 계획된 대로 실행일을 기록한다.
+
+**적용 범위 규칙 (권고):** 기간 제한은 경로(데이터베이스 / 인용 추적)와 관계없이 핵심·인접 실증 연구에 적용한다. 개념·방법론 자료(예: R27, R28)는 기간 제한을 받지 않는다. 이렇게 해야 인용 추적으로 2020년 이전 GenAI 실증 연구가 들어오는 불일치가 생기지 않는다.
+
+**§3.2 영문 초안 (B안)**
+
+> We will limit the searches to records published from January 2020 to the date of each search, a period that covers the diffusion and retrieval-augmented methods introduced in Section 1 [2], [3]. The limit applies to empirical studies identified through any route; conceptual and methodological sources are not limited by date.
+
+넣을 위치: §3.2 둘째 문단의 검색어 문장 바로 뒤. 7.5 한계에 "2020년 이전 GAN 기반 연구 제외"를 한 줄 추가한다.
+
+### 결정 후 함께 고칠 곳
+
+- §3.2·§3.3 본문(위 초안), 아웃라인 3.2·3.3 항목, 이 문서의 "Section 3에서 저자 결정이 남은 항목" (1)·(2).
+- A안이나 B안을 고르면 실행 후 그릴 검색·선별 흐름도(S3.3)에 단계별 불일치 해소 과정을 표시할지 정한다.
+- 관련 미정 사항: §3.4 파일럿 뒤 전체 추출을 2인 독립으로 할지, 1인 추출 + 2인 확인으로 할지도 같은 방식으로 정해 두면 §3.4를 함께 마무리할 수 있다.
+
 ## 새 세션에서 이어서 할 일
 
-1. 제안서 v3의 ACM Digital Library, IEEE Xplore, Scopus, Web of Science 계획을 기준으로 데이터베이스별 검색식과 기간을 확정한다. 검색을 실행하면서 실행일, 검색식, 필터, 반환 건수와 인용 추적 출처를 저장한다. 접근하지 못한 데이터베이스의 상태도 기록한다.
+1. 위 결정 대기 절의 선별 담당 방식과 검색 기간을 저자와 확정하고 §3.2·§3.3에 반영한다. 이어서 제안서 v3의 ACM Digital Library, IEEE Xplore, Scopus, Web of Science 계획을 기준으로 데이터베이스별 검색식과 기간을 확정한다. 검색을 실행하면서 실행일, 검색식, 필터, 반환 건수와 인용 추적 출처를 저장한다. 접근하지 못한 데이터베이스의 상태도 기록한다.
 2. 중복 제거와 제목·초록, 원문 선별을 기록한다. §3.3의 기준을 적용하고 원문 배제 사유와 미확보 상태를 구분한다. R14와 R23의 접근 상태를 다시 확인하고 통합 문헌 목록을 갱신한다.
 3. 제안서 v3의 시드 사례 6건에 대한 2인 코딩 파일럿을 진행할 때 코딩 차이, 합의 내용, 코드북 수정을 기록한다. 확인된 검색·선별·파일럿 기록으로 §3.2–§3.4의 계획 서술을 실행 서술로 바꾸고, 선별 결과에 따라 Table 1의 문헌별 역할을 배정한다. 실제 선별 건수가 확보되면 검색 흐름도를 작성한다.
 4. 선별 결과를 Table 3에 반영해 4절을 보강한다. §3.4의 근거 위치와 문헌 역할을 확정한 뒤 `S5-feedback-and-judgment.md`와 `S6-performance-and-learning.md`를 아웃라인에 따라 작성한다. 검색 흐름도를 Section 3에 추가할 때는 첫 등장 순서에 따라 Section 4의 Fig. 2를 Fig. 3으로 조정한다. 문헌 종합을 마친 뒤 초록과 결론을 작성한다.
