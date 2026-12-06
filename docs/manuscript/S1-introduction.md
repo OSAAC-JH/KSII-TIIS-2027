@@ -44,6 +44,6 @@ Reference numbers are provisional and follow first appearance in the current dra
 
 [8] S. Fışgın Korkmaz, “Ceramic Design and the Role of Generative AI: A Practice-Based Exploration,” *Arts*, vol. 15, no. 11, art. 252, 2026. [Article (CrossRef Link)](https://doi.org/10.3390/arts15110252).
 
-[9] B. Min, “Algorithmic Waves and Physical Moiré: Time-Parametric Generative Design and the Dialectic of Digital Craftsmanship,” SIGraDi 2026, Santiago, Chile, 2026. [Conference program paper, ID 140](https://submission2026.sigradi.org/openconf/modules/request.php?action=view.php&file=1%2F140.pdf&id=140&module=oc_program). DOI and final proceedings pagination to be verified.
+[9] B. Min, “Algorithmic Waves and Physical Moiré: Time-Parametric Generative Design and the Dialectic of Digital Craftsmanship,” presented at SIGraDi 2026, Santiago, Chile, Nov. 18–20, 2026. [Conference program paper, ID 140](https://submission2026.sigradi.org/openconf/modules/request.php?action=view.php&file=1%2F140.pdf&id=140&module=oc_program).
 
 [10] N. C. Soderstrom and R. A. Bjork, “Learning Versus Performance: An Integrative Review,” *Perspectives on Psychological Science*, vol. 10, no. 2, pp. 176–199, 2015. [Article (CrossRef Link)](https://doi.org/10.1177/1745691615569000).
