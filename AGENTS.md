@@ -3,7 +3,7 @@
 ## 작업을 시작할 때
 
 - 원고 작업 브랜치는 `claude/vibrant-hawking-l3nb7h`다. GitHub의 최신 브랜치 상태를 기준으로 시작한다. 로컬에 이전 사본이 있으면 편집 전에 대조한다.
-- [이어쓰기 지시문과 현재 상태](docs/manuscript/handoff.md), [투고 원고 아웃라인](docs/manuscript/submission-outline.md), [TIIS Word 양식 기준](docs/manuscript/tiis-template-notes.md), [통합 문헌 목록](docs/manuscript/reference-inventory.md)을 먼저 읽는다. 각 절의 기존 초안은 [README](README.md)에 연결되어 있다. 이 파일은 지속적으로 적용할 작업 규칙을 두고, 진행 상태와 다음 작업은 이어쓰기 문서에 둔다.
+- [이어쓰기 지시문과 현재 상태](docs/manuscript/handoff.md), [투고 원고 아웃라인](docs/manuscript/submission-outline.md), [TIIS Word 양식 기준](docs/manuscript/tiis-template-notes.md), [통합 문헌 목록](docs/manuscript/reference-inventory.md)을 먼저 읽는다. 각 절의 기존 초안은 [README](README.md)에 연결되어 있다. 절별 원고 파일은 `docs/manuscript/S<절 번호>-<영문 절 이름>.md` 형식으로 둔다(예: `S1-introduction.md`). 새 절도 같은 형식으로 추가하고, 절 번호가 바뀌면 파일명과 모든 링크를 함께 고친다. 이 파일은 지속적으로 적용할 작업 규칙을 두고, 진행 상태와 다음 작업은 이어쓰기 문서에 둔다.
 - OneDrive 작업 폴더는 `D:\OneDrive\ASAAC\출판-202701-TIIS Survey Paper`다. 교수 검토를 받은 `TIIS_Craft_GenAI_Proposal_Draft_v3.docx`는 이 폴더 최상위에 있으며 GitHub에도 사본이 있다. 논문 원문은 OneDrive `references/`, 공식 Word 본문·참고문헌 양식은 `TIIS official/`에서 찾는다. 작업 중 새로 확보한 원문 PDF와 로컬 양식 파일은 사용자가 별도로 요청할 때만 GitHub에 추가한다.
 
 ## 원고와 원문 근거

@@ -18,7 +18,7 @@
 
 ### Sections 1–3 초안의 임시 번호 대조
 
-번호순 참고문헌 [1]–[10]은 [Introduction 초안](introduction-draft.md#references-for-this-introduction), [11]은 [Review Methodology 초안](review-methodology-draft.md#new-reference-first-cited-in-section-3)에 있다. Section 2의 소절 2.1–2.3은 신규 문헌 없이 [6], [7], [9], [10]을 재인용하며, 2026-12-07에 R01·R02의 해당 지면을 다시 확인해 근거 노트에 E04–E07(R01)과 E05(R02)를 추가했다. Section 3은 §3.1과 §3.5에서 [11]을 인용한다. 본문 편집으로 첫 등장 순서가 바뀌면 본문·참고문헌·대조표를 함께 확인한다.
+번호순 참고문헌 [1]–[10]은 [Introduction 초안](S1-introduction.md#references-for-this-introduction), [11]은 [Review Methodology 초안](S3-review-methodology.md#new-reference-first-cited-in-section-3)에 있다. Section 2의 소절 2.1–2.3은 신규 문헌 없이 [6], [7], [9], [10]을 재인용하며, 2026-12-07에 R01·R02의 해당 지면을 다시 확인해 근거 노트에 E04–E07(R01)과 E05(R02)를 추가했다. Section 3은 §3.1과 §3.5에서 [11]을 인용한다. 본문 편집으로 첫 등장 순서가 바뀌면 본문·참고문헌·대조표를 함께 확인한다.
 
 | 임시 번호 | 문헌 ID | 원문과 근거 |
 |---|---|---|
@@ -34,7 +34,7 @@
 | [10] | R27 | [Learning Versus Performance](../literature/notes/R27.md) |
 | [11] | R28 | [Synthesis Without Meta-analysis reporting guideline](../literature/notes/R28.md) |
 
-Vaswani 2017, Ho 2020, Lewis 2020, Liu 2023은 v3의 31건에 포함되지 않은 기술 배경 원문이다. 제목·저자·연도·학회 및 DOI 또는 원문 URL은 [Introduction의 번호순 서지](introduction-draft.md#references-for-this-introduction)와 위 근거 노트에 수록했다. 네 편의 온라인 원문 본문을 읽었고 로컬에 새로 다운로드하지 않았다. 공예교육 효과의 직접 근거가 아니다.
+Vaswani 2017, Ho 2020, Lewis 2020, Liu 2023은 v3의 31건에 포함되지 않은 기술 배경 원문이다. 제목·저자·연도·학회 및 DOI 또는 원문 URL은 [Introduction의 번호순 서지](S1-introduction.md#references-for-this-introduction)와 위 근거 노트에 수록했다. 네 편의 온라인 원문 본문을 읽었고 로컬에 새로 다운로드하지 않았다. 공예교육 효과의 직접 근거가 아니다.
 
 2026-12-06 최초 OneDrive 대조: 논문 PDF 5건을 확인했다. A1–A3은 각각 R01·R02·R05이고 A4–A5는 신규 후보여서 중복 없이 총 5개 저작에 해당한다. 다섯 편의 제목·저자·DOI를 각 PDF에서 확인했고 R01·R02·R05는 시드 DOI 및 저장된 Crossref 기록과도 대조했다. 본문 주요 절을 읽고 선택한 쪽을 지면 확인했으나 다섯 편 모두 전체 정독이나 모든 근거 위치의 지면 확인은 끝나지 않았다. 노트의 상태를 항목별로 따른다. PDF는 로컬에만 두며 본 파일은 지정 GitHub 브랜치의 등록부를 작업 폴더에 가져온 사본이다.
 

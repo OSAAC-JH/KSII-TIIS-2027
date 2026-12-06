@@ -7,8 +7,9 @@
 ## 현재 원고 상태
 
 - 잠정 제목은 *Internet-Connected Generative AI for Human Making in Craft: A Critical Review of In-Process Feedback and Learning*이다. 세 연구 질문은 관찰·표현, 피드백·제작자 판단, 수행·학습이다.
-- [Introduction](introduction-draft.md)은 연구 동기와 세 RQ를 제시한다. [Analytical Framework](background-and-scope-draft.md)는 도입 문단과 2.1 제작 중 피드백과 정보 출처, 2.2 인터넷 연결의 기능, 2.3 Fig. 1 분석 틀로 마무리했다(2026-12-07). 각 소절은 해당 RQ로 끝난다.
-- [Review Methodology](review-methodology-draft.md)는 3.1 리뷰 설계와 문헌 역할(Table 1), 3.2 자료 식별, 3.3 선별·포함 기준, 3.4 추출·코딩, 3.5 종합으로 재구성했다. 포함 기준과 제작 중 피드백 코딩 기준은 [§3.3](review-methodology-draft.md#33-screening-and-eligibility)에 있다.
+- [Introduction](S1-introduction.md)은 연구 동기와 세 RQ를 제시한다. [Analytical Framework](S2-analytical-framework.md)는 도입 문단과 2.1 제작 중 피드백과 정보 출처, 2.2 인터넷 연결의 기능, 2.3 Fig. 1 분석 틀로 마무리했다(2026-12-07). 각 소절은 해당 RQ로 끝난다.
+- [Review Methodology](S3-review-methodology.md)는 3.1 리뷰 설계와 문헌 역할(Table 1), 3.2 자료 식별, 3.3 선별·포함 기준, 3.4 추출·코딩, 3.5 종합으로 재구성했다. 포함 기준과 제작 중 피드백 코딩 기준은 [§3.3](S3-review-methodology.md#33-screening-and-eligibility)에 있다.
+- 2026-12-07 `sciwrite-prose`로 Section 2·3의 구조와 문장을 검토해 반영했다(문단 분리, 능동태, 용어를 guidance로 통일, 원고 본문의 내부 ID R12 제거). 같은 날 절별 파일명을 `S1-introduction.md`, `S2-analytical-framework.md`, `S3-review-methodology.md`로 바꿨다.
 - 원고 인용은 Introduction의 [1]–[10]과 Section 3의 SWiM 지침 [11]이다. Section 2는 신규 문헌 없이 [6], [7], [9], [10]을 재인용한다. Section 2에 신규 문헌을 넣으면 [11]보다 먼저 등장하므로 [11] 이후 번호를 함께 갱신해야 한다. R03, R06, Hou, R05는 근거 노트와 함께 [통합 문헌 목록](reference-inventory.md)에 있다. 다음 신규 인용은 [12]부터 원고의 첫 등장 순서로 배정한다.
 - Section 2의 [Fig. 1 HTML](figures/craft-feedback-framework.html)과 [삽입용 SVG](figures/craft-feedback-framework.svg)는 사례를 분석하는 개념 틀이다. Fig. 1은 연구 결과, 시스템 평가, 검색·선별 건수를 표시하지 않는다.
 - Section 3에는 시드 DOI 30건, 저장된 Crossref 대조, 원문 확보 기록과 선별·추출·종합 계획이 있다. 데이터베이스 검색·선별과 2인 코딩 파일럿의 실행 기록은 아직 확인되지 않았으며, 본문은 해당 기록이 남아 있지 않음을 명시한다. Table 1은 역할 정의만 담고 개별 문헌을 배정하지 않는다.
