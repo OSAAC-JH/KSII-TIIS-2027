@@ -1,0 +1,46 @@
+# 참고문헌 작업 목록 — 임시 기준
+
+> 현재 저장소의 이전 제안서에서 추출한 목록이다. 사용자가 지정한 draft_v3, 교수 추가 목록 및 강의자료는 아직 확보하지 못했다. 이것은 제출용 확정 목록이나 v3의 목록이 아니다. 원문과 서지정보의 독립 확인은 아직 수행하지 않았다.
+
+대괄호 번호는 이전 제안서의 순서이며 `Rxx`는 `data/seed_dois.txt`의 식별자다. 양자는 다르므로 최종 원고에서 재번호를 매긴다. DOI는 저장소의 기존 메타데이터에서 가져왔으며 원문 확인을 뜻하지 않는다. R12는 저장된 메타데이터에 제목이 없어 일치 여부를 재확인해야 한다.
+
+## 이전 제안서에 수록된 문헌
+
+1. **[R01]** H. Ji, P. Hu, and D. EL-Zanfaly, “Reshaping Craft Learning: Insights from Designing an AI-Augmented MR System for Wheel-Throwing,” in Proc. of the 2025 ACM Designing Interactive Systems Conference (DIS ’25), Madeira, Portugal, pp. 2549-2573, 2025. DOI: https://doi.org/10.1145/3715336.3735844
+2. **[R02]** T. Akbas, A. Glushkova, and S. Manitsaris, “Cross-Modal Retrieval-Augmented Generation for Craft Gestures Learning: Enabling Dialogue with Multimodal Pedagogical Contents,” in Proc. of the 10th Int. Conf. on Movement and Computing (MOCO ’26), Montpellier, France, pp. 1-5, 2026. DOI: https://doi.org/10.1145/3802842.3802892
+3. **[R08]** S. Fışgın Korkmaz, “Ceramic Design and the Role of Generative AI: A Practice-Based Exploration,” Arts, vol. 15, no. 11, Art. no. 252, Oct. 2026. DOI: https://doi.org/10.3390/arts15110252
+4. **[R09]** H. Xu, J. Li, N. Hou, X. Ding, and G. Liu, “Result-Oriented Generation Meets Process-Oriented Creation: Understanding the Tension Between Generative AI and Craft Practice,” Int. J. Hum.–Comput. Interact., pp. 1-24, Sep. 2026 (published online). DOI: https://doi.org/10.1080/10447318.2026.2732483
+5. **[R03]** X. Zabulis, N. Partarakis, V. Manikaki, I. Demeridou, A. Dubois, I. Moreno, V. Bartalesi, N. Pratelli, C. Meghini, S. Manitsaris, and G. Senteri, “A Digitally Enhanced Ethnography for Craft Action and Process Understanding,” Applied Sciences, vol. 15, no. 10, Art. no. 5408, May 2025. DOI: https://doi.org/10.3390/app15105408
+6. **[R29]** J. H. Lee and J. Lee, “Generative AI Features and Limitations in Support of Inclusive XR Immersive Learning Environments for Aging and Creative Community Applications,” KSII Transactions on Internet and Information Systems, vol. 20, no. 4, pp. [TBD], Apr. 2026. DOI: https://doi.org/10.3837/tiis.2026.04.027
+7. **[R30]** J. H. Lee and H.-K. Lee, “A Study on the Strategic Collaboration System between Craftspeople and Enterprises for Sustainable Development in the Center of Creative Metropolitan City,” Archives of Design Research, vol. 35, no. 4, pp. 73-89, Nov. 2022. DOI: https://doi.org/10.15187/adr.2022.11.35.4.73
+8. **[R05]** N. Partarakis, P. Koutlemanis, I. Demeridou, D. Zourarakis, A. Makris, A. Roussos, and X. Zabulis, “Externalizing Tacit Craft Knowledge Through Semantic Graphs and Real-Time VR Simulation,” Electronics, vol. 15, no. 6, Art. no. 1294, Mar. 2026. DOI: https://doi.org/10.3390/electronics15061294
+9. **[R12]** S. Ahn, “Generative Restoration of Traditional Ceramics,” International Journal of Asia Digital Art and Design Association, vol. 29, no. 2, pp. 45-52, 2025. DOI: https://doi.org/10.20668/adada.29.2_45 **[제목–DOI 대조 필요]**
+10. **[R23]** H. Park and S. Kim, “Development of an LLM-Based Multi-Agent System for Sewing Sequence Planning,” Clothing and Textiles Research Journal, Sep. 2026 (OnlineFirst). DOI: https://doi.org/10.1177/0887302X261487373
+11. **[R14]** H.-C. Lin, “A Generative AI-Supported Flipped Classroom Model for Personalized Skill Training in Engineering Woodworking Education,” in Innovative Technologies and Learning (ICITL 2025), Lecture Notes in Computer Science, vol. 15914, Cham, Switzerland: Springer, pp. 366-376, 2025. DOI: https://doi.org/10.1007/978-3-031-98197-5_39
+12. **[R15]** H. Vartiainen and M. Tedre, “Using Artificial Intelligence in Craft Education: Crafting with Text-to-Image Generative Models,” Digital Creativity, vol. 34, no. 1, pp. 1-21, 2023. DOI: https://doi.org/10.1080/14626268.2023.2174557
+13. **[R16]** D. Jung and S. Suh, “Enhancing Soft Skills through Generative AI in Sustainable Fashion Textile Design Education,” Sustainability, vol. 16, no. 16, Art. no. 6973, Aug. 2024. DOI: https://doi.org/10.3390/su16166973
+14. **[R27]** N. C. Soderstrom and R. A. Bjork, “Learning Versus Performance: An Integrative Review,” Perspect. Psychol. Sci., vol. 10, no. 2, pp. 176-199, Mar. 2015. DOI: https://doi.org/10.1177/1745691615569000
+15. **[R13]** B. H. Limbu, H. Jarodzka, R. Klemke, and M. Specht, “Using Sensors and Augmented Reality to Train Apprentices Using Recorded Expert Performance: A Systematic Literature Review,” Educational Research Review, vol. 25, pp. 1-22, Nov. 2018. DOI: https://doi.org/10.1016/j.edurev.2018.07.001
+16. **[R28]** M. Campbell, J. E. McKenzie, A. Sowden, S. V. Katikireddi, S. E. Brennan, S. Ellis, J. Hartmann-Boyce, R. Ryan, S. Shepperd, J. Thomas, V. Welch, and H. Thomson, “Synthesis Without Meta-analysis (SWiM) in Systematic Reviews: Reporting Guideline,” BMJ, vol. 368, Art. no. l6890, Jan. 2020. DOI: https://doi.org/10.1136/bmj.l6890
+17. **[R06]** S. Liu, H. C. S. Mok, L. Ling, T. Klein, and R. LC, “ClayScape: A GenAI-Supported Workflow for Designing Chinese Style Ceramics with Clay 3D Printing,” in Proc. of the 2026 ACM Designing Interactive Systems Conference (DIS ’26), Singapore, pp. 2014-2036, 2026. DOI: https://doi.org/10.1145/3800645.3812941
+18. **[R20]** A. Zoran, “Hybrid Basketry: Interweaving Digital Practice within Contemporary Craft,” Leonardo, vol. 46, no. 4, pp. 324-331, Aug. 2013. DOI: https://doi.org/10.1162/LEON_a_00603
+19. **[R24]** C. Li, G. Wu, G. Y.-Y. Chan, D. G. Turakhia, S. Castelo Quispe, D. Li, L. Welch, C. Silva, and J. Qian, “Satori 悟り: Towards Proactive AR Assistant with Belief-Desire-Intention User Modeling,” in Proc. of the 2025 CHI Conf. on Human Factors in Computing Systems (CHI ’25), Yokohama, Japan, pp. 1-24, 2025. DOI: https://doi.org/10.1145/3706598.3714188
+20. **[R04]** X. Yu, L. Hu, B. Reichman, D. Chu, R. Chandrupatla, X. Zhang, L. Heck, and T. S. Rosing, “SensorChat: Answering Qualitative and Quantitative Questions during Long-Term Multimodal Sensor Interactions,” Proc. ACM Interact. Mob. Wearable Ubiquitous Technol., vol. 9, no. 3, pp. 1-35, Sep. 2025. DOI: https://doi.org/10.1145/3749496
+21. **[R07]** S. R. Elran and A. R. Zoran, “Probabilistic Craft—Materialization of Generated Images Using Digital and Traditional Craft,” Proc. ACM Comput. Graph. Interact. Tech., vol. 7, no. 4, pp. 1-10, Jul. 2024. DOI: https://doi.org/10.1145/3664209
+22. **[R17]** Y. Tao, X. Fu, J. Wu, Z. Bian, A. Zhu, Q. Bao, W. Zheng, Y. Wang, B. Zhu, C. Yang, and C. Zhou, “AIFiligree: A Generative AI Framework for Designing Exquisite Filigree Artworks,” in Proc. of the 2025 CHI Conf. on Human Factors in Computing Systems (CHI ’25), Yokohama, Japan, pp. 1-18, 2025. DOI: https://doi.org/10.1145/3706598.3713281
+23. **[R18]** X. Wu and L. Li, “An Application of Generative AI for Knitted Textile Design in Fashion,” The Design Journal, vol. 27, no. 2, pp. 270-290, 2024. DOI: https://doi.org/10.1080/14606925.2024.2303236
+24. **[R19]** K. Nie, Z. Wang, M. Guo, and H. Xiong, “DisCraft: Exploring the Dis-embodiment of Bamboo Weaving in Generative AI,” in Extended Abstracts of the 2026 CHI Conf. on Human Factors in Computing Systems (CHI EA ’26), Barcelona, Spain, pp. 1-5, 2026. DOI: https://doi.org/10.1145/3772363.3798619
+25. **[R10]** A. R. Zoran, “More than We Can Make: Generative AI, Artistic Forms, and Artistic Becoming,” AI & Society, Oct. 2026 (published online). DOI: https://doi.org/10.1007/s00146-026-03379-x
+26. **[R11]** A. Zoran, “A Manifest for Digital Imperfection,” XRDS: Crossroads, The ACM Magazine for Students, vol. 22, no. 3, pp. 22-27, 2016. DOI: https://doi.org/10.1145/2893491
+27. **[R21]** P. Li, X. Huang, T. Hua, and N. V. Chawla, “CrochetBench: Can Vision-Language Models Move from Describing to Doing in Crochet Domain?,” in Proc. of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), San Diego, CA, USA, pp. 13229-13251, 2026. DOI: https://doi.org/10.18653/v1/2026.acl-long.604
+28. **[R22]** R. Dias and K. Karim, “Translation of User Crochet Patterns to CrochetPARADE Syntax Using Large Language Models,” Proc. AAAI Symp. Ser., vol. 6, no. 1, pp. 200-208, Aug. 2025. DOI: https://doi.org/10.1609/aaaiss.v6i1.36054
+29. **[R25]** K. Pu, T. Zhang, N. Sendhilnathan, S. Freitag, R. Sodhi, and T. R. Jonker, “ProMemAssist: Exploring Timely Proactive Assistance Through Working Memory Modeling in Multi-Modal Wearable Devices,” in Proc. of the 38th Annual ACM Symp. on User Interface Software and Technology (UIST ’25), Busan, Republic of Korea, pp. 1-19, 2025. DOI: https://doi.org/10.1145/3746059.3747770
+30. **[R26]** R. Sigrist, G. Rauter, R. Riener, and P. Wolf, “Augmented Visual, Auditory, Haptic, and Multimodal Feedback in Motor Learning: A Review,” Psychon. Bull. Rev., vol. 20, no. 1, pp. 21-53, 2013. DOI: https://doi.org/10.3758/s13423-012-0333-8
+
+## 추가 문헌 및 변경 사항
+
+- **대기:** `TIIS_Craft_GenAI_Proposal_Draft_v3.docx` 참고문헌 추출 및 기존 목록과 비교.
+- **대기:** `261129 additional references.txt` 전체 항목 추출, 중복 식별 및 확보 우선순위 부여.
+- **대기:** `20261129 (정종문 연세대학교) Advanced AI Technologies.pdf`에서 기술 발전 흐름과 원출처 후보 확인. 강의자료는 참고문헌으로 인용하지 않는다.
+- 개별 논문의 확보, 원문 검토, 주장별 근거 및 최종 인용 여부는 모두 미확인. 원문 확보 후 `.agents/skills/literature-evidence/SKILL.md`에 따라 노트를 작성한다.
+- 기존 제안서가 명시한 권·쪽수 등 미해결 서지사항을 재검증한다. 출판본과 프리프린트를 구분한다.
