@@ -6,9 +6,9 @@
 
 2026-12-06 중간 확인: 당시 `references/`에 Dalsgaard 2026 및 기존 R03·R08 PDF가 더해져 논문 PDF가 8건이었다. Dalsgaard는 본문과 선택 지면을 검토했다. R03·R08은 첫 페이지의 제목·저자·DOI를 추출 텍스트로 대조했으며 본문과 지면은 아직 검토하지 않았다. R03의 둘째 저자는 PDF에 “Partarakis Nikolaos”로 표기되어 기존 목록의 이름 순서와 출판사 서지 대조가 필요하다.
 
-2026-12-06 전체 재대조: 최초 39개 파일 중 PDF 38개와 LaTeX ZIP 1개였다. A5 PDF 2개는 SHA-256까지 일치하여 사용자가 허용한 긴 파일명 중복본을 삭제했다. 현재 PDF 37개와 ZIP 1개, 총 38개 고유 저작의 파일이 있다. v3의 31개 중 28개(그중 R09는 LaTeX 원고), 교수 추천 중 신규 9개, Dalsgaard 1개다. 제안서의 R14·R23·R29는 폴더에 없다. 이는 파일 확보·첫 페이지 중심 식별 결과이지 원문 전체의 내용과 수치가 검증되었다는 뜻이 아니다. 아래 로컬 PDF·ZIP 링크는 OneDrive 작업 폴더를 기준으로 하며 원문을 올리지 않은 GitHub에서는 열리지 않을 수 있다.
+2026-12-06 전체 재대조 및 추가 확보: 최초 39개 파일 중 A5 PDF 2개가 SHA-256까지 일치하여 사용자 허용에 따라 긴 파일명 중복본을 삭제했다. 이후 R29 및 교재 두 권을 추가했다. 현재 PDF 40개와 LaTeX ZIP 1개로 논문 39개 저작과 교재 2권이다. 논문은 v3 31개 중 29개(그중 R09는 LaTeX 원고), 교수 추천 중 신규 9개, Dalsgaard 1개다. 제안서의 R14·R23은 미확보이며 사용자가 다음 날 교내에서 확보할 예정이다. 이는 파일 확보·첫 페이지 중심 식별 결과이지 원문 전체의 내용과 수치가 검증되었다는 뜻이 아니다. 아래 로컬 PDF·ZIP 링크는 OneDrive 작업 폴더를 기준으로 하며 원문을 올리지 않은 GitHub에서는 열리지 않을 수 있다.
 
-이전 30건 대비 v3의 [31]이 추가되었다. R29의 2161–2190쪽은 [서지 기록](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12919163)으로 대조했으며 PDF 본문은 재확인 전이다. R14의 2026년과 366–376쪽은 [저자 소속기관 기록](https://scholar.lib.ntnu.edu.tw/en/publications/a-generative-ai-supported-flipped-classroom-model-for-personalize/)에 부합한다. R12의 제목·저자·DOI는 [J-STAGE 기록](https://www.jstage.jst.go.jp/article/adada/29/2/29_45/_article)과 로컬 PDF 첫 페이지 추출 텍스트로 대조했다.
+이전 30건 대비 v3의 [31]이 추가되었다. R29의 제목·저자·DOI와 2161–2190쪽은 새 PDF의 첫·마지막 페이지 텍스트로 대조했으며 본문 근거 검토는 남아 있다. R14의 2026년과 366–376쪽은 [저자 소속기관 기록](https://scholar.lib.ntnu.edu.tw/en/publications/a-generative-ai-supported-flipped-classroom-model-for-personalize/)에 부합한다. R12의 제목·저자·DOI는 [J-STAGE 기록](https://www.jstage.jst.go.jp/article/adada/29/2/29_45/_article)과 로컬 PDF 첫 페이지 추출 텍스트로 대조했다.
 
 ## v3 참고문헌
 
@@ -17,7 +17,7 @@
 3. **[R08]** S. Fışgın Korkmaz, “Ceramic Design and the Role of Generative AI: A Practice-Based Exploration,” Arts, vol. 15, no. 11, Art. no. 252, Oct. 2026. DOI: https://doi.org/10.3390/arts15110252 — [원문 PDF](../../references/Ceramic%20Design%20and%20the%20Role%20of%20Generative%20AI%20-%20A%20Practice-Based%20Exploration.pdf). 원문 확보, 제목·저자·DOI 추출 텍스트로 대조; 지면·본문·인용 근거 미검토, 노트 미작성.
 4. **[R09]** H. Xu, J. Li, N. Hou, X. Ding, and G. Liu, “Result-Oriented Generation Meets Process-Oriented Creation: Understanding the Tension Between Generative AI and Craft Practice,” Int. J. Hum.–Comput. Interact., pp. 1-24, Sep. 2026 (published online). DOI: https://doi.org/10.1080/10447318.2026.2732483 — [로컬 LaTeX ZIP](../../references/Result-Oriented%20Generation%20Meets%20Process-Oriented%20Creation%20Understanding%20the%20Tension%20Between%20Generative%20AI%20and%20Craft%20Practice.zip) (원고의 제목·저자 확인; DOI 및 출판본과의 판본 일치 미확인)
 5. **[R03]** X. Zabulis, N. Partarakis, V. Manikaki, I. Demeridou, A. Dubois, I. Moreno, V. Bartalesi, N. Pratelli, C. Meghini, S. Manitsaris, and G. Senteri, “A Digitally Enhanced Ethnography for Craft Action and Process Understanding,” Applied Sciences, vol. 15, no. 10, Art. no. 5408, May 2025. DOI: https://doi.org/10.3390/app15105408 — [원문 PDF](../../references/A%20Digitally%20Enhanced%20Ethnography%20for%20Craft%20Action%20and%20Process%20Understanding.pdf). 제목·DOI 및 저자를 첫 페이지 추출 텍스트로 대조; 둘째 저자 이름 순서 확인 필요. 지면·본문·인용 근거 미검토, 노트 미작성.
-6. **[R29]** J. H. Lee and J. Lee, “Generative AI Features and Limitations in Support of Inclusive XR Immersive Learning Environments for Aging and Creative Community Applications,” KSII Transactions on Internet and Information Systems, vol. 20, no. 4, pp. 2161-2190, Apr. 2026. DOI: https://doi.org/10.3837/tiis.2026.04.027 — 폴더 내 원문 없음, [KoreaScience 호 목록](https://koreascience.kr/journal/E1KOBZ/v20n4.page)에서 PDF·HTML 연결 확인.
+6. **[R29]** J. H. Lee and J. Lee, “Generative AI Features and Limitations in Support of Inclusive XR Immersive Learning Environments for Aging and Creative Community Applications,” KSII Transactions on Internet and Information Systems, vol. 20, no. 4, pp. 2161-2190, Apr. 2026. DOI: https://doi.org/10.3837/tiis.2026.04.027 — [로컬 PDF](../../references/Generative%20AI%20Features%20and%20Limitations%20in%20Support%20of%20Inclusive%20XR%20Immersive%20Learning%20Environments%20for%20Aging%20and%20Creative%20Community%20Applications.pdf). 제목·저자·DOI 및 첫·마지막 인쇄 쪽수 텍스트 대조; 본문·인용 근거 미검토.
 7. **[R30]** J. H. Lee and H.-K. Lee, “A Study on the Strategic Collaboration System between Craftspeople and Enterprises for Sustainable Development in the Center of Creative Metropolitan City,” Archives of Design Research, vol. 35, no. 4, pp. 73-89, Nov. 2022. DOI: https://doi.org/10.15187/adr.2022.11.35.4.73 — [로컬 PDF](../../references/A%20Study%20on%20the%20Strategic%20Collaboration%20System%20between%20Craftspeople%20and%20Enterprises%20for%20Sustainable%20Development%20in%20the%20Center%20of%20Creative%20Metropolitan%20City.pdf)
 8. **[R05]** N. Partarakis, P. Koutlemanis, I. Demeridou, D. Zourarakis, A. Makris, A. Roussos, and X. Zabulis, “Externalizing Tacit Craft Knowledge Through Semantic Graphs and Real-Time VR Simulation,” Electronics, vol. 15, no. 6, Art. no. 1294, Mar. 2026. DOI: https://doi.org/10.3390/electronics15061294 — [원문·근거 노트](../literature/notes/R05.md) (부분 확인) — [로컬 PDF](../../references/Externalizing%20Tacit%20Craft%20Knowledge%20Through%20Semantic%20Graphs%20and%20Real-Time%20VR%20Simulation.pdf)
 9. **[R12]** S. Ahn, “Generative Restoration of Traditional Ceramics,” International Journal of Asia Digital Art and Design Association, vol. 29, no. 2, pp. 45-52, 2025. DOI: https://doi.org/10.20668/adada.29.2_45 **[J-STAGE 제목·DOI 확인; 본문 근거 미검토]** — [로컬 PDF](../../references/Generative%20Restoration%20of%20Traditional%20Ceramics.pdf)
@@ -74,8 +74,8 @@
 
 ## 추가 배경 교재
 
-- Jong-Moon Chung, *Emerging Metaverse XR and Video Multimedia Technologies: Modern Streaming and Multimedia Systems and Applications*, Apress, 2023. DOI: https://doi.org/10.1007/978-1-4842-8928-0. 책 판권면 기준; 파일명의 2022와 다름.
-- Jong-Moon Chung, *Emerging Secure Networks, Blockchains and Smart Contract Technologies*, Springer Nature Switzerland, 2024. DOI: https://doi.org/10.1007/978-3-031-65866-2. 책 판권면 기준.
+- Jong-Moon Chung, *Emerging Metaverse XR and Video Multimedia Technologies: Modern Streaming and Multimedia Systems and Applications*, Apress, 2023. DOI: https://doi.org/10.1007/978-1-4842-8928-0. [로컬 PDF](../../references/%28R%29%20Emerging%20Metaverse%20XR%20and%20Video%20Multimedia%20Technologies%20%282022%29.pdf). 판권면 2023년; 파일명 2022와 다름. 현 파일의 판권면 텍스트 대조; 관련 주장과 페이지별 인용 근거는 추가 확인.
+- Jong-Moon Chung, *Emerging Secure Networks, Blockchains and Smart Contract Technologies*, Springer Nature Switzerland, 2024. DOI: https://doi.org/10.1007/978-3-031-65866-2. [로컬 PDF](../../references/%28R%29%20Emerging%20Secure%20Networks%2C%20Blockchains%20and%20Smart%20Contract%20Technologies%20%282024%29.pdf). 판권면 텍스트 대조; 작업 폴더 최상위의 `978-3-031-65866-2.pdf`와 SHA-256 동일. 관련 주장과 페이지별 인용 근거는 추가 확인.
 - 강의자료는 인용 대상이 아니라 출처 탐색을 위한 내부 자료로 사용한다.
 
 ## 추가 문헌
@@ -84,17 +84,16 @@
 
 ## 검증 및 확보 상태
 
-- v3 28건의 로컬 파일을 위 각 항목에 연결했다. R09는 제목과 저자가 일치하는 LaTeX ZIP이며 DOI가 원고에 확인되지 않고 출판본과의 판본 차이는 미확인이다. `content/`·`figures/` 경로와 ZIP 실제 위치가 달라 그대로 PDF로 조판되지는 않는다.
+- v3 29건의 로컬 파일을 위 각 항목에 연결했다. R09는 제목과 저자가 일치하는 LaTeX ZIP이며 DOI가 원고에 확인되지 않고 출판본과의 판본 차이는 미확인이다. `content/`·`figures/` 경로와 ZIP 실제 위치가 달라 그대로 PDF로 조판되지는 않는다.
 - **R14**: 로컬 원문 없음. [저자 소속기관 기록의 서지·초록](https://scholar.lib.ntnu.edu.tw/en/publications/a-generative-ai-supported-flipped-classroom-model-for-personalize/)만 확인. 표본 및 결과 등은 초록의 진술 범위로만 다루고 방법·비교 조건·수치·유지/전이의 본문 확인 전에는 검증 완료로 표시하지 않는다.
 - **R23**: 로컬 원문 없음. [출판사 서지·초록](https://journals.sagepub.com/doi/10.1177/0887302X261487373) 확인, 본문 접근 제한. 초록의 설명 이상의 세부 방법·결과는 확인 전이다.
-- **R29**: 로컬 원문 없음. [KoreaScience 호 목록](https://koreascience.kr/journal/E1KOBZ/v20n4.page)에 서지와 PDF·HTML 링크가 표시되나 이번 확인에서 원문을 내려받거나 본문을 검토하지 않았다.
+- **R29**: 로컬 원문 확보. 첫·마지막 페이지의 텍스트로 서지와 쪽수를 확인했으나 본문 및 인용 근거 검토는 남아 있다.
 - 교수 추천 A1–A6·B7–B12에 해당하는 파일을 확보했다. B8 파일은 arXiv:2601.12538v2; 파일 첫 페이지와 [arXiv v2의 제목](https://arxiv.org/abs/2601.12538)이 달라 버전별 서지를 유지하고 최종 인용 전 확인한다. B7은 arXiv:2412.10047v2다. B9–B12 및 A6은 첫 페이지 중심 식별만 했으며 근거 검증 전이다.
 - 동일한 A5 PDF 두 개 중 SHA-256 동일성을 확인한 뒤 `Is hands-on learning still necessary in the age of AI - A thematic review.pdf`를 사용자 허용에 따라 삭제하고 기존 노트가 참조하는 파일을 남겼다.
-- 두 교재와 강의자료는 이전 작업에서 일부 확인한 기록이 있다. 현재 작업 폴더에는 보안 교재와 강의자료 PDF가 있으나 XR 교재 PDF는 찾지 못했다. 강의자료는 인용하지 않는다.
+- 두 교재는 로컬에 확보했으며 판권면 텍스트를 확인했다. 강의자료도 보유하고 흐름·원출처 탐색에만 사용한다. 두 교재의 구체 주장과 근거 페이지는 인용 전 확인한다.
 
 ## 관리 및 확보 절차
 
-- 보유한 문헌의 본문 및 근거 지면을 순차적으로 확인하고 R14·R23은 합법적인 원문 접근 경로를 추가 확인한다. R29 원문도 확인한다. 출판본·원고·프리프린트의 차이를 구분한다.
+- 보유한 문헌의 본문 및 근거 지면을 순차적으로 확인한다. R14·R23은 사용자가 교내에서 원문을 확보하면 추가한다. R29의 관련 본문도 확인한다. 출판본·원고·프리프린트의 차이를 구분한다.
 - 본 목록을 유일한 문헌 등록부로 사용한다. 신규 문헌, 서지 수정, 추천·확보·검증 상태는 이 문서에만 기록한다. 연구별 근거는 `docs/literature/notes/`에 기록하고 안정적인 ID로 이 목록에 연결한다.
 - 강의자료 자체는 참고문헌으로 인용하지 않는다. 각 주장에 적합한 출판 원문을 확인한다.
-
