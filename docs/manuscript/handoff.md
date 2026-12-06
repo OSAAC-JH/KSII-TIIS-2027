@@ -7,8 +7,9 @@
 ## 현재 원고 상태와 다음 작업
 
 - 잠정 제목은 *Internet-Connected Generative AI for Human Making in Craft: A Critical Review of In-Process Feedback and Learning*이다. 세 연구 질문은 관찰·표현, 피드백·제작자 판단, 수행·학습이다.
-- [Introduction](introduction-draft.md)에 [1]–[10], [Background and Scope](background-and-scope-draft.md)에 새 [11]–[14]를 배정했다. 다음 신규 인용번호는 현재 [15]이며 최신 번호는 [통합 문헌 목록](reference-inventory.md)을 기준으로 한다.
+- [Introduction](introduction-draft.md)과 [Background and Scope](background-and-scope-draft.md)에서 제작 전 설계의 포함 범위와 제작 중 피드백의 근거 기준을 맞췄다. 유리불기 연구 [7]의 원문에서 문서 임베딩의 외부 API 사용을 확인해 Section 2와 [근거 노트](../literature/notes/R02.md)에 반영했다.
+- Introduction의 [1]–[10]과 Background and Scope의 [11]–[14]에 이어 [Review Methodology](review-methodology-draft.md)에 보고 방법의 참고문헌 [15]를 추가했다. 다음 신규 인용번호는 현재 [16]이며 최신 번호는 [통합 문헌 목록](reference-inventory.md)을 기준으로 한다.
 - Section 2의 [Fig. 1 HTML](figures/craft-feedback-framework.html)과 [삽입용 SVG](figures/craft-feedback-framework.svg)는 사례를 분석하는 개념 틀이다. Fig. 1은 연구 결과, 시스템 평가, 검색·선별 건수를 표시하지 않는다.
-- 다음 작업은 Section 3 (Review Methodology)이다. 실제로 확인 가능한 검색·선별 기록부터 정리한다. 검색식·날짜·기준·건수와 아직 수행하지 않은 절차를 구분한다. 초록과 결론은 문헌 종합 결과에 맞춰 작성한다.
+- Section 3에 시드 DOI 30건, 저장된 Crossref 대조, 원문 확보 기록과 선별·추출·종합 계획을 작성했다. 다음 작업은 데이터베이스별 검색식과 기간을 확정·실행하고 검색일·결과·중복 제거·선별 사유를 기록하는 것이다. 제안서의 2인 코딩 파일럿은 실행 기록을 남기고 실제 절차에 맞춰 본문을 갱신한다. 초록과 결론은 문헌 종합 결과에 맞춰 작성한다.
 - 2026-12-06 OneDrive 재대조에서 R14 (woodworking flipped classroom)와 R23 (sewing sequence planning)의 원문은 아직 확인되지 않았다. SIGraDi 2026의 Min과 Hou는 학회 프로그램 원문을 인용했고 최종 DOI와 논문집 쪽수 확인이 남아 있다. 문헌별 결정과 원문 접근 상태는 [통합 문헌 목록](reference-inventory.md)에 둔다.
 - 제공된 [두 TIIS Word 양식](tiis-template-notes.md)은 확인했다. 안내문의 용지 크기와 DOCX의 실제 페이지 설정 차이는 제출 전에 해소한다.

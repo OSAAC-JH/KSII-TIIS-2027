@@ -13,12 +13,12 @@
 ## 본문 인용번호와 서지 관리
 
 - 최종 본문에서 문헌이 **처음 출현하는 순서**대로 `[1]`, `[2]` 등을 부여하며, 재인용 시 동일 번호를 쓴다. References는 본문 번호와 일대일 대응하고 같은 순서로 정렬한다. 본문을 편집해 첫 출현 순서가 바뀌면 전체 번호와 목록을 함께 갱신한다.
-- Sections 1–2 초안에 임시 인용번호 [1]–[14]를 배정했다. 기존 문헌을 다른 절에서 인용할 때는 같은 번호를 쓴다. 다음 신규 문헌은 [15]부터 첫 등장 순서로 배정한다. R01–R30, V31 및 저자–연도 슬러그는 안정적 내부 식별자다. 아래 v3 1–31은 교수 검토 제안서의 당시 순서와의 대조용으로 유지한다.
+- Sections 1–3 초안에 임시 인용번호 [1]–[15]를 배정했다. 기존 문헌을 다른 절에서 인용할 때는 같은 번호를 쓴다. 다음 신규 문헌은 [16]부터 첫 등장 순서로 배정한다. R01–R30, V31 및 저자–연도 슬러그는 안정적 내부 식별자다. 아래 v3 1–31은 교수 검토 제안서의 당시 순서와의 대조용으로 유지한다.
 - 각 항목의 제목·저자·연도·출판정보·DOI 또는 출처 URL과 버전·원문 확인 상태를 관리한다. 검색 데이터베이스의 레코드나 학회 프로그램 ID를 DOI로 취급하지 않는다. 최종 서지 및 주장의 원문 위치는 인용 직전 확인한다.
 
-### Sections 1–2 초안의 임시 번호 대조
+### Sections 1–3 초안의 임시 번호 대조
 
-번호순 참고문헌 [1]–[10]은 [Introduction 초안](introduction-draft.md#references-for-this-introduction), [11]–[14]는 [Background and Scope 초안](background-and-scope-draft.md#new-references-first-cited-in-section-2)에 있다. 본문 편집으로 첫 등장 순서가 바뀌면 본문·참고문헌·대조표를 함께 확인한다.
+번호순 참고문헌 [1]–[10]은 [Introduction 초안](introduction-draft.md#references-for-this-introduction), [11]–[14]는 [Background and Scope 초안](background-and-scope-draft.md#new-references-first-cited-in-section-2), [15]는 [Review Methodology 초안](review-methodology-draft.md#new-reference-first-cited-in-section-3)에 있다. 본문 편집으로 첫 등장 순서가 바뀌면 본문·참고문헌·대조표를 함께 확인한다.
 
 | 임시 번호 | 문헌 ID | 원문과 근거 |
 |---|---|---|
@@ -36,6 +36,7 @@
 | [12] | R06 | [ClayScape](../literature/notes/R06.md) |
 | [13] | Hou 2026 | [Environmental Adaptability in Construction 3D Printing](../literature/notes/hou-2026-environmental-adaptability.md), 정식 DOI·논문집 쪽수 미확인 |
 | [14] | R05 | [Externalizing Tacit Craft Knowledge](../literature/notes/R05.md) |
+| [15] | R28 | [Synthesis Without Meta-analysis reporting guideline](../literature/notes/R28.md) |
 
 Vaswani 2017, Ho 2020, Lewis 2020, Liu 2023은 v3의 31건에 포함되지 않은 기술 배경 원문이다. 제목·저자·연도·학회 및 DOI 또는 원문 URL은 [Introduction의 번호순 서지](introduction-draft.md#references-for-this-introduction)와 위 근거 노트에 수록했다. 네 편의 온라인 원문 본문을 읽었고 로컬에 새로 다운로드하지 않았다. 공예교육 효과의 직접 근거가 아니다.
 
@@ -64,7 +65,7 @@ Vaswani 2017, Ho 2020, Lewis 2020, Liu 2023은 v3의 31건에 포함되지 않�
 - v3 [13] **[R16]** D. Jung and S. Suh, “Enhancing Soft Skills through Generative AI in Sustainable Fashion Textile Design Education,” Sustainability, vol. 16, no. 16, Art. no. 6973, Aug. 2024. DOI: https://doi.org/10.3390/su16166973 — [로컬 PDF](../../references/Enhancing%20Soft%20Skills%20through%20Generative%20AI%20in%20Sustainable%20Fashion%20Textile%20Design%20Education.pdf)
 - v3 [14] **[R27]** N. C. Soderstrom and R. A. Bjork, “Learning Versus Performance: An Integrative Review,” Perspect. Psychol. Sci., vol. 10, no. 2, pp. 176-199, Mar. 2015. DOI: https://doi.org/10.1177/1745691615569000 — [로컬 PDF](../../references/Learning%20Versus%20Performance%20An%20Integrative%20Review.pdf) · [부분 확인 근거 노트](../literature/notes/R27.md).
 - v3 [15] **[R13]** B. H. Limbu, H. Jarodzka, R. Klemke, and M. Specht, “Using Sensors and Augmented Reality to Train Apprentices Using Recorded Expert Performance: A Systematic Literature Review,” Educational Research Review, vol. 25, pp. 1-22, Nov. 2018. DOI: https://doi.org/10.1016/j.edurev.2018.07.001 — [로컬 PDF](../../references/Using%20sensors%20and%20augmented%20reality%20to%20train%20apprentices%20using%20recorded%20expert%20performance.pdf)
-- v3 [16] **[R28]** M. Campbell, J. E. McKenzie, A. Sowden, S. V. Katikireddi, S. E. Brennan, S. Ellis, J. Hartmann-Boyce, R. Ryan, S. Shepperd, J. Thomas, V. Welch, and H. Thomson, “Synthesis Without Meta-analysis (SWiM) in Systematic Reviews: Reporting Guideline,” BMJ, vol. 368, Art. no. l6890, Jan. 2020. DOI: https://doi.org/10.1136/bmj.l6890 — [로컬 PDF](../../references/Synthesis%20without%20meta-analysis%20%28SWiM%29%20in%20systematic%20reviews.pdf)
+- v3 [16] **[R28]** M. Campbell, J. E. McKenzie, A. Sowden, S. V. Katikireddi, S. E. Brennan, S. Ellis, J. Hartmann-Boyce, R. Ryan, S. Shepperd, J. Thomas, V. Welch, and H. Thomson, “Synthesis Without Meta-analysis (SWiM) in Systematic Reviews: Reporting Guideline,” BMJ, vol. 368, Art. no. l6890, Jan. 2020. DOI: https://doi.org/10.1136/bmj.l6890 — [로컬 PDF](../../references/Synthesis%20without%20meta-analysis%20%28SWiM%29%20in%20systematic%20reviews.pdf) · [원문·근거 노트](../literature/notes/R28.md) (적용 범위와 표 1 확인). Section 3 임시 [15].
 - v3 [17] **[R06]** S. Liu, H. C. S. Mok, L. Ling, T. Klein, and R. LC, “ClayScape: A GenAI-Supported Workflow for Designing Chinese Style Ceramics with Clay 3D Printing,” in Proc. of the 2026 ACM Designing Interactive Systems Conference (DIS ’26), Singapore, pp. 2014-2036, 2026. DOI: https://doi.org/10.1145/3800645.3812941 — [로컬 PDF](../../references/ClayScape-%20A%20GenAI-Supported%20Workflow%20for%20Designing%20Chinese%20Style%20Ceramics%20with%20Clay%203D%20Printing.pdf) · [부분 확인 근거 노트](../literature/notes/R06.md).
 - v3 [18] **[R20]** A. Zoran, “Hybrid Basketry: Interweaving Digital Practice within Contemporary Craft,” Leonardo, vol. 46, no. 4, pp. 324-331, Aug. 2013. DOI: https://doi.org/10.1162/LEON_a_00603 — [로컬 PDF](../../references/Hybrid%20Basketry%20-%20Interweaving%20Digital%20Practice.pdf)
 - v3 [19] **[R24]** C. Li, G. Wu, G. Y.-Y. Chan, D. G. Turakhia, S. Castelo Quispe, D. Li, L. Welch, C. Silva, and J. Qian, “Satori 悟り: Towards Proactive AR Assistant with Belief-Desire-Intention User Modeling,” in Proc. of the 2025 CHI Conf. on Human Factors in Computing Systems (CHI ’25), Yokohama, Japan, pp. 1-24, 2025. DOI: https://doi.org/10.1145/3706598.3714188 — [로컬 PDF](../../references/Satori%20%E6%82%9F%E3%82%8A-%20Towards%20Proactive%20AR%20Assistant%20with%20Belief-Desire-Intention%20User%20Modeling.pdf)
