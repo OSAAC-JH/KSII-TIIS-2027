@@ -13,32 +13,56 @@
 ## 본문 인용번호와 서지 관리
 
 - 최종 본문에서 문헌이 **처음 출현하는 순서**대로 `[1]`, `[2]` 등을 부여하며, 재인용 시 동일 번호를 쓴다. References는 본문 번호와 일대일 대응하고 같은 순서로 정렬한다. 본문을 편집해 첫 출현 순서가 바뀌면 전체 번호와 목록을 함께 갱신한다.
-- Sections 1–8 초안의 본문 인용에 [1]–[17]을 배정했다. 기존 문헌을 다른 절에서 인용할 때는 같은 번호를 쓴다. 다음 신규 문헌은 [18]부터 첫 등장 순서로 배정한다. R01–R30, V31 및 저자–연도 슬러그는 안정적 내부 식별자다. 아래 v3 1–31은 교수 검토 제안서의 당시 순서와의 대조용으로 유지한다.
+- Sections 1–8 초안의 본문 인용에 [1]–[41]을 배정했다(2026-12-07 재작성). 기존 문헌을 다른 절에서 인용할 때는 같은 번호를 쓴다. 다음 신규 문헌은 [42]부터 첫 등장 순서로 배정한다. R01–R30, V31 및 저자–연도 슬러그는 안정적 내부 식별자다. 아래 v3 1–31은 교수 검토 제안서의 당시 순서와의 대조용으로 유지한다.
 - 각 항목의 제목·저자·연도·출판정보·DOI 또는 출처 URL과 버전·원문 확인 상태를 관리한다. 검색 데이터베이스의 레코드나 학회 프로그램 ID를 DOI로 취급하지 않는다. 최종 서지 및 주장의 원문 위치는 인용 직전 확인한다.
 
 ### 원고의 본문 인용번호 대조
 
-번호순 서지는 [통합 References](references.md)에 있다. [1]–[10]은 Section 1, [11]은 Section 3, [12]–[14]는 Section 4, [15]–[16]은 Section 5, [17]은 Section 6에서 처음 등장한다.
+번호순 서지는 [통합 References](references.md)에 있다. [1]–[10]은 Section 1, [11]은 Section 3, [12]–[28]은 Section 4, [29]–[32]는 Section 5, [33]–[36]은 Section 6, [37]–[41]은 Section 7에서 처음 등장한다. R09 [28]은 LaTeX 원고판에서 확인한 근거로 쓰였으므로 출판본과 대조해야 한다.
 
 | 임시 번호 | 문헌 ID | 원문과 근거 |
 |---|---|---|
-| [1] | Vaswani 2017 | [Attention Is All You Need](../literature/notes/vaswani-2017-attention.md) |
-| [2] | Ho 2020 | [Denoising Diffusion Probabilistic Models](../literature/notes/ho-2020-diffusion.md) |
-| [3] | Lewis 2020 | [Retrieval-Augmented Generation](../literature/notes/lewis-2020-rag.md) |
-| [4] | Liu 2023 | [Visual Instruction Tuning](../literature/notes/liu-2023-visual-instruction.md) |
-| [5] | R29 | [GenAI and inclusive XR survey](../literature/notes/R29.md) |
-| [6] | R01 | [AI-augmented wheel-throwing](../literature/notes/R01.md) |
-| [7] | R02 | [Craft gestures cross-modal RAG](../literature/notes/R02.md) |
-| [8] | R08 | [Ceramic design and GenAI](../literature/notes/R08.md) |
-| [9] | Min 2026 | [Algorithmic Waves](../literature/notes/min-2026-algorithmic-waves.md); 정식 DOI·논문집 페이지 미확인 |
-| [10] | R27 | [Learning Versus Performance](../literature/notes/R27.md) |
-| [11] | R28 | [Synthesis Without Meta-analysis reporting guideline](../literature/notes/R28.md) |
-| [12] | Reyes 2026 | [Negotiating Complexity](../literature/notes/reyes-2026-negotiating-complexity.md), SIGraDi 프로그램본 |
-| [13] | Hou 2026 | [Environmental Adaptability in Construction 3D Printing](../literature/notes/hou-2026-environmental-adaptability.md), SIGraDi 프로그램본 |
-| [14] | R05 | [Externalizing Tacit Craft Knowledge](../literature/notes/R05.md) |
-| [15] | V31 | [AI-assisted design communication in ceramic-crafts education](../literature/notes/V31.md) |
-| [16] | R06 | [ClayScape](../literature/notes/R06.md) |
-| [17] | R15 | [Using artificial intelligence in craft education](../literature/notes/R15.md) |
+| [1] | Vaswani 2017 | [근거 노트](../literature/notes/vaswani-2017-attention.md) |
+| [2] | Ho 2020 | [근거 노트](../literature/notes/ho-2020-diffusion.md) |
+| [3] | Lewis 2020 | [근거 노트](../literature/notes/lewis-2020-rag.md) |
+| [4] | Liu 2023 | [근거 노트](../literature/notes/liu-2023-visual-instruction.md) |
+| [5] | R29 | [근거 노트](../literature/notes/R29.md) |
+| [6] | R01 | [근거 노트](../literature/notes/R01.md) |
+| [7] | R02 | [근거 노트](../literature/notes/R02.md) |
+| [8] | R08 | [근거 노트](../literature/notes/R08.md) |
+| [9] | Min 2026 | [근거 노트](../literature/notes/min-2026-algorithmic-waves.md) |
+| [10] | R27 | [근거 노트](../literature/notes/R27.md) |
+| [11] | R28 | [근거 노트](../literature/notes/R28.md) |
+| [12] | R03 | [근거 노트](../literature/notes/R03.md) |
+| [13] | Reyes 2026 | [근거 노트](../literature/notes/reyes-2026-negotiating-complexity.md) |
+| [14] | Hou 2026 | [근거 노트](../literature/notes/hou-2026-environmental-adaptability.md) |
+| [15] | R24 | [근거 노트](../literature/notes/R24.md) |
+| [16] | R25 | [근거 노트](../literature/notes/R25.md) |
+| [17] | R04 | [근거 노트](../literature/notes/R04.md) |
+| [18] | R13 | [근거 노트](../literature/notes/R13.md) |
+| [19] | R17 | [근거 노트](../literature/notes/R17.md) |
+| [20] | R18 | [근거 노트](../literature/notes/R18.md) |
+| [21] | R07 | [근거 노트](../literature/notes/R07.md) |
+| [22] | Heyn 2026 | [근거 노트](../literature/notes/heyn-2026-fabricating-scribbles.md) |
+| [23] | R22 | [근거 노트](../literature/notes/R22.md) |
+| [24] | R19 | [근거 노트](../literature/notes/R19.md) |
+| [25] | R21 | [근거 노트](../literature/notes/R21.md) |
+| [26] | R05 | [근거 노트](../literature/notes/R05.md) |
+| [27] | Chung 2023 (교재) | [근거 노트](../literature/notes/chung-2023-metaverse-xr.md) |
+| [28] | R09 | [근거 노트](../literature/notes/xu-2026-result-oriented-generation.md) |
+| [29] | V31 | [근거 노트](../literature/notes/V31.md) |
+| [30] | R11 | [근거 노트](../literature/notes/R11.md) |
+| [31] | R20 | [근거 노트](../literature/notes/R20.md) |
+| [32] | R06 | [근거 노트](../literature/notes/R06.md) |
+| [33] | R15 | [근거 노트](../literature/notes/R15.md) |
+| [34] | R16 | [근거 노트](../literature/notes/R16.md) |
+| [35] | R26 | [근거 노트](../literature/notes/R26.md) |
+| [36] | A6 (Grüger 2025) | [근거 노트](../literature/notes/gruger-2025-enhancing-craftsmanship.md) |
+| [37] | R10 | [근거 노트](../literature/notes/R10.md) |
+| [38] | Dalsgaard 2026 | [근거 노트](../literature/notes/dalsgaard-2026-combinatorial-capture.md) |
+| [39] | A5 (Yu 2026) | [근거 노트](../literature/notes/yu-2026-hands-on-learning.md) |
+| [40] | B10 (Zhen 2024) | [근거 노트](../literature/notes/zhen-2024-3d-vla.md) |
+| [41] | B11 (Yang 2025) | [근거 노트](../literature/notes/yang-2025-thinking-in-space.md) |
 
 Vaswani 2017, Ho 2020, Lewis 2020, Liu 2023은 v3의 31건에 포함되지 않은 기술 배경 원문이다. 제목·저자·연도·학회 및 DOI 또는 원문 URL은 [통합 References](references.md)와 위 근거 노트에 수록했다. 네 편의 온라인 원문 본문을 읽었고 로컬에 새로 다운로드하지 않았다. 공예교육 효과의 직접 근거가 아니다.
 
@@ -58,17 +82,17 @@ Vaswani 2017, Ho 2020, Lewis 2020, Liu 2023은 v3의 31건에 포함되지 않�
 - v3 [4] **[R09]** H. Xu, J. Li, N. Hou, X. Ding, and G. Liu, “Result-Oriented Generation Meets Process-Oriented Creation: Understanding the Tension Between Generative AI and Craft Practice,” Int. J. Hum.–Comput. Interact., pp. 1-24, Sep. 2026 (published online). DOI: https://doi.org/10.1080/10447318.2026.2732483 — [로컬 LaTeX ZIP](../../references/Result-Oriented%20Generation%20Meets%20Process-Oriented%20Creation%20Understanding%20the%20Tension%20Between%20Generative%20AI%20and%20Craft%20Practice.zip) (원고의 제목·저자 확인; DOI 및 출판본과의 판본 일치 미확인) · [원문·근거 노트](../literature/notes/xu-2026-result-oriented-generation.md) (2026-12-07: LaTeX 원고판 근거 노트; DOI가 원고에 없어 출판본 대조 전까지 별도 키로 둠).
 - v3 [5] **[R03]** X. Zabulis, N. Partarakis, V. Manikaki, I. Demeridou, A. Dubois, I. Moreno, V. Bartalesi, N. Pratelli, C. Meghini, S. Manitsaris, and G. Senteri, “A Digitally Enhanced Ethnography for Craft Action and Process Understanding,” Applied Sciences, vol. 15, no. 10, Art. no. 5408, May 2025. DOI: https://doi.org/10.3390/app15105408 — [원문 PDF](../../references/A%20Digitally%20Enhanced%20Ethnography%20for%20Craft%20Action%20and%20Process%20Understanding.pdf) · [부분 확인 근거 노트](../literature/notes/R03.md). 둘째 저자의 이름은 출판사 표기와 소속기관 프로필을 대조해 노트에 기록했다.
 - v3 [6] **[R29]** J. H. Lee and J. Lee, “Generative AI Features and Limitations in Support of Inclusive XR Immersive Learning Environments for Aging and Creative Community Applications,” KSII Transactions on Internet and Information Systems, vol. 20, no. 4, pp. 2161-2190, Apr. 2026. DOI: https://doi.org/10.3837/tiis.2026.04.027 — [로컬 PDF](../../references/Generative%20AI%20Features%20and%20Limitations%20in%20Support%20of%20Inclusive%20XR%20Immersive%20Learning%20Environments%20for%20Aging%20and%20Creative%20Community%20Applications.pdf) · [부분 확인 근거 노트](../literature/notes/R29.md).
-- v3 [7] **[R30]** J. H. Lee and H.-K. Lee, “A Study on the Strategic Collaboration System between Craftspeople and Enterprises for Sustainable Development in the Center of Creative Metropolitan City,” Archives of Design Research, vol. 35, no. 4, pp. 73-89, Nov. 2022. DOI: https://doi.org/10.15187/adr.2022.11.35.4.73 — [로컬 PDF](../../references/A%20Study%20on%20the%20Strategic%20Collaboration%20System%20between%20Craftspeople%20and%20Enterprises%20for%20Sustainable%20Development%20in%20the%20Center%20of%20Creative%20Metropolitan%20City.pdf) · [원문·근거 노트](../literature/notes/R30.md) (2026-12-07: AI·피드백·학습 내용이 없어 연구 범위 밖, 제외 권고).
+- v3 [7] **[R30]** J. H. Lee and H.-K. Lee, “A Study on the Strategic Collaboration System between Craftspeople and Enterprises for Sustainable Development in the Center of Creative Metropolitan City,” Archives of Design Research, vol. 35, no. 4, pp. 73-89, Nov. 2022. DOI: https://doi.org/10.15187/adr.2022.11.35.4.73 — [로컬 PDF](../../references/A%20Study%20on%20the%20Strategic%20Collaboration%20System%20between%20Craftspeople%20and%20Enterprises%20for%20Sustainable%20Development%20in%20the%20Center%20of%20Creative%20Metropolitan%20City.pdf) · [원문·근거 노트](../literature/notes/R30.md) (2026-12-07: AI·피드백·학습 내용이 없어 연구 범위 밖; 2026-12-07 저자 결정으로 제외).
 - v3 [8] **[R05]** N. Partarakis, P. Koutlemanis, I. Demeridou, D. Zourarakis, A. Makris, A. Roussos, and X. Zabulis, “Externalizing Tacit Craft Knowledge Through Semantic Graphs and Real-Time VR Simulation,” Electronics, vol. 15, no. 6, Art. no. 1294, Mar. 2026. DOI: https://doi.org/10.3390/electronics15061294 — [원문·근거 노트](../literature/notes/R05.md) (부분 확인) — [로컬 PDF](../../references/Externalizing%20Tacit%20Craft%20Knowledge%20Through%20Semantic%20Graphs%20and%20Real-Time%20VR%20Simulation.pdf) Section 4 임시 [14].
-- v3 [9] **[R12]** S. Ahn, “Generative Restoration of Traditional Ceramics,” International Journal of Asia Digital Art and Design Association, vol. 29, no. 2, pp. 45-52, 2025. DOI: https://doi.org/10.20668/adada.29.2_45 **[J-STAGE 제목·DOI 확인; 본문 근거 미검토]** — [로컬 PDF](../../references/Generative%20Restoration%20of%20Traditional%20Ceramics.pdf) · [원문·근거 노트](../literature/notes/ahn-2025-generative-restoration.md) (2026-12-07: PDF에 DOI 없음(제목·저자·쪽수 일치, Crossref 조회 404). 생성형 AI가 아닌 입자 시뮬레이션 기반 작업이므로 역할을 [인접]으로 재검토).
+- v3 [9] **[R12]** S. Ahn, “Generative Restoration of Traditional Ceramics,” International Journal of Asia Digital Art and Design Association, vol. 29, no. 2, pp. 45-52, 2025. DOI: https://doi.org/10.20668/adada.29.2_45 **[J-STAGE 제목·DOI 확인; 본문 근거 미검토]** — [로컬 PDF](../../references/Generative%20Restoration%20of%20Traditional%20Ceramics.pdf) · [원문·근거 노트](../literature/notes/ahn-2025-generative-restoration.md) (2026-12-07: PDF에 DOI 없음(제목·저자·쪽수 일치, Crossref 조회 404). 생성형 AI가 아닌 입자 시뮬레이션 기반 작업; 2026-12-07 저자 결정으로 [인접]).
 - v3 [10] **[R23]** H. Park and S. Kim, “Development of an LLM-Based Multi-Agent System for Sewing Sequence Planning,” Clothing and Textiles Research Journal, Sep. 2026 (OnlineFirst). DOI: https://doi.org/10.1177/0887302X261487373 — 원문 미확보, [출판사 초록](https://journals.sagepub.com/doi/10.1177/0887302X261487373)만 확인.
 - v3 [11] **[R14]** H.-C. Lin, “A Generative AI-Supported Flipped Classroom Model for Personalized Skill Training in Engineering Woodworking Education,” in Innovative Technologies and Learning (ICITL 2025), Lecture Notes in Computer Science, vol. 15914, Cham, Switzerland: Springer, pp. 366-376, 2026. DOI: https://doi.org/10.1007/978-3-031-98197-5_39 — 원문 미확보, [서지·초록](https://scholar.lib.ntnu.edu.tw/en/publications/a-generative-ai-supported-flipped-classroom-model-for-personalize/)만 확인.
-- v3 [12] **[R15]** H. Vartiainen and M. Tedre, “Using Artificial Intelligence in Craft Education: Crafting with Text-to-Image Generative Models,” Digital Creativity, vol. 34, no. 1, pp. 1-21, 2023. DOI: https://doi.org/10.1080/14626268.2023.2174557 — [로컬 PDF](../../references/Using%20artificial%20intelligence%20in%20craft%20education%20-%20crafting%20with%20text-to-image%20generative%20models.pdf) · [원문·근거 노트](../literature/notes/R15.md). Section 6 [17].
-- v3 [13] **[R16]** D. Jung and S. Suh, “Enhancing Soft Skills through Generative AI in Sustainable Fashion Textile Design Education,” Sustainability, vol. 16, no. 16, Art. no. 6973, Aug. 2024. DOI: https://doi.org/10.3390/su16166973 — [로컬 PDF](../../references/Enhancing%20Soft%20Skills%20through%20Generative%20AI%20in%20Sustainable%20Fashion%20Textile%20Design%20Education.pdf) · [원문·근거 노트](../literature/notes/R16.md) (2026-12-07: 물리적 제작·수행 검사 없이 사후 자기보고만 있어 역할을 [인접]으로 재검토).
+- v3 [12] **[R15]** H. Vartiainen and M. Tedre, “Using Artificial Intelligence in Craft Education: Crafting with Text-to-Image Generative Models,” Digital Creativity, vol. 34, no. 1, pp. 1-21, 2023. DOI: https://doi.org/10.1080/14626268.2023.2174557 — [로컬 PDF](../../references/Using%20artificial%20intelligence%20in%20craft%20education%20-%20crafting%20with%20text-to-image%20generative%20models.pdf) · [원문·근거 노트](../literature/notes/R15.md). 원고 [33].
+- v3 [13] **[R16]** D. Jung and S. Suh, “Enhancing Soft Skills through Generative AI in Sustainable Fashion Textile Design Education,” Sustainability, vol. 16, no. 16, Art. no. 6973, Aug. 2024. DOI: https://doi.org/10.3390/su16166973 — [로컬 PDF](../../references/Enhancing%20Soft%20Skills%20through%20Generative%20AI%20in%20Sustainable%20Fashion%20Textile%20Design%20Education.pdf) · [원문·근거 노트](../literature/notes/R16.md) (2026-12-07: 물리적 제작·수행 검사 없이 사후 자기보고만 있음; 2026-12-07 저자 결정으로 [인접]).
 - v3 [14] **[R27]** N. C. Soderstrom and R. A. Bjork, “Learning Versus Performance: An Integrative Review,” Perspect. Psychol. Sci., vol. 10, no. 2, pp. 176-199, Mar. 2015. DOI: https://doi.org/10.1177/1745691615569000 — [로컬 PDF](../../references/Learning%20Versus%20Performance%20An%20Integrative%20Review.pdf) · [부분 확인 근거 노트](../literature/notes/R27.md).
 - v3 [15] **[R13]** B. H. Limbu, H. Jarodzka, R. Klemke, and M. Specht, “Using Sensors and Augmented Reality to Train Apprentices Using Recorded Expert Performance: A Systematic Literature Review,” Educational Research Review, vol. 25, pp. 1-22, Nov. 2018. DOI: https://doi.org/10.1016/j.edurev.2018.07.001 — [로컬 PDF](../../references/Using%20sensors%20and%20augmented%20reality%20to%20train%20apprentices%20using%20recorded%20expert%20performance.pdf) · [원문·근거 노트](../literature/notes/R13.md) (2026-12-07: 체계적 리뷰; 의존·소거·유지·전이에 관한 결과 주장 없음).
 - v3 [16] **[R28]** M. Campbell, J. E. McKenzie, A. Sowden, S. V. Katikireddi, S. E. Brennan, S. Ellis, J. Hartmann-Boyce, R. Ryan, S. Shepperd, J. Thomas, V. Welch, and H. Thomson, “Synthesis Without Meta-analysis (SWiM) in Systematic Reviews: Reporting Guideline,” BMJ, vol. 368, Art. no. l6890, Jan. 2020. DOI: https://doi.org/10.1136/bmj.l6890 — [로컬 PDF](../../references/Synthesis%20without%20meta-analysis%20%28SWiM%29%20in%20systematic%20reviews.pdf) · [원문·근거 노트](../literature/notes/R28.md) (적용 범위와 표 1 확인). Section 3 임시 [11].
-- v3 [17] **[R06]** S. Liu, H. C. S. Mok, L. Ling, T. Klein, and RAY LC, “ClayScape: A GenAI-Supported Workflow for Designing Chinese Style Ceramics with Clay 3D Printing,” in Proc. of the 2026 ACM Designing Interactive Systems Conference (DIS ’26), Singapore, pp. 2014-2036, 2026. DOI: https://doi.org/10.1145/3800645.3812941 — [로컬 PDF](../../references/ClayScape-%20A%20GenAI-Supported%20Workflow%20for%20Designing%20Chinese%20Style%20Ceramics%20with%20Clay%203D%20Printing.pdf) · [부분 확인 근거 노트](../literature/notes/R06.md). Section 5 [16].
+- v3 [17] **[R06]** S. Liu, H. C. S. Mok, L. Ling, T. Klein, and RAY LC, “ClayScape: A GenAI-Supported Workflow for Designing Chinese Style Ceramics with Clay 3D Printing,” in Proc. of the 2026 ACM Designing Interactive Systems Conference (DIS ’26), Singapore, pp. 2014-2036, 2026. DOI: https://doi.org/10.1145/3800645.3812941 — [로컬 PDF](../../references/ClayScape-%20A%20GenAI-Supported%20Workflow%20for%20Designing%20Chinese%20Style%20Ceramics%20with%20Clay%203D%20Printing.pdf) · [부분 확인 근거 노트](../literature/notes/R06.md). 원고 [32].
 - v3 [18] **[R20]** A. Zoran, “Hybrid Basketry: Interweaving Digital Practice within Contemporary Craft,” Leonardo, vol. 46, no. 4, pp. 324-331, Aug. 2013. DOI: https://doi.org/10.1162/LEON_a_00603 — [로컬 PDF](../../references/Hybrid%20Basketry%20-%20Interweaving%20Digital%20Practice.pdf) · [원문·근거 노트](../literature/notes/R20.md) (2026-12-07: PDF에 DOI 없음; Crossref 기록과 제목·저자·권호·쪽수 일치로 R20 식별).
 - v3 [19] **[R24]** C. Li, G. Wu, G. Y.-Y. Chan, D. G. Turakhia, S. Castelo Quispe, D. Li, L. Welch, C. Silva, and J. Qian, “Satori 悟り: Towards Proactive AR Assistant with Belief-Desire-Intention User Modeling,” in Proc. of the 2025 CHI Conf. on Human Factors in Computing Systems (CHI ’25), Yokohama, Japan, pp. 1-24, 2025. DOI: https://doi.org/10.1145/3706598.3714188 — [로컬 PDF](../../references/Satori%20%E6%82%9F%E3%82%8A-%20Towards%20Proactive%20AR%20Assistant%20with%20Belief-Desire-Intention%20User%20Modeling.pdf) · [원문·근거 노트](../literature/notes/R24.md) (2026-12-07: 원격 GPT-4V·DALL-E 3와 로컬 모델 혼합, 16명 비교 연구).
 - v3 [20] **[R04]** X. Yu, L. Hu, B. Reichman, D. Chu, R. Chandrupatla, X. Zhang, L. Heck, and T. S. Rosing, “SensorChat: Answering Qualitative and Quantitative Questions during Long-Term Multimodal Sensor Interactions,” Proc. ACM Interact. Mob. Wearable Ubiquitous Technol., vol. 9, no. 3, pp. 1-35, Sep. 2025. DOI: https://doi.org/10.1145/3749496 — [로컬 PDF](../../references/SensorChat%20-%20Answering%20Qualitative%20and%20Quantitative%20Questions%20during%20Long-term%20Multimodal%20Sensor%20Interactions.pdf) · [원문·근거 노트](../literature/notes/R04.md) (2026-12-07: 반응형 질의응답(사전 개입형 아님), 클라우드 2.3초·엣지 10.0초 지연 보고).
@@ -82,7 +106,7 @@ Vaswani 2017, Ho 2020, Lewis 2020, Liu 2023은 v3의 31건에 포함되지 않�
 - v3 [28] **[R22]** R. Dias and K. Karim, “Translation of User Crochet Patterns to CrochetPARADE Syntax Using Large Language Models,” Proc. AAAI Symp. Ser., vol. 6, no. 1, pp. 200-208, Aug. 2025. DOI: https://doi.org/10.1609/aaaiss.v6i1.36054 — [로컬 PDF](../../references/Translation%20of%20User%20Crochet%20Patterns%20to%20CrochetPARADE%20Syntax%20Using%20Large%20Language%20Models.pdf) · [원문·근거 노트](../literature/notes/R22.md) (2026-12-07: PDF에 DOI 없음; Crossref 기록과 제목·저자·권·쪽수 일치로 R22 식별).
 - v3 [29] **[R25]** K. Pu, T. Zhang, N. Sendhilnathan, S. Freitag, R. Sodhi, and T. R. Jonker, “ProMemAssist: Exploring Timely Proactive Assistance Through Working Memory Modeling in Multi-Modal Wearable Devices,” in Proc. of the 38th Annual ACM Symp. on User Interface Software and Technology (UIST ’25), Busan, Republic of Korea, pp. 1-19, 2025. DOI: https://doi.org/10.1145/3746059.3747770 — [로컬 PDF](../../references/ProMemAssist%20-%20Exploring%20Timely%20Proactive%20Assistance%20Through%20Working%20Memory%20Modeling%20in%20Multi-Modal%20Wearable%20Devices.pdf) · [원문·근거 노트](../literature/notes/R25.md) (2026-12-07: 12명 비교 연구, LLM 처리 위치·지연 미보고).
 - v3 [30] **[R26]** R. Sigrist, G. Rauter, R. Riener, and P. Wolf, “Augmented Visual, Auditory, Haptic, and Multimodal Feedback in Motor Learning: A Review,” Psychon. Bull. Rev., vol. 20, no. 1, pp. 21-53, 2013. DOI: https://doi.org/10.3758/s13423-012-0333-8 — [로컬 PDF](../../references/Augmented%20visual%2C%20auditory%2C%20haptic%2C%20and%20multimodal%20feedback%20in%20motor%20learning.pdf) · [원문·근거 노트](../literature/notes/R26.md) (2026-12-07: 서술적 리뷰; guidance hypothesis와 소거·유지·전이 정의).
-- v3 [31] **[V31]** W. Kang, H.-S. Lee, and J.-H. Hong, “AI-assisted design communication in ceramic-crafts education: Investigating image generation tools for concept representation and pedagogical practice,” Computers & Education, vol. 239, Art. no. 105419, Dec. 2025. DOI: https://doi.org/10.1016/j.compedu.2025.105419 — [로컬 PDF](../../references/AI-assisted%20design%20communication%20in%20ceramic-crafts%20education%20-%20Investigating%20image%20generation%20tools%20for%20concept%20representation%20and%20pedagogical%20practice.pdf) · [원문·근거 노트](../literature/notes/V31.md). Section 5 [15].
+- v3 [31] **[V31]** W. Kang, H.-S. Lee, and J.-H. Hong, “AI-assisted design communication in ceramic-crafts education: Investigating image generation tools for concept representation and pedagogical practice,” Computers & Education, vol. 239, Art. no. 105419, Dec. 2025. DOI: https://doi.org/10.1016/j.compedu.2025.105419 — [로컬 PDF](../../references/AI-assisted%20design%20communication%20in%20ceramic-crafts%20education%20-%20Investigating%20image%20generation%20tools%20for%20concept%20representation%20and%20pedagogical%20practice.pdf) · [원문·근거 노트](../literature/notes/V31.md). 원고 [29].
 
 ## 교수 추천 문헌: 분류·활용 및 확인할 사항
 
@@ -141,7 +165,7 @@ Vaswani 2017, Ho 2020, Lewis 2020, Liu 2023은 v3의 31건에 포함되지 않�
 - 동일한 A5 PDF 두 개 중 SHA-256 동일성을 확인한 뒤 `Is hands-on learning still necessary in the age of AI - A thematic review.pdf`를 사용자 허용에 따라 삭제하고 기존 노트가 참조하는 파일을 남겼다.
 - 두 교재는 로컬에 확보했으며 판권면 텍스트를 확인했다. 강의자료도 보유하고 흐름·원출처 탐색에만 사용한다. 두 교재의 구체 주장과 근거 페이지는 인용 전 확인한다.
 
-- 2026-12-07 OneDrive `references/`의 PDF 45개와 ZIP 1개 모두에 근거 노트가 있다. 이날 27편을 새로 작성했다(R04, R07, R10, R11, R13, R16–R22, R24–R26, R30, A6, B7–B12, 교재 2권, R09 LaTeX 원고, R12 후보). 숫자·표본·표 근거는 렌더링한 지면에서 확인했고, 텍스트로만 확인한 항목은 각 노트에 따로 표시했다. 남은 판단: R12·R09 노트를 R 번호로 병합할지, R12·R16의 역할을 [인접]으로 바꿀지, R30을 제외할지. 원문 내부 불일치(예: B7 표 4와 본문의 75.5%·76.5%, R24 그림 7 캡션의 참가자 수, R13의 포함 편수)는 각 노트의 미확인 사항에 기록했다.
+- 2026-12-07 OneDrive `references/`의 PDF 45개와 ZIP 1개 모두에 근거 노트가 있다. 이날 27편을 새로 작성했다(R04, R07, R10, R11, R13, R16–R22, R24–R26, R30, A6, B7–B12, 교재 2권, R09 LaTeX 원고, R12 후보). 숫자·표본·표 근거는 렌더링한 지면에서 확인했고, 텍스트로만 확인한 항목은 각 노트에 따로 표시했다. 저자 결정(2026-12-07): R30은 연구 범위 밖으로 제외한다. R12와 R16은 [인접]으로 둔다. R12·R09 노트는 출판본 대조 전까지 별도 키로 유지한다. 원문 내부 불일치(예: B7 표 4와 본문의 75.5%·76.5%, R24 그림 7 캡션의 참가자 수, R13의 포함 편수)는 각 노트의 미확인 사항에 기록했다.
 
 ## 관리 및 확보 절차
 
