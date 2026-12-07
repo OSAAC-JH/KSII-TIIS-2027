@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 414" width="960" height="414" role="img" aria-labelledby="rq3-assessment-conditions-title rq3-assessment-conditions-desc" font-family="Arial, sans-serif">
+  <title id="rq3-assessment-conditions-title">Assessment conditions and learning claims</title>
+  <desc id="rq3-assessment-conditions-desc">With guidance available, the test measures assisted performance. Without the focal guidance, tests can examine immediate independent performance, retention after a delay, or transfer to a changed task.</desc>
+  <defs>
+    <marker id="assessment-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0L10 5L0 10Z" fill="#24538a"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="960" height="414" fill="#fff"/>
+  <g fill="#24538a" font-size="22" font-weight="700">
+    <text x="32" y="40">Support during the test</text>
+    <text x="356" y="40">Task and timing</text>
+    <text x="680" y="40">Outcome examined</text>
+  </g>
+  <path d="M32 54H928" stroke="#89a7c4" stroke-width="1.5"/>
+  <g stroke="#7994ad" stroke-width="1.5" fill="#fff">
+    <rect x="32" y="76" width="244" height="61" rx="5"/>
+    <rect x="32" y="237" width="244" height="69" rx="5"/>
+    <rect x="356" y="76" width="244" height="61" rx="5"/>
+    <rect x="356" y="170" width="244" height="61" rx="5"/>
+    <rect x="356" y="242" width="244" height="61" rx="5"/>
+    <rect x="356" y="316" width="244" height="61" rx="5"/>
+  </g>
+  <g stroke="#24538a" stroke-width="1.5" fill="#edf4fb">
+    <rect x="680" y="76" width="248" height="61" rx="5"/>
+    <rect x="680" y="170" width="248" height="61" rx="5"/>
+    <rect x="680" y="242" width="248" height="61" rx="5"/>
+    <rect x="680" y="316" width="248" height="61" rx="5"/>
+  </g>
+  <g stroke="#24538a" stroke-width="2" fill="none" marker-end="url(#assessment-arrow)">
+    <path d="M276 106H355"/>
+    <path d="M600 106H679"/>
+    <path d="M324 200H355"/>
+    <path d="M276 272H355"/>
+    <path d="M324 346H355"/>
+    <path d="M600 200H679"/>
+    <path d="M600 272H679"/>
+    <path d="M600 346H679"/>
+  </g>
+  <path d="M324 200V346" stroke="#24538a" stroke-width="2" fill="none"/>
+  <g fill="#17202a" font-size="20">
+    <text x="48" y="113">Guidance available</text>
+    <text x="48" y="265"><tspan x="48">Focal guidance</tspan><tspan x="48" dy="23">withdrawn</tspan></text>
+    <text x="372" y="101"><tspan x="372">Task with</tspan><tspan x="372" dy="23">assistance</tspan></text>
+    <text x="372" y="195"><tspan x="372">Same task</tspan><tspan x="372" dy="23">immediately</tspan></text>
+    <text x="372" y="267"><tspan x="372">Same task</tspan><tspan x="372" dy="23">after a delay</tspan></text>
+    <text x="372" y="341"><tspan x="372">Changed task</tspan><tspan x="372" dy="23">or conditions</tspan></text>
+  </g>
+  <g fill="#163a60" font-size="20" font-weight="700">
+    <text x="696" y="101"><tspan x="696">Assisted</tspan><tspan x="696" dy="23">performance</tspan></text>
+    <text x="696" y="195"><tspan x="696">Independent</tspan><tspan x="696" dy="23">performance</tspan></text>
+    <text x="696" y="279">Retention</text>
+    <text x="696" y="353">Transfer</text>
+  </g>
+</svg>

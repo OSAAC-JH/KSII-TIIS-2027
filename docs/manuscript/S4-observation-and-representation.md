@@ -46,11 +46,3 @@ The clay printer illustrates why an API alone leaves the deployment question ope
 ## 4.5 What Remains Unobserved
 
 A source can support one kind of guidance while leaving relevant material conditions unresolved. Wheel-throwing participants reported that shape-based guidance gave them little information about water use, hand pressure, and wheel speed. Some looked for those cues in expert demonstrations [6]. In clay printing, Hou et al. likewise note that visible surface images cannot establish interlayer bonding or internal mechanical properties [13]. Expert examples can show how an action is usually performed, and maker descriptions can make a goal explicit. The cases show why each claim about guidance needs to specify the state or action represented, when it was represented, and how the information was obtained. Section 5 uses that distinction to examine the grounds for guidance and the maker's decisions.
-
-## New References First Cited in Section 4
-
-[12] M. Reyes, M. Arnett, Á. Arroyo, Y. Mosqueira, and C. Torres, “Negotiating Complexity: Hybrid Computational Mediation for Non-Standard Timber Robotic Fabrication,” presented at SIGraDi 2026, Santiago, Chile, Nov. 18–20, 2026. [Conference program paper, ID 643](https://submission2026.sigradi.org/openconf/modules/request.php?action=view.php&file=1%2F643.pdf&id=643&module=oc_program).
-
-[13] R. Hou, S. Aşut, and C. Andriotis, “Environmental Adaptability in Construction 3D Printing: A Machine Learning-Based Process Control Framework,” presented at SIGraDi 2026, Santiago, Chile, Nov. 18–20, 2026. [Conference program paper, ID 387](https://submission2026.sigradi.org/openconf/modules/request.php?action=view.php&file=1%2F387.pdf&id=387&module=oc_program).
-
-[14] N. Partarakis, P. Koutlemanis, I. Demeridou, D. Zourarakis, A. Makris, A. Roussos, and X. Zabulis, “Externalizing Tacit Craft Knowledge Through Semantic Graphs and Real-Time VR Simulation,” *Electronics*, vol. 15, no. 6, Art. no. 1294, Mar. 2026. [Article (CrossRef Link)](https://doi.org/10.3390/electronics15061294).

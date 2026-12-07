@@ -40,7 +40,7 @@ For guidance and judgment (RQ2), we will first code the provider of each piece o
 
 We will code judgment apart from provision by recording who proposed a change, who set the criterion, which component applied it, and who decided how to act (Section 2.3). We will code the criterion as a target geometry, a functional requirement, or an intent the maker expressed. We will record whether the maker accepts, rejects, corrects, preserves, or extends a variation only when the study documents that choice. For a generated design, we will code how the study validates it: by visual inspection, expert judgment of feasibility, an executable procedure, or a completed physical artifact.
 
-For evaluation (RQ3), we will record the fields in Table 2 and classify each assessment of makers as assisted performance, independent judgment, retention, or transfer, following Fig. 1. Technical evaluations that involve no maker form a separate category.
+For evaluation (RQ3), we will record the fields in Table 2 for each reported outcome. We will distinguish technical performance, maker experience, and the quality or feasibility of a design or artifact from assisted task performance, independent performance or judgment, retention, and transfer. We will classify each outcome under the support, task, and timing conditions in which it was assessed.
 
 Entries will use *unreported*, *not assessed*, or *not applicable* according to the evidence for each field. We will code a processing location, a guidance provider, or a maker decision only when a report states it. Two reviewers will pilot the codebook on six seed studies that together cover live sensing, retrieval of expert records, simulation, and instructor-mediated feedback, and will reconcile differences before applying it to the full set.
 
@@ -64,7 +64,3 @@ For RQ1, we will cross-tabulate the information a system uses (its sources, timi
 For RQ2, we will compare direct system guidance with guidance that an instructor mediates, and compare who sets the criteria for correction, who interprets the variation, and who decides how to act. In design and fabrication studies, RQ2 also covers how each study validates a generated representation through fabrication procedures and physical outcomes.
 
 For RQ3, we will compare technical performance, maker experience, the quality of finished work, and physical task performance alongside any assessments of independent judgment, delayed retention, or transfer. Each comparison will preserve the reported units, denominators, and evaluation conditions and identify where differences in study design limit inference.
-
-## New Reference First Cited in Section 3
-
-[11] M. Campbell, J. E. McKenzie, A. Sowden, S. V. Katikireddi, S. E. Brennan, S. Ellis, J. Hartmann-Boyce, R. Ryan, S. Shepperd, J. Thomas, V. Welch, and H. Thomson, “Synthesis Without Meta-analysis (SWiM) in Systematic Reviews: Reporting Guideline,” *BMJ*, vol. 368, Art. no. l6890, Jan. 2020. [Article (CrossRef Link)](https://doi.org/10.1136/bmj.l6890).

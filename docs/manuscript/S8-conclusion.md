@@ -1,0 +1,5 @@
+# 8. Conclusion
+
+The cases illustrate three conditions for interpreting generative artificial intelligence support in physical craft. The information source must represent the aspect of the work that the guidance addresses. The judgment criterion must be interpretable in relation to the maker's task and intent. The assessment must match the claim about making or learning. Current measurements, retrieved expert records, and maker-provided inputs can each inform guidance, and internet services can support specific components of those workflows.
+
+The comparisons show how makers select and adapt a design, interpret guidance, and decide whether to change or preserve a material variation. They also show why retrieval performance, a completed artifact, and assisted task performance answer different questions. Evidence of independent learning requires an assessment that specifies which support is available, when testing occurs, and whether the task changes. Recording these conditions makes it possible to judge what connected guidance contributes to craft practice and education.
