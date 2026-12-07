@@ -2,7 +2,7 @@
 
 ## 3.1 Review Design and Evidence Roles
 
-We conduct a structured narrative review rather than a meta-analysis. The candidate studies differ in craft, material, system function, and evaluation design, and they share no common outcome measure. We therefore compare studies through the framework in Section 2 and report the synthesis using selected items from the Synthesis Without Meta-analysis (SWiM) guideline of Campbell et al. [11].
+We conduct a structured narrative review rather than a meta-analysis. The candidate studies differ in craft, material, system function, and evaluation design, and they share no common outcome measure. We therefore compare studies through the framework in Section 2 and report the synthesis using selected items from the Synthesis Without Meta-analysis (SWiM) guideline of Campbell et al. [13].
 
 Sources enter the review in one of three roles, defined in **Table 1**: core studies, adjacent studies, and conceptual or methodological sources. Only core studies count as evidence about GenAI in physical craft. We assign each source to one role during screening and report the assignment with the study characteristics.
 
@@ -24,7 +24,7 @@ We plan to search ACM Digital Library, IEEE Xplore, Scopus, and Web of Science a
 
 We will remove duplicate records using a recorded matching rule, screen titles and abstracts, and assess potentially eligible reports in full text. We will record counts at each stage and the reason for each full-text exclusion. We will list a report whose full text we cannot obtain as awaiting retrieval, not as excluded. A flow diagram will report the counts once screening is complete.
 
-A core study must meet the condition in Table 1. A physical craft task involves a maker shaping, assembling, or finishing material through skilled action. Digitally controlled fabrication falls within this scope when the maker interprets material behavior and makes decisions that affect the work. Eligible GenAI uses span craft practice and education, including design before fabrication. Internet connectivity is not an eligibility condition; we will code it for every included function (Section 3.4).
+A core study must meet the condition in Table 1. A physical craft task involves a maker shaping, assembling, or finishing material through skilled action. Digitally controlled fabrication falls within this scope when the maker interprets material behavior and makes decisions that affect the work. Eligible GenAI uses span craft practice and education, including design before fabrication. A study of industrial partnerships alone falls outside this scope. For example, Lee and Lee classify partnerships by the craftsperson’s contribution to product development [14]. We will code internet connectivity for every included function (Section 3.4).
 
 We will code a function as in-process feedback only when a report identifies both the information about the current task that informed the guidance and the point during physical work at which the maker received it (Section 2.1). We will code separately guidance delivered after a task and guidance whose information source the report does not identify.
 
@@ -57,7 +57,7 @@ Entries will use *unreported*, *not assessed*, or *not applicable* according to 
 
 ## 3.5 Cross-Study Synthesis
 
-We will organize the synthesis by the three research questions. Following the selected SWiM items [11], we will explain the study groupings and comparison methods, identify which studies contribute to each comparison, and discuss the limitations of the synthesis. Adjacent studies will appear only in comparisons labeled as such and will not support conclusions about GenAI in physical craft.
+We will organize the synthesis by the three research questions. Following the selected SWiM items [13], we will explain the study groupings and comparison methods, identify which studies contribute to each comparison, and discuss the limitations of the synthesis. Adjacent studies will appear only in comparisons labeled as such and will not support conclusions about GenAI in physical craft.
 
 For RQ1, we will cross-tabulate the information a system uses (its sources, timing, and coverage) and the representations it derives from that information against the provider, timing, and target of its guidance. For each function, we will note whether the report links the guidance to its source, whether the source captures the state the guidance addresses, and whether the evaluation tests the guidance against that state. We will compare connected components by function and processing location and identify which guidance depends on a remote service.
 

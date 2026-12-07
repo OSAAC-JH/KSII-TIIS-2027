@@ -8,7 +8,7 @@ We use *in-process feedback* for guidance that draws on information about the cu
 
 Information about the current task can come from a measurement of the work or from the maker's own description; guidance can also draw on expert records relevant to the task. Each source reaches different aspects of the work. The wheel-throwing system captured the clay outline with a webcam and compared it with a stored target shape [6]. Participants reported that this shape-based feedback lacked explicit information about water, hand pressure, and wheel speed, but some inferred appropriate water use, speed, and pressure from expert videos in the same system [6].
 
-The glassblowing system instead answers questions that apprentices ask during independent study by retrieving annotated expert video and teaching material [7]. It draws on documented practice, not on an observation of the learner's current movement. For RQ1, we therefore compare the information a system obtains with the states and actions its guidance addresses.
+Support can also occur before fabrication. In Park and Kim’s system for planning sewing sequences, an expert helps resolve assembly decisions when the production rules and pattern metadata are insufficient [12]. For RQ1, we compare what each system knows about the task with the states and actions its guidance addresses.
 
 ## 2.2 Internet Connectivity in Craft Workflows
 
@@ -22,7 +22,7 @@ Neither report measures response delay or how a lost connection affects guidance
 
 System and maker can apply different criteria to the same variation. The wheel-throwing overlay marked where the learner should push the clay inward or pull it outward to match the target shape [6]. In the brass machining case, the maker examined the surface after each of nine finishing passes and adjusted the cutting angle and stepover (the lateral spacing between adjacent tool paths) so that the interference pattern served the intended composition [9]. For RQ2, we therefore examine who sets the criterion, which component applies it, and who decides how to act.
 
-The evaluation panel separates assisted performance from independent judgment, retention, and transfer, because performance observed during practice can be an unreliable indicator of durable learning [10]. For RQ3, we record whether a study assessed outcomes with assistance, without assistance, or after a delay. Fig. 1 is an analytical tool: it does not depict study results, system evaluations, or screening counts.
+The evaluation panel separates assisted performance from independent judgment, retention, and transfer, because performance observed during practice can be an unreliable indicator of durable learning [11]. For RQ3, we record whether a study assessed outcomes with assistance, without assistance, or after a delay. Fig. 1 is an analytical tool: it does not depict study results, system evaluations, or screening counts.
 
 ![Information from the current task, expert records, and maker input may support system guidance. Makers also observe the work directly. Their decisions can change the work, while evaluation examines assisted performance and independent learning.](figures/craft-feedback-framework.svg)
 

@@ -2,9 +2,9 @@
 
 ## 식별 및 접근
 - 저자 / 연도 / 출판처: Seongmo Ahn (Seoul National University) / 2025(PDF 1쪽: Received 2025-02-23, Accepted 2025-06-23) / *International Journal of Asia Digital Art & Design*(PDF 머리의 학술지 로고). PDF에 권·호는 인쇄되어 있지 않고 쪽 번호는 45–52다.
-- DOI / URL: PDF 본문·메타데이터에 DOI가 없다(`pdfinfo`, 추출 텍스트 검색 결과). 통합 문헌 목록은 이 저작을 R12(10.20668/adada.29.2_45, vol. 29 no. 2, pp. 45–52)로 등록하고 J-STAGE 기록으로 제목·저자·DOI를 대조했다고 적었다. 제목·저자·쪽 범위(45–52)는 이 PDF와 일치한다. `data/crossref_check.json`의 R12 조회는 HTTP 404로 실패했다. 작업 규칙상 PDF 자체에서 DOI를 확인하지 못했으므로 R 번호 대신 슬러그로 두었다. **R12와 동일 저작일 가능성이 높으나 DOI 대조 후 병합 여부를 결정해야 한다.**
+- DOI / URL: PDF 본문·메타데이터에 DOI가 없다(`pdfinfo`, 추출 텍스트 검색 결과). 통합 문헌 목록은 이 저작을 R12(10.20668/adada.29.2_45, vol. 29 no. 2, pp. 45–52)로 등록하고 J-STAGE 기록으로 제목·저자·DOI를 대조했다고 적었다. 제목·저자·쪽 범위(45–52)는 이 PDF와 일치한다. `data/crossref_check.json`의 R12 조회는 HTTP 404로 실패했다. 작업 규칙상 PDF 자체에서 DOI를 확인하지 못했으므로 R 번호 대신 슬러그로 두었다. J-STAGE 출판본에서 제목·저자·권호·쪽 범위·DOI를 확인했고, 인쇄 49–51쪽의 §4.2와 그림 9–15를 로컬 PDF와 대조했다. 통합 문헌 목록의 R12에 이 노트를 연결한다.
 - 원문 파일: [Generative Restoration of Traditional Ceramics.pdf](../../../references/Generative%20Restoration%20of%20Traditional%20Ceramics.pdf)
-- 버전: 학술지 조판본으로 보인다(로고·접수/채택일·CC BY 4.0 표기). 출판사 사이트와 대조하지 않았다.
+- 버전: 출판본. [J-STAGE 서지](https://www.jstage.jst.go.jp/article/adada/29/2/29_45/_article) · [공식 원문 PDF](https://www.jstage.jst.go.jp/article/adada/29/2/29_45/_pdf).
 - 확인 범위: 원문 전체(8쪽).
 - 읽기 방법과 제약: `pdftotext -layout` 추출 후 PDF 1·5·6·7·8쪽을 80 dpi로 지면 확인했다. 인쇄 쪽 = PDF 쪽 + 44.
 - 확인일: 2026-12-07
@@ -39,5 +39,5 @@
 - 비교 논점: R11 digital imperfection, Zoran의 Hybrid Reassemblage(본문 PDF 4쪽에서 언급; 별도 확인 필요), R07(같은 Zoran 계열의 실물화)과 연결. 'generative'라는 용어가 GenAI와 다르다는 점을 본문에서 명확히 한다.
 
 ## 미확인 사항과 후속 작업
-- DOI 10.20668/adada.29.2_45와 권·호(29(2))를 출판사 기록과 대조해 R12로 병합할지 결정(통합 문헌 목록의 J-STAGE 대조 기록 재확인).
-- 통합 문헌 목록의 출판 연도(2025)와 일치하나 정식 발행일은 미확인.
+- J-STAGE 표기 연도는 2025년이며 온라인 공개일은 2025-07-09다.
+- 원고 §5.3 [33]에서 파단 경계를 확장하는 인접 사례로 사용했다.
