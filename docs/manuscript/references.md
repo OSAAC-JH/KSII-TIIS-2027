@@ -14,7 +14,7 @@
 
 [7] T. Akbas, A. Glushkova, and S. Manitsaris, “Cross-Modal Retrieval-Augmented Generation for Craft Gestures Learning: Enabling Dialogue with Multimodal Pedagogical Contents,” in *Proc. 10th International Conference on Movement and Computing*, pp. 1–5, 2026. [Article (CrossRef Link)](https://doi.org/10.1145/3802842.3802892).
 
-[8] S. Fışgın Korkmaz, “Ceramic Design and the Role of Generative AI: A Practice-Based Exploration,” *Arts*, vol. 15, no. 11, art. 252, 2026. [Article (CrossRef Link)](https://doi.org/10.3390/arts15110252).
+[8] S. Fışgın Korkmaz, “Ceramic Design and the Role of Generative AI: A Practice-Based Exploration,” *Arts*, vol. 15, no. 11, Art. no. 252, 2026. [Article (CrossRef Link)](https://doi.org/10.3390/arts15110252).
 
 [9] B. Min, “Algorithmic Waves and Physical Moiré: Time-Parametric Generative Design and the Dialectic of Digital Craftsmanship,” presented at SIGraDi 2026, Santiago, Chile, Nov. 18–20, 2026. [Conference program paper, ID 140](https://submission2026.sigradi.org/openconf/modules/request.php?action=view.php&file=1%2F140.pdf&id=140&module=oc_program).
 
@@ -28,8 +28,8 @@
 
 [14] N. Partarakis, P. Koutlemanis, I. Demeridou, D. Zourarakis, A. Makris, A. Roussos, and X. Zabulis, “Externalizing Tacit Craft Knowledge Through Semantic Graphs and Real-Time VR Simulation,” *Electronics*, vol. 15, no. 6, Art. no. 1294, Mar. 2026. [Article (CrossRef Link)](https://doi.org/10.3390/electronics15061294).
 
-[15] W. Kang, H.-S. Lee, and J.-H. Hong, “AI-assisted design communication in ceramic-crafts education: Investigating image generation tools for concept representation and pedagogical practice,” *Computers & Education*, vol. 239, art. 105419, Dec. 2025. [Article (CrossRef Link)](https://doi.org/10.1016/j.compedu.2025.105419).
+[15] W. Kang, H.-S. Lee, and J.-H. Hong, “AI-Assisted Design Communication in Ceramic-Crafts Education: Investigating Image Generation Tools for Concept Representation and Pedagogical Practice,” *Computers & Education*, vol. 239, Art. no. 105419, Dec. 2025. [Article (CrossRef Link)](https://doi.org/10.1016/j.compedu.2025.105419).
 
 [16] S. Liu, H. C. S. Mok, L. Ling, T. Klein, and RAY LC, “ClayScape: A GenAI-Supported Workflow for Designing Chinese Style Ceramics with Clay 3D Printing,” in *Proc. ACM Designing Interactive Systems Conference*, Singapore, pp. 2014–2036, 2026. [Article (CrossRef Link)](https://doi.org/10.1145/3800645.3812941).
 
-[17] H. Vartiainen and M. Tedre, “Using artificial intelligence in craft education: crafting with text-to-image generative models,” *Digital Creativity*, vol. 34, no. 1, pp. 1–21, 2023. [Article (CrossRef Link)](https://doi.org/10.1080/14626268.2023.2174557).
+[17] H. Vartiainen and M. Tedre, “Using Artificial Intelligence in Craft Education: Crafting with Text-to-Image Generative Models,” *Digital Creativity*, vol. 34, no. 1, pp. 1–21, 2023. [Article (CrossRef Link)](https://doi.org/10.1080/14626268.2023.2174557).

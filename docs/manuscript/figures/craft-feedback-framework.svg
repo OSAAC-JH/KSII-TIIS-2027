@@ -26,7 +26,7 @@
       </g>
       <g fill="none" stroke="#24538a" stroke-width="2.5" marker-end="url(#craft-feedback-framework-arrow-blue)">
         <path d="M156 116 V88 Q156 80 164 80 H776 Q784 80 784 88 V172"/>
-        <path d="M584 240 H656"/>
+        <path d="M600 240 H656"/>
         <path d="M840 312 V396 Q840 404 832 404 H24 Q16 404 16 396 V156 Q16 148 24 148 H32" stroke="#475569" stroke-dasharray="7 5" marker-end="url(#craft-feedback-framework-arrow)"/>
       </g>
       <g font-size="18" font-weight="700" text-anchor="middle">
@@ -39,7 +39,7 @@
         <rect x="32" y="116" width="260" height="64" rx="6"/>
         <rect x="32" y="208" width="260" height="64" rx="6"/>
         <rect x="32" y="300" width="260" height="64" rx="6"/>
-        <rect x="360" y="172" width="224" height="140" rx="6"/>
+        <rect x="360" y="172" width="240" height="140" rx="6"/>
         <rect x="992" y="172" width="256" height="140" rx="6"/>
       </g>
       <rect x="656" y="172" width="260" height="140" rx="6" fill="#edf4fc" stroke="#24538a" stroke-width="2.5"/>
@@ -47,7 +47,7 @@
         <text x="48" y="141">Current task</text>
         <text x="48" y="233">Expert records</text>
         <text x="48" y="325">Maker input</text>
-        <text x="376" y="208">System advice</text>
+        <text x="376" y="208">System guidance</text>
         <text x="672" y="208" fill="#24538a">Maker judgment</text>
         <text x="1008" y="208">Evidence assessed</text>
       </g>

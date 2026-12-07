@@ -18,7 +18,7 @@ Neither report measures response delay or how a lost connection affects guidance
 
 ## 2.3 Framework for Analysis
 
-**Fig. 1** links information sources to system advice, maker judgment, and evaluation; the three groups correspond to RQ1, RQ2, and RQ3. The maker can observe the material directly and decide whether to correct, preserve, or extend a variation. The dashed arrow shows how that action can change the material state that the maker or system observes next.
+**Fig. 1** links information sources to system guidance, maker judgment, and evaluation; the three groups correspond to RQ1, RQ2, and RQ3. The maker can observe the material directly and decide whether to correct, preserve, or extend a variation. The dashed arrow shows how that action can change the material state that the maker or system observes next.
 
 System and maker can apply different criteria to the same variation. The wheel-throwing overlay marked where the learner should push the clay inward or pull it outward to match the target shape [6]. In the brass machining case, the maker examined the surface after each of nine finishing passes and adjusted the cutting angle and stepover (the lateral spacing between adjacent tool paths) so that the interference pattern served the intended composition [9]. For RQ2, we therefore examine who sets the criterion, which component applies it, and who decides how to act.
 

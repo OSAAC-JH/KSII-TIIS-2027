@@ -4,7 +4,7 @@ Across the cases, the scope of guidance depends on what the system can observe o
 
 ## 7.1 Matching Observation to Guidance
 
-A camera-based outline enables guidance about visible form in wheel-throwing, while expert records in glassblowing can explain a procedure and give the learner evidence to consult [6], [7]. A scan taken before machining is useful for fitting a component to the stock at that stage [12]. The source and its timing should accompany any claim about what the system can diagnose. Shape alone leaves relevant causes of deformation unresolved, including pressure and moisture, and visible tearing gives limited evidence about internal bonding [6], [13].
+A camera-based outline enables guidance about visible form in wheel-throwing, while expert records in glassblowing can explain a procedure and give the apprentice evidence to consult [6], [7]. A scan taken before machining is useful for fitting a component to the stock at that stage [12]. The source and its timing should accompany any claim about what the system can diagnose. Shape alone leaves relevant causes of deformation unresolved, including pressure and moisture, and visible tearing gives limited evidence about internal bonding [6], [13].
 
 Network dependence is specific to a component. Wheel-throwing text suggestions use a remote model service, while the reported glassblowing retrieval workflow uses a remote embedding service [6], [7]. An evaluation should report whether a delayed response still reaches the maker before the relevant action and what information or support remains available during a loss of connection. The cases document the use of remote services and leave these performance questions open.
 
