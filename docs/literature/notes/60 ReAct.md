@@ -1,5 +1,7 @@
 # ReAct: Synergizing Reasoning and Acting in Language Models
 
+**2026-12-09 OneDrive 사본:** `references/ReAct - Synergizing Reasoning and Acting in Language Models.pdf`. arXiv 사본, ICLR 2023 논문 표기. [확보 출처](https://arxiv.org/pdf/2210.03629). 기존에 확인한 근거 범위는 아래 기록을 따른다.
+
 ## 식별 및 접근
 
 Shunyu Yao, Jeffrey Zhao, Dian Yu, Nan Du, Izhak Shafran, Karthik Narasimhan, Yuan Cao. ICLR 2023 학회 논문. 2026-12-07 학회 원문의 방법과 평가 환경을 확인했다. [학회 레코드](https://openreview.net/forum?id=WE_vluYUL-X) · [확인한 학회 원문](https://openreview.net/pdf?id=WE_vluYUL-X#page=1)

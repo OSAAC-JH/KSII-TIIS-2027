@@ -1,5 +1,10 @@
 # KSII-TIIS 2027 원고 이어쓰기 지시문
 
+## 2026-12-09 원문 확보와 Cogcues
+
+- OneDrive `references/`에 v6 자료 22개의 공개 PDF를 추가했다. [13]·[14]는 발췌 스캔이고 [63]은 ISO 미리보기다. [19]·[40]·[44]·[45]·[50]·[61]의 공개 원고·프리프린트와 출판본을 구분한다. 각 노트와 통합 문헌 목록에서 파일·출처·판본을 확인한다.
+- [11] Lin 목공 교육 및 [16] Park·Kim 봉제 순서 계획은 공개 전문을 찾지 못했으며 초록만 확인했다. Cogcues는 사용자가 OneDrive에 추가한 PDF의 제목·저자·DOI를 확인하고, 미인용 후보 노트를 GitHub에 추가했다. 원문 PDF는 OneDrive에만 보관한다.
+
 ## 문헌 노트 파일명과 v6 기준 · 2026-12-08
 
 - 최신 원고는 OneDrive 최상위의 `TIIS_Craft_GenAI_Survey_Manuscript_v6_revised.docx`이며 참고문헌은 63편이다. 이 GitHub 브랜치의 본문과 아래 이력은 이전 판본이므로 원고나 인용번호의 최신 상태로 취급하지 않는다. OneDrive의 `docs/manuscript/handoff.md`와 `reference-inventory.md`에서 v6 진행 상태를 확인한다.

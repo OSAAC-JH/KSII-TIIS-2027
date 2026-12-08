@@ -1,5 +1,7 @@
 # ISO 23247-1:2021 — Digital twin framework for manufacturing, Part 1
 
+**2026-12-09 OneDrive 사본:** `references/ISO 23247-1-2021 - iTeh standard preview.pdf`. iTeh 공개 표준 미리보기(11 PDF쪽; 전문 아님, §3.2.3 포함). [확보 출처](https://cdn.standards.iteh.ai/samples/75066/ec0a1c59176e488887873acda6b7ecd9/ISO-23247-1-2021.pdf). 기존에 확인한 근거 범위는 아래 기록을 따른다.
+
 ## 식별 및 접근
 
 International Organization for Standardization. *Automation systems and integration — Digital twin framework for manufacturing — Part 1: Overview and general principles*. 제1판, 2021년 10월. 2026-12-07 ISO 서지와 표준 미리보기의 용어 정의를 확인했다. [ISO 공식 기록](https://www.iso.org/standard/75066.html) · [확인한 표준 미리보기 §3.2.3](https://gso-sims-preview-doc-aws.s3-eu-west-1.amazonaws.com/iso-23247-1-2021-en.html)

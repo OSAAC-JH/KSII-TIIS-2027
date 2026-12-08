@@ -1,7 +1,9 @@
 # Vaswani et al. 2017 — Attention Is All You Need
 
+**2026-12-09 OneDrive 사본:** `references/Attention Is All You Need.pdf`. 공개 원문 PDF. [확보 출처](https://proceedings.neurips.cc/paper/7181--attention-is-all-you-need.pdf). 기존에 확인한 근거 범위는 아래 기록을 따른다.
+
 ## 식별 및 접근
-- 저자·연도·출판: A. Vaswani 외, NeurIPS 30, 2017. [학회 원문 PDF](https://proceedings.neurips.cc/paper/7181--attention-is-all-you-need.pdf); [원문 HTML](https://arxiv.org/html/1706.03762). 로컬 다운로드 없음.
+- 저자·연도·출판: A. Vaswani 외, NeurIPS 30, 2017. [학회 원문 PDF](https://proceedings.neurips.cc/paper/7181--attention-is-all-you-need.pdf); [원문 HTML](https://arxiv.org/html/1706.03762). 2026-12-06 당시 로컬 다운로드 없음.
 - 확인 범위: HTML 본문 §3, §3.2; 초록만으로 판단하지 않음. 확인일: 2026-12-06.
 
 ## 핵심 요약

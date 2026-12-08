@@ -1,5 +1,7 @@
 # SculptDiff: Learning Robotic Clay Sculpting from Humans with Goal Conditioned Diffusion Policy
 
+**2026-12-09 OneDrive 사본:** `references/SculptDiff - Learning Robotic Clay Sculpting - arXiv v1.pdf`. arXiv v1 저자 원고. [확보 출처](https://arxiv.org/pdf/2403.10401v1). 기존에 확인한 근거 범위는 아래 기록을 따른다.
+
 ## 식별 및 접근
 
 Alison Bartsch, Arvind Car, Charlotte Avra, Amir Barati Farimani. IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), 2024 pp. 7307–7314. [출판 DOI](https://doi.org/10.1109/IROS58592.2024.10803054) · [확인한 원문](https://arxiv.org/html/2403.10401v1)

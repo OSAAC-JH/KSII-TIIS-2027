@@ -1,5 +1,7 @@
 # Preliminary Explorations of Generative AI and the Embodied Embroidery of Huayao Intangible Cultural Heritage
 
+**2026-12-09 OneDrive 사본:** `references/Preliminary Explorations of Generative AI and the Embodied Embroidery of Huayao.pdf`. 공개 원문 PDF. [확보 출처](https://ualresearchonline.arts.ac.uk/id/eprint/26277/1/chiea26-450.pdf). 기존에 확인한 근거 범위는 아래 기록을 따른다.
+
 ## 식별 및 접근
 
 Nick Bryan-Kinns, Duoduo Zhang, Hao Li, Mengzhi He, Xiaojing Yuan, Xin Zhao, Ilia Pavlov, Yijing Yang, Sanyi Wang. CHI EA ’26, 논문 526, pp. 1–6, 2026년 4월 13일 출판. [출판 DOI](https://doi.org/10.1145/3772363.3798663) · [확인한 원문](https://ualresearchonline.arts.ac.uk/id/eprint/26277/1/chiea26-450.pdf)

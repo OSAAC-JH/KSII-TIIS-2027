@@ -1,5 +1,7 @@
 # Sketch-to-Image for Innovative Thai Textile Design
 
+**2026-12-09 OneDrive 사본:** `references/Sketch-to-Image for Innovative Thai Textile Design.pdf`. 공개 원문 PDF. [확보 출처](https://epg.science.cmu.ac.th/ejournal/journal-detail.php?id=11895). 기존에 확인한 근거 범위는 아래 기록을 따른다.
+
 ## 식별 및 접근
 
 Sittiphong Pornudomthap, Ronnagorn Rattanatamma, Patsorn Sangkloy. Chiang Mai Journal of Science, 52(1), e2025009. [출판 DOI](https://doi.org/10.12982/CMJS.2025.009) · [확인한 원문](https://epg.science.cmu.ac.th/ejournal/view_file.php?ids=g4k4d426e4d4y544a4t5p4w5g4h5e4n2t4u5j4n484i5j4u2o526l4u514c374n4l5l2u2647423r2v2u2q2y254n2y2a4e4w244s274s2a4o2g4c4k5)

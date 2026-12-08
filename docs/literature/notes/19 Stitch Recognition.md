@@ -1,5 +1,7 @@
 # A stitch recognition based on ResNet and an attention mechanism for Cantonese Embroidery
 
+**2026-12-09 OneDrive 사본:** `references/A Stitch Recognition for Cantonese Embroidery - author manuscript.pdf`. 출판사 공개 편집 전 원고. [확보 출처](https://www.nature.com/articles/s40494-026-02739-6_reference.pdf). 기존에 확인한 근거 범위는 아래 기록을 따른다.
+
 ## 식별 및 접근
 
 Yongsheng Rao, Shanmei Yang, Qixin Zhou, Ying Wang, Bing Hu, Ranran Wang, Maoning Li. npj Heritage Science, 14, Art. 526 (2026). [출판 DOI](https://doi.org/10.1038/s40494-026-02739-6) · [확인한 원문](https://www.nature.com/articles/s40494-026-02739-6_reference.pdf)

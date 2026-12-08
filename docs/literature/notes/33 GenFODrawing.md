@@ -1,5 +1,7 @@
 # GenFODrawing: Supporting Creative Found Object Drawing With Generative AI
 
+**2026-12-09 OneDrive 사본:** `references/GenFODrawing - Supporting Creative Found Object Drawing.pdf`. 공개 원문 PDF. [확보 출처](https://jiayeleng.github.io/static/homepage/papers/GenFODrawing.pdf). 기존에 확인한 근거 범위는 아래 기록을 따른다.
+
 ## 식별 및 접근
 
 Jiaye Leng, Hui Ye, Pengfei Xu, Miu-Ling Lam, Hongbo Fu. IEEE Transactions on Visualization and Computer Graphics, 32(2), pp. 1978–1992 (2025 온라인 선공개). [출판 DOI](https://doi.org/10.1109/TVCG.2025.3626754) · [확인한 원문](https://jiayeleng.github.io/static/homepage/papers/GenFODrawing.pdf)

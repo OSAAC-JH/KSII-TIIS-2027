@@ -1,5 +1,7 @@
 # RoPotter: Toward Robotic Pottery and Deformable Object Manipulation with Structural Priors
 
+**2026-12-09 OneDrive 사본:** `references/RoPotter - Toward Robotic Pottery.pdf`. 공개 원문 PDF. [확보 출처](https://robot-pottery.github.io/static/pdfs/2024_IEEE_Pottery_Robot.pdf). 기존에 확인한 근거 범위는 아래 기록을 따른다.
+
 ## 식별 및 접근
 
 Uksang Yoo, Adam Hung, Jonathan Francis, Jean Oh, Jeffrey Ichnowski. IEEE-RAS International Conference on Humanoid Robots (Humanoids), pp. 843–850. [출판 DOI](https://doi.org/10.1109/HUMANOIDS58906.2024.10769600) · [확인한 원문](https://robot-pottery.github.io/static/pdfs/2024_IEEE_Pottery_Robot.pdf)

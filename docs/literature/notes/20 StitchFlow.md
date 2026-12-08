@@ -1,5 +1,7 @@
 # StitchFlow: Enabling In-Situ Creative Explorations of Crochet Patterns With Stitch Tracking and Process Sharing
 
+**2026-12-09 OneDrive 사본:** `references/StitchFlow - Enabling In-Situ Creative Explorations of Crochet Patterns.pdf`. 공개 원문 PDF. [확보 출처](https://make.kaist.ac.kr/files/2025/Marciniak_StitchFlow_UIST25.pdf). 기존에 확인한 근거 범위는 아래 기록을 따른다.
+
 ## 식별 및 접근
 
 Zofia Marciniak, Punn Lertjaturaphat, Andrea Bianchi. 38th Annual ACM Symposium on User Interface Software and Technology (UIST ’25), Art. 7, pp. 1–15. [출판 DOI](https://doi.org/10.1145/3746059.3747715) · [저자 연구실 서지](https://make.kaist.ac.kr/publications) · [확인한 원문](https://make.kaist.ac.kr/files/2025/Marciniak_StitchFlow_UIST25.pdf)

@@ -1,5 +1,7 @@
 # Artists’ Views on Robotics Involvement in Painting Productions: A Longitudinal Investigation of Human–Robot Artistic Collaboration in Abstract Painting
 
+**2026-12-09 OneDrive 사본:** `references/Artists Views on Robotics Involvement in Painting Productions - author manuscript.pdf`. 저자 연구실 공개 출판 전 페이지 판본. [확보 출처](https://robotdesign.studio/publications/101.pdf). 기존에 확인한 근거 범위는 아래 기록을 따른다.
+
 ## 식별 및 접근
 
 Francesca Cocchella, Nilay Roy Choudhury, Eric Chen, Patrícia Alves-Oliveira. *IEEE Robotics & Automation Magazine*, vol. 33, no. 3, pp. 6–16, 2026. [출판 DOI](https://doi.org/10.1109/MRA.2026.3693128) · [권호 목차](https://dblp.org/db/journals/ram/ram33.html) · [확인한 원문](https://robotdesign.studio/publications/101.pdf)

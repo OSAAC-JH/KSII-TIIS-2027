@@ -1,5 +1,7 @@
 # Visual Storytelling: An Embodied Companion
 
+**2026-12-09 OneDrive 사본:** `references/An Embodied Companion for Visual Storytelling - author manuscript.pdf`. Goldsmiths 기관 공개 원고. [확보 출처](https://research.gold.ac.uk/id/eprint/40901/1/An_embodied_companion_for_visual_storytelling.pdf). 기존에 확인한 근거 범위는 아래 기록을 따른다.
+
 ## 식별 및 접근
 
 Patrick Tresset, Markus Wulfmeier. *IEEE Robotics & Automation Magazine* 33(3), 17–26, 2026. 학술지 제목과 권호는 연구팀 출판 기록으로 확인했다. 2026-12-07 Goldsmiths 기관 공개 전문을 대조했다. 열람본 표지 제목은 *An Embodied Companion for Visual Storytelling*이다. [출판 DOI](https://doi.org/10.1109/MRA.2026.3714296) · [확인한 원문](https://research.gold.ac.uk/id/eprint/40901/1/An_embodied_companion_for_visual_storytelling.pdf) · [연구팀 서지](https://www.doc.gold.ac.uk/eacva/wp/index.php/publications/)

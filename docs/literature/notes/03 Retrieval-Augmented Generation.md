@@ -1,7 +1,9 @@
 # Lewis et al. 2020 — Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks
 
+**2026-12-09 OneDrive 사본:** `references/Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks.pdf`. 공개 원문 PDF. [확보 출처](https://papers.neurips.cc/paper_files/paper/2020/file/6b493230205f780e1bc26945df7481e5-Paper.pdf). 기존에 확인한 근거 범위는 아래 기록을 따른다.
+
 ## 식별 및 접근
-- 저자·연도·출판: P. Lewis 외, NeurIPS 33, 2020. [학회 원문 PDF](https://papers.neurips.cc/paper_files/paper/2020/file/6b493230205f780e1bc26945df7481e5-Paper.pdf); [원문 HTML](https://arxiv.org/html/2005.11401). 로컬 다운로드 없음.
+- 저자·연도·출판: P. Lewis 외, NeurIPS 33, 2020. [학회 원문 PDF](https://papers.neurips.cc/paper_files/paper/2020/file/6b493230205f780e1bc26945df7481e5-Paper.pdf); [원문 HTML](https://arxiv.org/html/2005.11401). 2026-12-06 당시 로컬 다운로드 없음.
 - 확인 범위: HTML 본문 §1–2. 확인일: 2026-12-06.
 ## 핵심 요약
 - 목적·방법: 생성 모델과 문서 색인의 검색을 결합하여 지식 집약적 언어 과제를 다룬다.

@@ -1,5 +1,7 @@
 # Baethge 등 (2019) SANRA
 
+**2026-12-09 OneDrive 사본:** `references/SANRA - A Scale for the Quality Assessment of Narrative Review Articles.pdf`. 공개 원문 PDF. [확보 출처](https://researchintegrityjournal.biomedcentral.com/counter/pdf/10.1186/s41073-019-0064-8.pdf). 기존에 확인한 근거 범위는 아래 기록을 따른다.
+
 ## 식별 및 접근
 
 Christopher Baethge, Sandra Goldbeck-Wood, Stephan Mertens. “SANRA—a scale for the quality assessment of narrative review articles.” *Research Integrity and Peer Review* 4, article 5, 26 March 2019. DOI 10.1186/s41073-019-0064-8. 2026-12-08 출판사 HTML 본문의 Methods, Results, Discussion과 Fig. 1 소개를 확인했다. [출판본](https://doi.org/10.1186/s41073-019-0064-8)

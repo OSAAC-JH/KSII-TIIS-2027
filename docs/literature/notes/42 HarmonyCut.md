@@ -1,5 +1,7 @@
 # HarmonyCut: Supporting Creative Chinese Paper-cutting Design with Form and Connotation Harmony
 
+**2026-12-09 OneDrive 사본:** `references/HarmonyCut - Supporting Creative Chinese Paper-cutting Design.pdf`. 공개 원문 PDF. [확보 출처](https://wanghchen.github.io/publications/papercutting/harmonycut.pdf). 기존에 확인한 근거 범위는 아래 기록을 따른다.
+
 ## 식별 및 접근
 
 Huanchen Wang, Tianrun Qiu, Jiaping Li, Zhicong Lu, Yuxin Ma. *Proceedings of the 2025 CHI Conference on Human Factors in Computing Systems*, Art. 661, pp. 1–22, ACM, 2025. [출판 DOI](https://doi.org/10.1145/3706598.3714159) · [확인한 원문](https://wanghchen.github.io/publications/papercutting/harmonycut.pdf)

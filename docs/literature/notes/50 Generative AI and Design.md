@@ -1,5 +1,7 @@
 # Generative AI and design as a bridge for rural craft revitalization: a workflow-centric framework
 
+**2026-12-09 OneDrive 사본:** `references/Generative AI and Design as a Bridge for Rural Craft Revitalization - author manuscript.pdf`. 출판사 공개 편집 전 원고. [확보 출처](https://www.nature.com/articles/s41599-026-08755-y_reference.pdf). 기존에 확인한 근거 범위는 아래 기록을 따른다.
+
 ## 식별 및 접근
 
 Meijun Liu, Qiang Liu, Lisi You, Xiao Yu. Humanities and Social Sciences Communications, 2026년 8월 20일 온라인 공개. [출판 DOI](https://doi.org/10.1057/s41599-026-08755-y) · [확인한 원문](https://www.nature.com/articles/s41599-026-08755-y_reference.pdf)

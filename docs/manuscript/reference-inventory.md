@@ -16,26 +16,26 @@ OneDrive의 `TIIS_Craft_GenAI_Survey_Manuscript_v6_revised.docx`와 63편 대조
 
 | v6 | v5·장문판 | 문헌 ID | GitHub 근거 노트 |
 |---|---|---|---|
-| [1] | [1] | Vaswani 2017 | [근거 노트](../literature/notes/01%20Attention%20Is%20All%20You%20Need.md) |
-| [2] | [2] | Ho 2020 | [근거 노트](../literature/notes/02%20Denoising%20Diffusion.md) |
-| [3] | [3] | Lewis 2020 | [근거 노트](../literature/notes/03%20Retrieval-Augmented%20Generation.md) |
-| [4] | [4] | Liu 2023 | [근거 노트](../literature/notes/04%20Visual%20Instruction%20Tuning.md) |
+| [1] | [1] | Vaswani 2017 | [근거 노트](../literature/notes/01%20Attention%20Is%20All%20You%20Need.md) · OneDrive PDF: `Attention Is All You Need.pdf` (공개 원문 PDF) |
+| [2] | [2] | Ho 2020 | [근거 노트](../literature/notes/02%20Denoising%20Diffusion.md) · OneDrive PDF: `Denoising Diffusion Probabilistic Models.pdf` (공개 원문 PDF) |
+| [3] | [3] | Lewis 2020 | [근거 노트](../literature/notes/03%20Retrieval-Augmented%20Generation.md) · OneDrive PDF: `Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks.pdf` (공개 원문 PDF) |
+| [4] | [4] | Liu 2023 | [근거 노트](../literature/notes/04%20Visual%20Instruction%20Tuning.md) · OneDrive PDF: `Visual Instruction Tuning.pdf` (공개 원문 PDF) |
 | [5] | [5] | R29 | [근거 노트](../literature/notes/05%20Generative%20AI%20Features.md) |
 | [6] | [6] | R01 | [근거 노트](../literature/notes/06%20Reshaping%20Craft%20Learning.md) |
 | [7] | [7] | R02 | [근거 노트](../literature/notes/07%20Cross-Modal%20Retrieval.md) |
 | [8] | [8] | R08 | [근거 노트](../literature/notes/08%20Ceramic%20Design.md) |
 | [9] | [9] | Min 2026 | [근거 노트](../literature/notes/09%20Algorithmic%20Waves.md) |
-| [10] | [10] | Bryan-Kinns et al. 2026 (화야오 자수) | [근거 노트](../literature/notes/10%20Embodied%20Embroidery%20of%20Huayao.md) |
+| [10] | [10] | Bryan-Kinns et al. 2026 (화야오 자수) | [근거 노트](../literature/notes/10%20Embodied%20Embroidery%20of%20Huayao.md) · OneDrive PDF: `Preliminary Explorations of Generative AI and the Embodied Embroidery of Huayao.pdf` (공개 원문 PDF) |
 | [11] | [11] | R14 | [근거 노트](../literature/notes/11%20Generative%20AI-Supported.md) |
 | [12] | [12] | R27 | [근거 노트](../literature/notes/12%20Learning%20Versus%20Performance.md) |
-| [13] | — | Sennett 2008 | [근거 노트](../literature/notes/13%20The%20Craftsman.md) |
-| [14] | — | Polanyi 1966 | [근거 노트](../literature/notes/14%20The%20Tacit%20Dimension.md) |
-| [15] | — | Pye 1968 / 1995 개정판 | [근거 노트](../literature/notes/15%20The%20Nature%20and%20Art%20of%20Workmanship.md) |
+| [13] | — | Sennett 2008 | [근거 노트](../literature/notes/13%20The%20Craftsman.md) · OneDrive PDF: `The Craftsman - Sennett - Prologue excerpt.pdf` (서문 등을 포함한 스캔 발췌본(49 PDF쪽; 전문 아님)) |
+| [14] | — | Polanyi 1966 | [근거 노트](../literature/notes/14%20The%20Tacit%20Dimension.md) · OneDrive PDF: `The Tacit Dimension - Polanyi - chapter excerpt - course scan.pdf` (제1장 발췌 스캔(23 PDF쪽; Peter Smith 표기, 판본 추가 확인)) |
+| [15] | — | Pye 1968 / 1995 개정판 | [근거 노트](../literature/notes/15%20The%20Nature%20and%20Art%20of%20Workmanship.md) · OneDrive PDF: `The Nature and Art of Workmanship - Pye - 1995 revised edition.pdf` (1995년 개정판 스캔(144 PDF쪽)) |
 | [16] | [13] | R23 | [근거 노트](../literature/notes/16%20Sewing%20Sequence%20Planning.md) |
-| [17] | [14] | v6·v5 Baethge 2019 / v4·장문판 R28 | [근거 노트](../literature/notes/17%20SANRA.md) |
+| [17] | [14] | v6·v5 Baethge 2019 / v4·장문판 R28 | [근거 노트](../literature/notes/17%20SANRA.md) · OneDrive PDF: `SANRA - A Scale for the Quality Assessment of Narrative Review Articles.pdf` (공개 원문 PDF) |
 | [18] | [15] | R30 | [근거 노트](../literature/notes/18%20Strategic%20Collaboration.md) |
-| [19] | [16] | Rao 2026 (광둥 자수 스티치) | [근거 노트](../literature/notes/19%20Stitch%20Recognition.md) |
-| [20] | [17] | Marciniak et al. 2025 (StitchFlow) | [근거 노트](../literature/notes/20%20StitchFlow.md) |
+| [19] | [16] | Rao 2026 (광둥 자수 스티치) | [근거 노트](../literature/notes/19%20Stitch%20Recognition.md) · OneDrive PDF: `A Stitch Recognition for Cantonese Embroidery - author manuscript.pdf` (출판사 공개 편집 전 원고) |
+| [20] | [17] | Marciniak et al. 2025 (StitchFlow) | [근거 노트](../literature/notes/20%20StitchFlow.md) · OneDrive PDF: `StitchFlow - Enabling In-Situ Creative Explorations of Crochet Patterns.pdf` (공개 원문 PDF) |
 | [21] | [18] | R03 | [근거 노트](../literature/notes/21%20A%20Digitally%20Enhanced.md) |
 | [22] | [19] | Reyes 2026 | [근거 노트](../literature/notes/22%20Negotiating%20Complexity.md) |
 | [23] | [20] | Hou 2026 | [근거 노트](../literature/notes/23%20Environmental%20Adaptability.md) |
@@ -48,24 +48,24 @@ OneDrive의 `TIIS_Craft_GenAI_Survey_Manuscript_v6_revised.docx`와 63편 대조
 | [30] | [27] | R07 | [근거 노트](../literature/notes/30%20Probabilistic%20Craft.md) |
 | [31] | [28] | Heyn 2026 | [근거 노트](../literature/notes/31%20Fabricating%20Scribbles.md) |
 | [32] | [29] | R22 | [근거 노트](../literature/notes/32%20Translation%20of%20User%20Crochet.md) |
-| [33] | [30] | Leng et al. 2026 (GenFODrawing) | [근거 노트](../literature/notes/33%20GenFODrawing.md) |
+| [33] | [30] | Leng et al. 2026 (GenFODrawing) | [근거 노트](../literature/notes/33%20GenFODrawing.md) · OneDrive PDF: `GenFODrawing - Supporting Creative Found Object Drawing.pdf` (공개 원문 PDF) |
 | [34] | [31] | R19 | [근거 노트](../literature/notes/34%20DisCraft.md) |
 | [35] | [32] | R21 | [근거 노트](../literature/notes/35%20CrochetBench.md) |
 | [36] | [33] | R05 | [근거 노트](../literature/notes/36%20Externalizing%20Tacit%20Craft.md) |
 | [37] | [34] | Chung 2023 (교재) | [근거 노트](../literature/notes/37%20Emerging%20Metaverse%20XR.md) |
 | [38] | [35] | R09 | [근거 노트](../literature/notes/38%20Result-Oriented.md) |
-| [39] | [36] | Yoo 2024 (RoPotter) | [근거 노트](../literature/notes/39%20RoPotter.md) |
-| [40] | [37] | Bartsch et al. 2024 (SculptDiff) | [근거 노트](../literature/notes/40%20SculptDiff.md) |
+| [39] | [36] | Yoo 2024 (RoPotter) | [근거 노트](../literature/notes/39%20RoPotter.md) · OneDrive PDF: `RoPotter - Toward Robotic Pottery.pdf` (공개 원문 PDF) |
+| [40] | [37] | Bartsch et al. 2024 (SculptDiff) | [근거 노트](../literature/notes/40%20SculptDiff.md) · OneDrive PDF: `SculptDiff - Learning Robotic Clay Sculpting - arXiv v1.pdf` (arXiv v1 저자 원고) |
 | [41] | [38] | V31 | [근거 노트](../literature/notes/41%20AI-assisted%20Design%20Communication.md) |
-| [42] | [39] | Wang et al. 2025 (HarmonyCut) | [근거 노트](../literature/notes/42%20HarmonyCut.md) |
+| [42] | [39] | Wang et al. 2025 (HarmonyCut) | [근거 노트](../literature/notes/42%20HarmonyCut.md) · OneDrive PDF: `HarmonyCut - Supporting Creative Chinese Paper-cutting Design.pdf` (공개 원문 PDF) |
 | [43] | [40] | R12 | [근거 노트](../literature/notes/43%20Generative%20Restoration.md) |
-| [44] | [41] | Cocchella et al. 2026 (추상 회화) | [근거 노트](../literature/notes/44%20Artists%20Views%20on%20Robotics.md) |
-| [45] | [42] | Schaldenbrand 2024 (CoFRIDA) | [근거 노트](../literature/notes/45%20CoFRIDA.md) |
+| [44] | [41] | Cocchella et al. 2026 (추상 회화) | [근거 노트](../literature/notes/44%20Artists%20Views%20on%20Robotics.md) · OneDrive PDF: `Artists Views on Robotics Involvement in Painting Productions - author manuscript.pdf` (저자 연구실 공개 출판 전 페이지 판본) |
+| [45] | [42] | Schaldenbrand 2024 (CoFRIDA) | [근거 노트](../literature/notes/45%20CoFRIDA.md) · OneDrive PDF: `CoFRIDA - Self-Supervised Fine-Tuning - arXiv v1.pdf` (arXiv v1 저자 원고) |
 | [46] | [43] | R11 | [근거 노트](../literature/notes/46%20A%20Manifest%20for%20Digital%20Imperfection.md) |
 | [47] | [44] | R20 | [근거 노트](../literature/notes/47%20Hybrid%20Basketry.md) |
 | [48] | [45] | R06 | [근거 노트](../literature/notes/48%20ClayScape.md) |
-| [49] | [46] | Pornudomthap et al. 2025 (태국 직조) | [근거 노트](../literature/notes/49%20Sketch-to-Image.md) |
-| [50] | [47] | Liu et al. 2026 (깃털 공예) | [근거 노트](../literature/notes/50%20Generative%20AI%20and%20Design.md) |
+| [49] | [46] | Pornudomthap et al. 2025 (태국 직조) | [근거 노트](../literature/notes/49%20Sketch-to-Image.md) · OneDrive PDF: `Sketch-to-Image for Innovative Thai Textile Design.pdf` (공개 원문 PDF) |
+| [50] | [47] | Liu et al. 2026 (깃털 공예) | [근거 노트](../literature/notes/50%20Generative%20AI%20and%20Design.md) · OneDrive PDF: `Generative AI and Design as a Bridge for Rural Craft Revitalization - author manuscript.pdf` (출판사 공개 편집 전 원고) |
 | [51] | [48] | R15 | [근거 노트](../literature/notes/51%20Using%20artificial%20intelligence.md) |
 | [52] | [49] | R16 | [근거 노트](../literature/notes/52%20Enhancing%20Soft%20Skills.md) |
 | [53] | [50] | R26 | [근거 노트](../literature/notes/53%20Augmented%20visual%20auditory.md) |
@@ -75,10 +75,14 @@ OneDrive의 `TIIS_Craft_GenAI_Survey_Manuscript_v6_revised.docx`와 63편 대조
 | [57] | [54] | A5 (Yu 2026) | [근거 노트](../literature/notes/57%20Is%20hands-on%20learning.md) |
 | [58] | [55] | B10 (Zhen 2024) | [근거 노트](../literature/notes/58%203D-VLA.md) |
 | [59] | [56] | B11 (Yang 2025) | [근거 노트](../literature/notes/59%20Thinking%20in%20Space.md) |
-| [60] | [57] | Yao 2023 (ReAct) | [근거 노트](../literature/notes/60%20ReAct.md) |
-| [61] | [58] | Tresset & Wulfmeier 2026 (Companion) | [근거 노트](../literature/notes/61%20An%20Embodied%20Companion.md) |
+| [60] | [57] | Yao 2023 (ReAct) | [근거 노트](../literature/notes/60%20ReAct.md) · OneDrive PDF: `ReAct - Synergizing Reasoning and Acting in Language Models.pdf` (arXiv 사본, ICLR 2023 논문 표기) |
+| [61] | [58] | Tresset & Wulfmeier 2026 (Companion) | [근거 노트](../literature/notes/61%20An%20Embodied%20Companion.md) · OneDrive PDF: `An Embodied Companion for Visual Storytelling - author manuscript.pdf` (Goldsmiths 기관 공개 원고) |
 | [62] | [59] | Chung 2024, 제2장 | [근거 노트](../literature/notes/62%20Deep%20Reinforcement%20Learning.md) |
-| [63] | [60] | ISO 23247-1:2021 | [근거 노트](../literature/notes/63%20Digital%20Twin%20Framework.md) |
+| [63] | [60] | ISO 23247-1:2021 | [근거 노트](../literature/notes/63%20Digital%20Twin%20Framework.md) · OneDrive PDF: `ISO 23247-1-2021 - iTeh standard preview.pdf` (iTeh 공개 표준 미리보기(11 PDF쪽; 전문 아님, §3.2.3 포함)) |
+
+### v6 미인용 후보
+
+- Pyakurel et al. (2023), *Cogcues: Shifting Perception through Interactive Projected Cues in Still Life Drawing*, DOI [10.1145/3591196.3593332](https://doi.org/10.1145/3591196.3593332). [근거 노트](../literature/notes/Uncited%20Cogcues.md). 규칙 기반 투사 단서 연구로 AI 사례 비교에서는 보류했다. OneDrive `references/`의 PDF 첫 페이지에서 제목·저자·DOI를 확인했다.
 
 ## 본문 인용번호와 서지 관리
 

@@ -1,5 +1,7 @@
 # CoFRIDA: Self-Supervised Fine-Tuning for Human-Robot Co-Painting
 
+**2026-12-09 OneDrive 사본:** `references/CoFRIDA - Self-Supervised Fine-Tuning - arXiv v1.pdf`. arXiv v1 저자 원고. [확보 출처](https://arxiv.org/pdf/2402.13442v1). 기존에 확인한 근거 범위는 아래 기록을 따른다.
+
 ## 식별 및 접근
 
 Peter Schaldenbrand, Gaurav Parmar, Jun-Yan Zhu, James McCann, Jean Oh. IEEE International Conference on Robotics and Automation (ICRA), pp. 2296–2302. [출판 DOI](https://doi.org/10.1109/ICRA57147.2024.10610618) · [확인한 원문](https://arxiv.org/html/2402.13442v1)
