@@ -3,7 +3,7 @@
 ## 문헌 노트 파일명과 v6 기준 · 2026-12-08
 
 - 최신 원고는 OneDrive 최상위의 `TIIS_Craft_GenAI_Survey_Manuscript_v6_revised.docx`이며 참고문헌은 63편이다. 이 GitHub 브랜치의 본문과 아래 이력은 이전 판본이므로 원고나 인용번호의 최신 상태로 취급하지 않는다. OneDrive의 `docs/manuscript/handoff.md`와 `reference-inventory.md`에서 v6 진행 상태를 확인한다.
-- GitHub `docs/literature/notes/`의 기존 노트는 `06 Reshaping Craft Learning.md`처럼 v6 본문 인용번호 두 자리와 제목 일부를 사용한다. [v6 번호 대조표](reference-inventory.md#v6-word-원고-인용번호와-github-근거-노트)에서 ID와 링크를 확인한다. v6에 인용되지 않은 노트는 `Uncited`로 시작하며, 과거 판본에서 인용된 사실은 그대로 남는다. GitHub에 아직 없는 v6 노트는 대조표에 명시한다.
+- GitHub `docs/literature/notes/`의 기존 노트는 `06 Reshaping Craft Learning.md`처럼 v6 본문 인용번호 두 자리와 제목 일부를 사용한다. [v6 번호 대조표](reference-inventory.md#v6-word-원고-인용번호와-github-근거-노트)에서 ID와 링크를 확인한다. v6에 인용되지 않은 노트는 `Uncited`로 시작하며, 과거 판본에서 인용된 사실은 그대로 남는다. 2026-12-08에 누락되어 있던 18편을 OneDrive에서 추가하여 v6 참고문헌 63편의 근거 노트를 모두 연결했다.
 - 추후 첫 인용 순서가 바뀌면 노트 파일명과 저장소 안의 관련 링크, 대조표를 함께 갱신한다. OneDrive의 노트 파일명은 이 GitHub 정리와 별개이므로 기존 로컬 링크를 따른다.
 
 아래 인용 블록은 이전 판본의 작업 기록이다.

@@ -12,7 +12,7 @@
 
 ### v6 Word 원고 인용번호와 GitHub 근거 노트
 
-OneDrive의 `TIIS_Craft_GenAI_Survey_Manuscript_v6_revised.docx`와 63편 대조표를 기준으로 한다. 아래는 GitHub 브랜치에 현재 있는 노트만 연결한다. 번호가 없는 노트는 v6에서 인용하지 않은 문헌이며 파일명에 `Uncited`를 쓴다. 이전 판본의 번호는 아래 기존 기록에 남긴다.
+OneDrive의 `TIIS_Craft_GenAI_Survey_Manuscript_v6_revised.docx`와 63편 대조표를 기준으로 한다. v6 참고문헌 63편의 GitHub 근거 노트를 모두 연결한다. 번호가 없는 노트는 v6에서 인용하지 않은 문헌이며 파일명에 `Uncited`를 쓴다. 이전 판본의 번호는 아래 기존 기록에 남긴다.
 
 | v6 | v5·장문판 | 문헌 ID | GitHub 근거 노트 |
 |---|---|---|---|
@@ -25,17 +25,17 @@ OneDrive의 `TIIS_Craft_GenAI_Survey_Manuscript_v6_revised.docx`와 63편 대조
 | [7] | [7] | R02 | [근거 노트](../literature/notes/07%20Cross-Modal%20Retrieval.md) |
 | [8] | [8] | R08 | [근거 노트](../literature/notes/08%20Ceramic%20Design.md) |
 | [9] | [9] | Min 2026 | [근거 노트](../literature/notes/09%20Algorithmic%20Waves.md) |
-| [10] | [10] | Bryan-Kinns et al. 2026 (화야오 자수) | 이 브랜치에 노트 없음 (OneDrive 사본 확인) |
+| [10] | [10] | Bryan-Kinns et al. 2026 (화야오 자수) | [근거 노트](../literature/notes/10%20Embodied%20Embroidery%20of%20Huayao.md) |
 | [11] | [11] | R14 | [근거 노트](../literature/notes/11%20Generative%20AI-Supported.md) |
 | [12] | [12] | R27 | [근거 노트](../literature/notes/12%20Learning%20Versus%20Performance.md) |
-| [13] | — | Sennett 2008 | 이 브랜치에 노트 없음 (OneDrive 사본 확인) |
-| [14] | — | Polanyi 1966 | 이 브랜치에 노트 없음 (OneDrive 사본 확인) |
-| [15] | — | Pye 1968 / 1995 개정판 | 이 브랜치에 노트 없음 (OneDrive 사본 확인) |
+| [13] | — | Sennett 2008 | [근거 노트](../literature/notes/13%20The%20Craftsman.md) |
+| [14] | — | Polanyi 1966 | [근거 노트](../literature/notes/14%20The%20Tacit%20Dimension.md) |
+| [15] | — | Pye 1968 / 1995 개정판 | [근거 노트](../literature/notes/15%20The%20Nature%20and%20Art%20of%20Workmanship.md) |
 | [16] | [13] | R23 | [근거 노트](../literature/notes/16%20Sewing%20Sequence%20Planning.md) |
-| [17] | [14] | v6·v5 Baethge 2019 / v4·장문판 R28 | 이 브랜치에 노트 없음 (OneDrive 사본 확인) |
+| [17] | [14] | v6·v5 Baethge 2019 / v4·장문판 R28 | [근거 노트](../literature/notes/17%20SANRA.md) |
 | [18] | [15] | R30 | [근거 노트](../literature/notes/18%20Strategic%20Collaboration.md) |
-| [19] | [16] | Rao 2026 (광둥 자수 스티치) | 이 브랜치에 노트 없음 (OneDrive 사본 확인) |
-| [20] | [17] | Marciniak et al. 2025 (StitchFlow) | 이 브랜치에 노트 없음 (OneDrive 사본 확인) |
+| [19] | [16] | Rao 2026 (광둥 자수 스티치) | [근거 노트](../literature/notes/19%20Stitch%20Recognition.md) |
+| [20] | [17] | Marciniak et al. 2025 (StitchFlow) | [근거 노트](../literature/notes/20%20StitchFlow.md) |
 | [21] | [18] | R03 | [근거 노트](../literature/notes/21%20A%20Digitally%20Enhanced.md) |
 | [22] | [19] | Reyes 2026 | [근거 노트](../literature/notes/22%20Negotiating%20Complexity.md) |
 | [23] | [20] | Hou 2026 | [근거 노트](../literature/notes/23%20Environmental%20Adaptability.md) |
@@ -48,24 +48,24 @@ OneDrive의 `TIIS_Craft_GenAI_Survey_Manuscript_v6_revised.docx`와 63편 대조
 | [30] | [27] | R07 | [근거 노트](../literature/notes/30%20Probabilistic%20Craft.md) |
 | [31] | [28] | Heyn 2026 | [근거 노트](../literature/notes/31%20Fabricating%20Scribbles.md) |
 | [32] | [29] | R22 | [근거 노트](../literature/notes/32%20Translation%20of%20User%20Crochet.md) |
-| [33] | [30] | Leng et al. 2026 (GenFODrawing) | 이 브랜치에 노트 없음 (OneDrive 사본 확인) |
+| [33] | [30] | Leng et al. 2026 (GenFODrawing) | [근거 노트](../literature/notes/33%20GenFODrawing.md) |
 | [34] | [31] | R19 | [근거 노트](../literature/notes/34%20DisCraft.md) |
 | [35] | [32] | R21 | [근거 노트](../literature/notes/35%20CrochetBench.md) |
 | [36] | [33] | R05 | [근거 노트](../literature/notes/36%20Externalizing%20Tacit%20Craft.md) |
 | [37] | [34] | Chung 2023 (교재) | [근거 노트](../literature/notes/37%20Emerging%20Metaverse%20XR.md) |
 | [38] | [35] | R09 | [근거 노트](../literature/notes/38%20Result-Oriented.md) |
-| [39] | [36] | Yoo 2024 (RoPotter) | 이 브랜치에 노트 없음 (OneDrive 사본 확인) |
-| [40] | [37] | Bartsch et al. 2024 (SculptDiff) | 이 브랜치에 노트 없음 (OneDrive 사본 확인) |
+| [39] | [36] | Yoo 2024 (RoPotter) | [근거 노트](../literature/notes/39%20RoPotter.md) |
+| [40] | [37] | Bartsch et al. 2024 (SculptDiff) | [근거 노트](../literature/notes/40%20SculptDiff.md) |
 | [41] | [38] | V31 | [근거 노트](../literature/notes/41%20AI-assisted%20Design%20Communication.md) |
-| [42] | [39] | Wang et al. 2025 (HarmonyCut) | 이 브랜치에 노트 없음 (OneDrive 사본 확인) |
+| [42] | [39] | Wang et al. 2025 (HarmonyCut) | [근거 노트](../literature/notes/42%20HarmonyCut.md) |
 | [43] | [40] | R12 | [근거 노트](../literature/notes/43%20Generative%20Restoration.md) |
-| [44] | [41] | Cocchella et al. 2026 (추상 회화) | 이 브랜치에 노트 없음 (OneDrive 사본 확인) |
-| [45] | [42] | Schaldenbrand 2024 (CoFRIDA) | 이 브랜치에 노트 없음 (OneDrive 사본 확인) |
+| [44] | [41] | Cocchella et al. 2026 (추상 회화) | [근거 노트](../literature/notes/44%20Artists%20Views%20on%20Robotics.md) |
+| [45] | [42] | Schaldenbrand 2024 (CoFRIDA) | [근거 노트](../literature/notes/45%20CoFRIDA.md) |
 | [46] | [43] | R11 | [근거 노트](../literature/notes/46%20A%20Manifest%20for%20Digital%20Imperfection.md) |
 | [47] | [44] | R20 | [근거 노트](../literature/notes/47%20Hybrid%20Basketry.md) |
 | [48] | [45] | R06 | [근거 노트](../literature/notes/48%20ClayScape.md) |
-| [49] | [46] | Pornudomthap et al. 2025 (태국 직조) | 이 브랜치에 노트 없음 (OneDrive 사본 확인) |
-| [50] | [47] | Liu et al. 2026 (깃털 공예) | 이 브랜치에 노트 없음 (OneDrive 사본 확인) |
+| [49] | [46] | Pornudomthap et al. 2025 (태국 직조) | [근거 노트](../literature/notes/49%20Sketch-to-Image.md) |
+| [50] | [47] | Liu et al. 2026 (깃털 공예) | [근거 노트](../literature/notes/50%20Generative%20AI%20and%20Design.md) |
 | [51] | [48] | R15 | [근거 노트](../literature/notes/51%20Using%20artificial%20intelligence.md) |
 | [52] | [49] | R16 | [근거 노트](../literature/notes/52%20Enhancing%20Soft%20Skills.md) |
 | [53] | [50] | R26 | [근거 노트](../literature/notes/53%20Augmented%20visual%20auditory.md) |
@@ -75,10 +75,10 @@ OneDrive의 `TIIS_Craft_GenAI_Survey_Manuscript_v6_revised.docx`와 63편 대조
 | [57] | [54] | A5 (Yu 2026) | [근거 노트](../literature/notes/57%20Is%20hands-on%20learning.md) |
 | [58] | [55] | B10 (Zhen 2024) | [근거 노트](../literature/notes/58%203D-VLA.md) |
 | [59] | [56] | B11 (Yang 2025) | [근거 노트](../literature/notes/59%20Thinking%20in%20Space.md) |
-| [60] | [57] | Yao 2023 (ReAct) | 이 브랜치에 노트 없음 (OneDrive 사본 확인) |
-| [61] | [58] | Tresset & Wulfmeier 2026 (Companion) | 이 브랜치에 노트 없음 (OneDrive 사본 확인) |
+| [60] | [57] | Yao 2023 (ReAct) | [근거 노트](../literature/notes/60%20ReAct.md) |
+| [61] | [58] | Tresset & Wulfmeier 2026 (Companion) | [근거 노트](../literature/notes/61%20An%20Embodied%20Companion.md) |
 | [62] | [59] | Chung 2024, 제2장 | [근거 노트](../literature/notes/62%20Deep%20Reinforcement%20Learning.md) |
-| [63] | [60] | ISO 23247-1:2021 | 이 브랜치에 노트 없음 (OneDrive 사본 확인) |
+| [63] | [60] | ISO 23247-1:2021 | [근거 노트](../literature/notes/63%20Digital%20Twin%20Framework.md) |
 
 ## 본문 인용번호와 서지 관리
 
