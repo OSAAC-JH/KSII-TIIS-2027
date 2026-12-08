@@ -9,6 +9,8 @@ The manuscript builds on the authors’ previous TIIS survey of generative AI an
 
 ## Start or resume manuscript work
 
+The [v7 Word manuscript](TIIS_Craft_GenAI_Survey_Manuscript_v7.docx) is the current draft. The section-by-section Markdown drafts below reflect an earlier version.
+
 Work on `claude/vibrant-hawking-l3nb7h`. Read the [repository instructions](AGENTS.md) first. They identify the current writing workflow, local OneDrive materials, and rules for evidence, citations, figures, and GitHub updates.
 
 | Document | What it governs |
@@ -16,7 +18,7 @@ Work on `claude/vibrant-hawking-l3nb7h`. Read the [repository instructions](AGEN
 | [Session handoff](docs/manuscript/handoff.md) | Copyable prompt, current progress, and next task |
 | [TIIS Word template guide](docs/manuscript/tiis-template-notes.md) | Submission layout, citation formatting, and items to verify with TIIS |
 | [Submission outline](docs/manuscript/submission-outline.md) | Scope, research questions, and intended section structure |
-| [Abstract and keywords](docs/manuscript/abstract-and-keywords.md) | Provisional abstract and keywords |
+| [Abstract and keywords](docs/manuscript/abstract-and-keywords.md) | v7 abstract and keywords |
 | [Section 1](docs/manuscript/S1-introduction.md), [Section 2 (Analytical Framework, §2.1–2.3)](docs/manuscript/S2-analytical-framework.md), [Section 3 (Review Methodology, §3.1–3.5)](docs/manuscript/S3-review-methodology.md), and [Section 4 (Observation and Representation)](docs/manuscript/S4-observation-and-representation.md) | Research questions, framework, methods, and observation evidence |
 | [Section 5](docs/manuscript/S5-feedback-and-judgment.md), [Section 6](docs/manuscript/S6-performance-and-learning.md), [Section 7](docs/manuscript/S7-discussion.md), and [Section 8](docs/manuscript/S8-conclusion.md) | Guidance, learning evidence, discussion, and conclusion |
 | [References](docs/manuscript/references.md) | Numbered references in first-citation order |
