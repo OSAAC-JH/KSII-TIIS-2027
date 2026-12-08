@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 460" width="960" height="460" role="img" aria-labelledby="rq1-information-paths-title rq1-information-paths-desc" font-family="Arial, sans-serif">
   <title id="rq1-information-paths-title">Information paths in two craft guidance systems</title>
-  <desc id="rq1-information-paths-desc">A live clay outline captured during shaping supports shape-based guidance through a remote text-generation service in wheel-throwing, while an apprentice's question and expert records from earlier sessions support source-linked answers through remote embeddings in glassblowing.</desc>
+  <desc id="rq1-information-paths-desc">In wheel-throwing, a live clay outline supports shape comparison and an overlay. A remote service generates text suggestions. In glassblowing, a question and earlier expert records support retrieval using remote embeddings and an answer linked to its source.</desc>
   <defs>
     <marker id="flow-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto" markerUnits="userSpaceOnUse">
       <path d="M0 0L10 5L0 10Z" fill="#24538a"/>
@@ -45,7 +45,7 @@
     <text x="32" y="228"><tspan font-weight="700" fill="#24538a">When:</tspan> during manual shaping</text>
     <text x="350" y="228"><tspan font-weight="700" fill="#24538a">Remote:</tspan> OpenAI API for text</text>
     <text x="668" y="228"><tspan x="668"><tspan font-weight="700" fill="#24538a">When:</tspan> during practice, plus</tspan><tspan x="668" dy="20">a summary after the attempt</tspan></text>
-    <text x="32" y="420"><tspan x="32"><tspan font-weight="700" fill="#24538a">When:</tspan> question during study;</tspan><tspan x="32" dy="20">records from earlier sessions</tspan></text>
+    <text x="32" y="420"><tspan x="32"><tspan font-weight="700" fill="#24538a">When:</tspan> at query time;</tspan><tspan x="32" dy="20">records from earlier sessions</tspan></text>
     <text x="350" y="420"><tspan x="350"><tspan font-weight="700" fill="#24538a">Remote:</tspan> Infomaniak AI API</tspan><tspan x="350" dy="20">for document embeddings</tspan></text>
     <text x="668" y="420"><tspan x="668"><tspan font-weight="700" fill="#24538a">Trigger:</tspan> a question the</tspan><tspan x="668" dy="20">apprentice asks</tspan></text>
   </g>

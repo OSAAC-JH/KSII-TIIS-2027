@@ -3,7 +3,7 @@
       <title id="craft-feedback-framework-title">AI support in physical craft</title>
       <desc id="craft-feedback-framework-desc">System guidance may use several evidence sources, while the maker also observes the work directly, acts on it, and contributes outcomes that can be evaluated.</desc>
       <defs>
-      <style>@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Geist:wght@400;500;600&amp;family=Geist+Mono:wght@400;500;600&amp;family=Noto+Serif:ital@0;1&amp;family=Noto+Sans+KR:wght@400;500;600&amp;family=Noto+Serif+KR:wght@400&amp;family=Noto+Sans+TC:wght@400;500;600&amp;family=Noto+Serif+TC:wght@400&amp;display=swap');
+      <style>
       #craft-feedback-framework-root { color: #17202a; font-family: Arial, sans-serif; }</style>
         <marker id="craft-feedback-framework-arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto">
           <path d="M0 0 L8 4 L0 8 Z" fill="#475569"/>

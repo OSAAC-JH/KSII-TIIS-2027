@@ -1,5 +1,10 @@
 # KSII-TIIS 2027 원고 이어쓰기 지시문
 
+## v7 Word와 GitHub 절별 원고 동기화 · 2026-12-09
+
+- [README](../../README.md)의 §§1–8, [참고문헌](references.md), [통합 문헌 목록](reference-inventory.md#v7-word-원고-인용번호와-github-근거-노트)을 [v7 Word 원고](../../TIIS_Craft_GenAI_Survey_Manuscript_v7.docx)에 맞췄다. 표 6개와 그림 3개의 배치, 제목·캡션, Word 내장 SVG를 반영했다.
+- 본문·표·캡션의 인용 172개, 표·그림 참조 13개, 첫 인용 순서 [1]–[63]과 서지 링크 65개를 대조했다. 가상 점각은 [17], SculptDiff는 [18], SANRA는 [19]다. 번호가 달라진 근거 노트 24개의 파일명과 해당 링크를 갱신했다.
+
 ## v7 초록과 키워드 개정 · 2026-12-09
 
 - [v7 Word 원고](../../TIIS_Craft_GenAI_Survey_Manuscript_v7.docx)의 [초록과 키워드](abstract-and-keywords.md)를 교수 초안의 흐름에 맞췄다. 초록은 사례명 없이 제작 중 판단과 안내 시점의 한계를 설명하고, 지원이 철회된 뒤 독립적 판단·유지·전이에 관한 근거가 제한적이라고 기술한다.
@@ -10,7 +15,7 @@
 
 - 사용자가 OneDrive `references/`에 둔 Park·Kim의 SAGE OnlineFirst 16쪽 PDF에서 제목·저자·DOI를 대조하고 2, 5–6, 8–11, 13쪽의 관련 본문·표·그림을 직접 확인했다. 생산 지식·패턴 메타데이터에 따른 제작 전 순서 계획과 필요 시 전문가 피드백이라는 v6 [16]의 설명은 원문에 부합한다. [근거 노트](../literature/notes/16%20Sewing%20Sequence%20Planning.md)
 - 연구는 패턴 100개에 대해 생성 순서와 전문가 실용성 평정을 평가했다. 다중 에이전트와 전문가 개입이 함께 적용된 조건이며 실제 봉제의 시간·비용·불량률이나 학습 효과는 측정하지 않았다. 원문 PDF는 OneDrive에만 보관한다.
-- v7의 Table 1과 §7.3에 [16] 전문 대조를 반영했다. §7.3에서는 [11]에만 초록을 근거로 삼았음을 명시한다. v7 본문의 인용번호는 OneDrive 통합 문헌 목록의 일반본 열을 기준으로 대조한다.
+- v7의 Table 1과 §7.3에 [16] 전문 대조를 반영했다. §7.3에서는 [11]에만 초록을 근거로 삼았음을 명시한다. v7 본문의 인용번호는 [v7 통합 문헌 목록](reference-inventory.md#v7-word-원고-인용번호와-github-근거-노트)을 기준으로 대조한다.
 
 ## 2026-12-09 원문 확보와 Cogcues
 
@@ -19,8 +24,8 @@
 
 ## 문헌 노트 파일명과 v6 기준 · 2026-12-08
 
-- 2026-12-08 당시 일반본은 OneDrive의 `TIIS_Craft_GenAI_Survey_Manuscript_v6_revised.docx`였으며 참고문헌은 63편이다. 현재 원고는 위의 v7 Word 링크를 사용한다. 저장소의 절별 Markdown 본문은 이전 판본이다.
-- GitHub `docs/literature/notes/`의 기존 노트는 `06 Reshaping Craft Learning.md`처럼 v6 본문 인용번호 두 자리와 제목 일부를 사용한다. [v6 번호 대조표](reference-inventory.md#v6-word-원고-인용번호와-github-근거-노트)에서 ID와 링크를 확인한다. v6에 인용되지 않은 노트는 `Uncited`로 시작하며, 과거 판본에서 인용된 사실은 그대로 남는다. 2026-12-08에 누락되어 있던 18편을 OneDrive에서 추가하여 v6 참고문헌 63편의 근거 노트를 모두 연결했다.
+- 2026-12-08 당시 일반본은 OneDrive의 `TIIS_Craft_GenAI_Survey_Manuscript_v6_revised.docx`였으며 참고문헌은 63편이다. 현재 원고와 절별 Markdown은 위의 v7 동기화 기록에서 확인한다.
+- GitHub `docs/literature/notes/`의 기존 노트는 `06 Reshaping Craft Learning.md`처럼 v6 본문 인용번호 두 자리와 제목 일부를 사용한다. [이전 v6 번호를 포함한 대조표](reference-inventory.md#v7-word-원고-인용번호와-github-근거-노트)에서 ID와 링크를 확인한다. v6에 인용되지 않은 노트는 `Uncited`로 시작하며, 과거 판본에서 인용된 사실은 그대로 남는다. 2026-12-08에 누락되어 있던 18편을 OneDrive에서 추가하여 v6 참고문헌 63편의 근거 노트를 모두 연결했다.
 - 추후 첫 인용 순서가 바뀌면 노트 파일명과 저장소 안의 관련 링크, 대조표를 함께 갱신한다. OneDrive의 노트 파일명은 이 GitHub 정리와 별개이므로 기존 로컬 링크를 따른다.
 
 아래 인용 블록은 이전 판본의 작업 기록이다.
@@ -40,7 +45,7 @@
 - Section 3에서 저자 결정이 남은 항목(선택지·권고·영문 초안은 아래 [저자 결정 대기](#저자-결정-대기-선별-담당-방식과-검색-기간-제한) 절): (1) 제목·초록과 원문 선별을 2인이 독립 수행할지, 1인 선별과 2인 확인으로 할지 §3.3에 아직 쓰지 않았다. (2) 데이터베이스 검색의 기간 제한. (3) v3 파일럿 6건(R01, R02, R08, R05, R14, V31) 중 R14는 원문 미확보이므로, 파일럿 전에 확보하거나 같은 역할(과정 중 형성 피드백)의 시드로 바꾼다. (4) 교수자 매개 조언의 근거 중 R08은 2026-12-07 PDF 7쪽에서 확인했다(교수자 기법 지도, 연구자 결정). V31의 조언 주체와 평가 방식은 PDF 6·9쪽 및 [근거 노트](../literature/notes/41%20AI-assisted%20Design%20Communication.md)에 확인했다. R14는 원문이 미확보다.
 - [Section 4 초안](S4-observation-and-representation.md)은 원문을 확인한 여섯 사례의 정보 출처, 도출 표현, 네트워크 기능과 관찰 한계를 다룬다. **Table 3**은 사례 비교표다. [Fig. 2 편집용 HTML](figures/rq1-information-paths.html)과 [삽입용 SVG](figures/rq1-information-paths.svg)는 물레 성형 [6]과 유리불기 [7]의 정보 경로를 비교한다. 검색·선별 이후 코퍼스와 근거가 확정되면 4절을 갱신한다. 2026-12-07 검토 반영: R08의 연구자·교수자 역할 구분, Table 3을 S3.4 코드(연결 기능, 처리 위치, 모델·연구 시점)로 재작성, Reyes·Hou·R05를 본문과 표에서 [인접]으로 표기, 4절 도입에 사례 범위(핵심 3, 인접 3) 명시, Fig. 2에 정보 시점·원격 서비스 표기 추가, [9] Min 서지를 [12]·[13]과 같은 프로그램본 형식으로 통일하고 작업 메모를 뺐다. 4절의 여섯 사례(R01, R02, R08, Reyes, Hou, R05)는 선별 전 사례이며 §3.4 파일럿 6건(R01, R02, R08, R05, R14, V31)과 다르다. 최종 원고 전에 선별된 코퍼스로 4절의 사례 범위 문장과 Table 3을 바꾼다.
 - [Section 5–8 초안](S5-feedback-and-judgment.md)과 [초록·키워드 초안](abstract-and-keywords.md)을 작성했다. **Table 4**는 조언 주체·판단 기준·제작자 결정을, **Table 5**는 평가 대상·지원 조건·시점과 근거 범위를 비교한다. [Fig. 3 HTML](figures/rq3-assessment-conditions.html)과 [SVG](figures/rq3-assessment-conditions.svg)는 평가 조건의 예시다. §3.4의 평가 항목도 기술 성능·경험·산출물과 수행·학습을 구분하도록 맞췄다. 2026-12-07 검토 반영: 초록·S1·S2·S5와 Fig. 1의 "advice"를 guidance로 통일(Fig. 1 시스템 상자 폭 224→240), S5.1·S7.1의 유리불기 사용자를 S4와 같이 apprentice로, S5.2와 Table 4의 Min [9] AI 역할을 원문 PDF 6쪽 §3.3(제작자가 정한 파라미터를 AI가 구현)에 맞춰 고쳤다. References의 논문 번호를 "Art. no."로, [15]·[17] 제목을 단어 첫 글자 대문자로 통일했다. [16]의 마지막 저자는 원문 표기 "RAY LC"를 따르며 통합 문헌 목록도 맞췄다.
-- 2026-12-07 OneDrive `references/`의 PDF 45개와 ZIP 1개 전부에 근거 노트가 있다(신규 27편, 목록은 [통합 문헌 목록](reference-inventory.md)의 "검증 및 확보 상태"). 저자 결정(2026-12-07): R30은 범위 밖으로 제외, R12(입자 시뮬레이션, 생성형 AI 아님)와 R16(물리적 제작·수행 검사 없음)은 [인접], R12·R09는 PDF·원고에 DOI가 없어 별도 키 노트([43 Generative Restoration](../literature/notes/43%20Generative%20Restoration.md), [38 Result-Oriented](../literature/notes/38%20Result-Oriented.md))로 두고 출판본 대조 후 병합한다. 아웃라인은 R04 SensorChat을 사전 개입형 보조로 묶지만 원문은 사용자가 묻고 답하는 반응형 질의응답이다. 원고 본문은 아직 새 노트를 반영하지 않았고 인용은 [1]–[17] 그대로다.
+- 2026-12-07 OneDrive `references/`의 PDF 45개와 ZIP 1개 전부에 근거 노트가 있다(신규 27편, 목록은 [통합 문헌 목록](reference-inventory.md)의 "검증 및 확보 상태"). 저자 결정(2026-12-07): R30은 범위 밖으로 제외, R12(입자 시뮬레이션, 생성형 AI 아님)와 R16(물리적 제작·수행 검사 없음)은 [인접], R12·R09는 PDF·원고에 DOI가 없어 별도 키 노트([43 Generative Restoration](../literature/notes/43%20Generative%20Restoration.md), [38 Result-Oriented](../literature/notes/39%20Result-Oriented.md))로 두고 출판본 대조 후 병합한다. 아웃라인은 R04 SensorChat을 사전 개입형 보조로 묶지만 원문은 사용자가 묻고 답하는 반응형 질의응답이다. 원고 본문은 아직 새 노트를 반영하지 않았고 인용은 [1]–[17] 그대로다.
 - 2026-12-07 근거 노트를 바탕으로 [Section 4](S4-observation-and-representation.md)–[Section 8](S8-conclusion.md)와 [초록](abstract-and-keywords.md)을 다시 썼다. [통합 References](references.md)는 첫 등장 순서 [1]–[41]이며 S1–S3의 [1]–[11]은 그대로다. 다음 신규 인용은 [42]다. Table 3(10개 사례), Table 4(10개), Table 5(11개)를 확장했고 Fig. 2·3은 그대로다. 문헌 역할: [인접]은 Reyes, Hou, R05, R24, R25, R04, R16, A6이며, R21·R22는 제작자가 없는 기술 평가로 서술했다. 주의: R09 [28]의 주장은 LaTeX 원고판에서 확인했으므로 출판본(DOI 10.1080/10447318.2026.2732483)과 대조해야 한다. Reyes·Hou·Min·Heyn은 SIGraDi 프로그램본이다. B9 RT-2는 저자 순서 미확인으로 인용하지 않았다. 원고 본문은 검색·선별 전의 "initial set"을 근거로 하며, 검색·선별 후 범위 문장과 표를 갱신한다.
 - Section 2의 [Fig. 1 HTML](figures/craft-feedback-framework.html)과 [삽입용 SVG](figures/craft-feedback-framework.svg)는 사례를 분석하는 개념 틀이다. Fig. 1은 연구 결과, 시스템 평가, 검색·선별 건수를 표시하지 않는다.
 - Section 3에는 시드 30건, Crossref·출판사 대조, 원문 확보 추적과 선별·추출·종합 계획을 출판용 표현으로 썼다. 내부 표현(저장소, 문헌 목록, 제안서, R12, 미확보 2건)은 본문에서 뺐다(2026-12-07). 데이터베이스 검색·선별과 2인 코딩 파일럿의 실행 기록은 아직 없다. 실행 후 §3.2–§3.4를 과거 시제로 바꾸고 건수를 채운다. 원문 미확보 시드는 R14와 R23이다. Table 1은 역할 정의만 담고 개별 문헌을 배정하지 않는다.

@@ -1,29 +1,29 @@
 # 2. Analytical Framework
 
-This section defines the concepts we use to compare AI support across craft tasks and evaluation designs: in-process feedback and its information sources (Section 2.1), the functions of internet connectivity (Section 2.2), and the framework in **Fig. 1**, which links these elements to the three research questions (Section 2.3). Section 3 translates the framework into selection criteria and extraction fields, and Sections 4–6 apply it to the reviewed studies.
+A potter can state a target profile, feel the wall yield, and adjust hand pressure as the clay turns. Knowing when to ease off draws on earlier attempts. Deciding whether a variation is worth keeping also draws on aesthetic and cultural judgment. As sensing and robotic control improve, systems may model or reproduce more aspects of tacit and embodied skill, including how a practiced movement responds to the material.
 
-## 2.1 In-Process Feedback and Its Information Sources
+Material feedback is information about how a workpiece responds to an action, such as a change in shape or resistance. Makers may sense that response directly or inspect a measurement. We use in-process feedback for guidance based on the current task that reaches the maker in time to inform the next action during physical work. The wheel-throwing overlay indicated where to push or pull during shaping, while a summary of the final vessel informed a later attempt [\[6\]](references.md#ref-6).
 
-We use *in-process feedback* for guidance that draws on information about the current task and reaches the maker during physical work, in time to inform the next action. Timing distinguishes it from other support within the same system: the wheel-throwing system provided corrections during practice but also generated summaries with suggestions on the final clay shape for the next attempt [6].
+[Fig. 1](#fig-1) follows information from its source through interpretation, action, and evaluation. A sensor measures some property of the current work. An expert record preserves an earlier action. A maker can state an intention or constraint that neither source reveals. A model may infer a stitch connection, generate an image, or select a tool action from those inputs. We distinguish the property supplied to the model from the property it derives. The maker can also inspect the material directly and use that observation to accept, change, or set aside a suggestion.
 
-Information about the current task can come from a measurement of the work or from the maker's own description; guidance can also draw on expert records relevant to the task. Each source reaches different aspects of the work. The wheel-throwing system captured the clay outline with a webcam and compared it with a stored target shape [6]. Participants reported that this shape-based feedback lacked explicit information about water, hand pressure, and wheel speed, but some inferred appropriate water use, speed, and pressure from expert videos in the same system [6].
-
-Support can also occur before fabrication. In Park and Kim’s system for planning sewing sequences, an expert helps resolve assembly decisions when the production rules and pattern metadata are insufficient [12]. For RQ1, we compare what each system knows about the task with the states and actions its guidance addresses.
-
-## 2.2 Internet Connectivity in Craft Workflows
-
-Internet connectivity can give a workflow access to remote models or repositories and let makers and instructors exchange information. We examine which function each reported connection supports. In the wheel-throwing system, the shape-evaluation program generates text suggestions through the OpenAI application programming interface (API), and servers send the results to the mixed-reality application [6]. In the glassblowing prototype, a local Moodle plugin provides the dialogue interface, and the retrieval pipeline obtains document embeddings through the Infomaniak AI API [7].
-
-Neither report measures response delay or how a lost connection affects guidance. We record connectivity for each function and mark omitted deployment details as *unreported*. We do not treat an unreported detail as evidence of either remote or local processing.
-
-## 2.3 Framework for Analysis
-
-**Fig. 1** links information sources to system guidance, maker judgment, and evaluation; the three groups correspond to RQ1, RQ2, and RQ3. The maker can observe the material directly and decide whether to correct, preserve, or extend a variation. The dashed arrow shows how that action can change the material state that the maker or system observes next.
-
-System and maker can apply different criteria to the same variation. The wheel-throwing overlay marked where the learner should push the clay inward or pull it outward to match the target shape [6]. In the brass machining case, the maker examined the surface after each of nine finishing passes and adjusted the cutting angle and stepover (the lateral spacing between adjacent tool paths) so that the interference pattern served the intended composition [9]. For RQ2, we therefore examine who sets the criterion, which component applies it, and who decides how to act.
-
-The evaluation panel separates assisted performance from independent judgment, retention, and transfer, because performance observed during practice can be an unreliable indicator of durable learning [11]. For RQ3, we record whether a study assessed outcomes with assistance, without assistance, or after a delay. Fig. 1 is an analytical tool: it does not depict study results, system evaluations, or screening counts.
+<a name="fig-1"></a>
 
 ![Information from the current task, expert records, and maker input may support system guidance. Makers also observe the work directly. Their decisions can change the work, while evaluation examines assisted performance and independent learning.](figures/craft-feedback-framework.svg)
 
-**Fig. 1.** Conceptual framework for reviewing AI support in physical craft.
+**Fig. 1.**  Conceptual framework for reviewing AI support in physical craft.
+
+Within one craft task, a retrieval-augmented language model can supply a documented procedure, a multimodal model can interpret sensor readings, an AI agent can revise a proposed action, and a robot can move a tool on the workpiece. We identify connectivity at the step that uses it, such as retrieval, remote inference, or communication with an instructor. For RQ1, we ask which cues a system can capture or infer [\[6\]](references.md#ref-6). For RQ2, we ask which choices it supports or automates and where the maker can intervene [\[8\]](references.md#ref-8). For RQ3, we ask what makers can do with guidance and what they can recognize, judge, or do independently on a later piece [\[12\]](references.md#ref-12). These questions distinguish the expansion of AI capabilities from the development of human craft expertise.
+
+Sennett traces skilled habits to the interplay between handwork and reflection [\[13\]](references.md#ref-13). For Polanyi, a practiced user feels what a probe touches through pressure on the hand [\[14\]](references.md#ref-14). Pye’s workmanship of risk describes work whose quality depends on the maker’s judgment and dexterity during production [\[15\]](references.md#ref-15). Drawing on these accounts, [Table 1](#table-1) compares five overlapping aspects of craft knowledge. It pairs reported system functions and maker judgments with proposed tests of independent performance.
+
+<a name="table-1"></a>
+
+**Table 1.**  Forms of craft knowledge, system support, and maker judgment in the reviewed cases
+
+| **Craft knowledge** | **Decision in making** | **Reported system support** | **Maker judgment and proposed tests** |
+| --- | --- | --- | --- |
+| Explicit knowledge | In what order should garment pieces be assembled? | A sewing planner used pattern data and production rules to propose an assembly order [\[16\]](references.md#ref-16). | Experts answered design-specific questions flagged during verification. Can a learner plan and explain the order for a new pattern? |
+| Sensory knowledge | Does a change in the clay wall call for less pressure? | A camera tracked the vessel profile. An overlay showed where it departed from the target [\[6\]](references.md#ref-6). | The potter can feel how the wall yields. Can a learner detect and respond to a change on a new piece by sight and touch? |
+| Tacit knowledge | When does a practiced gesture suit the piece at hand? | A glassblowing system retrieved a recording of an expert’s gesture [\[7\]](references.md#ref-7). A metal stippling simulator encoded tool angle and impact force [\[17\]](references.md#ref-17). | The glassworker judges when to act on hot glass. Can an apprentice choose that moment on a different piece? |
+| Embodied knowledge | How should a grasp change the shape of the clay? | SculptDiff learned from human demonstrations to select and execute grasps toward a target shape [\[18\]](references.md#ref-18). | The study assessed the robot. Can a learner shape a new piece independently after assisted practice? |
+| Aesthetic and cultural judgment | Which elements of a proposed motif belong in the embroidery? | Generated animal motifs gave Huayao embroiderers alternatives to consider [\[10\]](references.md#ref-10). | Makers rejected unfamiliar animals and revised outlines in cloth. Can an apprentice select and adapt a motif using local criteria? |

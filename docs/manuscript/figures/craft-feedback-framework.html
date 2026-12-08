@@ -13,15 +13,18 @@
 </head>
 <body>
 <main>
+  <figure style="margin: 0;">
   <div class="frame">
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 432" role="img" aria-labelledby="craft-feedback-framework-title craft-feedback-framework-desc" font-family="Arial, sans-serif" fill="#17202a">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 432" role="img" aria-labelledby="craft-feedback-framework-title craft-feedback-framework-desc" font-family="Arial, sans-serif" fill="#17202a" id="craft-feedback-framework-root">
       <title id="craft-feedback-framework-title">AI support in physical craft</title>
       <desc id="craft-feedback-framework-desc">System guidance may use several evidence sources, while the maker also observes the work directly, acts on it, and contributes outcomes that can be evaluated.</desc>
       <defs>
-        <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto">
+      <style>
+      #craft-feedback-framework-root { color: #17202a; font-family: Arial, sans-serif; }</style>
+        <marker id="craft-feedback-framework-arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto">
           <path d="M0 0 L8 4 L0 8 Z" fill="#475569"/>
         </marker>
-        <marker id="arrow-blue" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto">
+        <marker id="craft-feedback-framework-arrow-blue" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto">
           <path d="M0 0 L8 4 L0 8 Z" fill="#24538a"/>
         </marker>
       </defs>
@@ -31,16 +34,16 @@
         <text x="360" y="36">RQ2  Guidance and judgment</text>
         <text x="992" y="36">RQ3  Evaluation</text>
       </g>
-      <g fill="none" stroke="#475569" stroke-width="2.5" marker-end="url(#arrow)">
+      <g fill="none" stroke="#475569" stroke-width="2.5" marker-end="url(#craft-feedback-framework-arrow)">
         <path d="M292 148 H324 Q332 148 332 156 V192 Q332 200 340 200 H360"/>
         <path d="M292 240 H360"/>
         <path d="M292 332 H324 Q332 332 332 324 V288 Q332 280 340 280 H360"/>
         <path d="M916 240 H992"/>
       </g>
-      <g fill="none" stroke="#24538a" stroke-width="2.5" marker-end="url(#arrow-blue)">
+      <g fill="none" stroke="#24538a" stroke-width="2.5" marker-end="url(#craft-feedback-framework-arrow-blue)">
         <path d="M156 116 V88 Q156 80 164 80 H776 Q784 80 784 88 V172"/>
         <path d="M600 240 H656"/>
-        <path d="M840 312 V396 Q840 404 832 404 H24 Q16 404 16 396 V156 Q16 148 24 148 H32" stroke="#475569" stroke-dasharray="7 5" marker-end="url(#arrow)"/>
+        <path d="M840 312 V396 Q840 404 832 404 H24 Q16 404 16 396 V156 Q16 148 24 148 H32" stroke="#475569" stroke-dasharray="7 5" marker-end="url(#craft-feedback-framework-arrow)"/>
       </g>
       <g font-size="18" font-weight="700" text-anchor="middle">
         <rect x="372" y="52" width="204" height="20" fill="#fff"/>
@@ -80,6 +83,8 @@
       </g>
     </svg>
   </div>
+  <figcaption>Fig. 1. Conceptual framework for reviewing AI support in physical craft.</figcaption>
+  </figure>
 </main>
 </body>
 </html>

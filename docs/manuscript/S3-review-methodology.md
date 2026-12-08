@@ -1,66 +1,25 @@
 # 3. Review Methodology
 
-## 3.1 Review Design and Evidence Roles
+## 3.1 Review Aim and Design
 
-We conduct a structured narrative review rather than a meta-analysis. The candidate studies differ in craft, material, system function, and evaluation design, and they share no common outcome measure. We therefore compare studies through the framework in Section 2 and report the synthesis using selected items from the Synthesis Without Meta-analysis (SWiM) guideline of Campbell et al. [13].
+We chose a critical narrative review because the same craft decision can be studied from different sides. A system study can establish what a camera detected, a studio report can show why a maker changed a motif, and a teaching study can test what a learner did with guidance withdrawn. Comparing the decision across reports preserves these differences and allows us to ask when AI can support judgment in the workshop or classroom. We used the Scale for the Assessment of Narrative Review Articles (SANRA) [\[19\]](references.md#ref-19) to check how we explained our aims, search, use of sources, and reasoning from reported outcomes.
 
-Sources enter the review in one of three roles, defined in **Table 1**: core studies, adjacent studies, and conceptual or methodological sources. Only core studies count as evidence about GenAI in physical craft. We assign each source to one role during screening and report the assignment with the study characteristics.
+## 3.2 Source Identification and Selection
 
-**Table 1.** Roles of sources in the review
+We began with 30 seed publications and pursued additional reports through specialist recommendations and the SIGraDi 2026 conference program. On December 7, 2026, we supplemented these sources with public web searches combining craft processes or materials with model and sensing terms. One query was “generative AI physical craft paper cutting origami stained glass mosaic woodworking craft makers co design paper generative fabrication CHI UIST.” We followed titles and system names to publisher, conference, or author copies and checked titles and available digital object identifiers. Of 12 additional candidates examined in this search, we cited 11. We set aside a study of projected drawing cues because its rule-based projection did not address the AI comparison. After selecting the cases, we searched Google Scholar on December 8, 2026, to check whether topic searches would retrieve studies already included in the review. Starting from three studies on craft teacher education, wheel throwing, and Huayao embroidery, we used Google Scholar and OpenAlex to trace references and citing papers over two rounds.
 
-| Role | Inclusion condition | Use in the synthesis |
-|---|---|---|
-| Core study | Applies GenAI to a defined physical craft task and reports an implementation, making activity, or educational evaluation tied to that task | Primary evidence for RQ1–RQ3 |
-| Adjacent study | Addresses a related comparison, such as virtual craft practice or non-GenAI process control | Comparison of specific functions or evaluation designs; not counted as evidence about GenAI in physical craft |
-| Conceptual or methodological source | Defines a concept or method used in the review, such as the distinction between performance and learning | Definitions, coding rules, and interpretation of measures |
+[Table 2](#table-2) gives the criteria used to choose cases and background sources. A design-stage study could contribute evidence about a craft decision even if the authors evaluated only the image. We required evidence of physical making to draw conclusions about fabrication. We treated connectivity as a feature of a reported function and identified it where documented. The 63 references include background and methods papers. We selected cases for their relevance to these comparisons. The authors did not screen records independently, and a separate database search did not determine the case set.
 
-## 3.2 Identification of Sources
+<a name="table-2"></a>
 
-The review started from a seed set of 30 publications identified while planning the review, supplemented by studies recommended by domain experts and papers presented at SIGraDi 2026. We checked the bibliographic record of each seed against Crossref and, where Crossref returned no match, against the publisher's record and the full text. For every candidate, we track bibliographic identity, full-text access, and whether each cited claim has been checked against the source.
+**Table 2.**  Criteria for selecting sources and the claims they can support
 
-We plan to search ACM Digital Library, IEEE Xplore, Scopus, and Web of Science and to trace citations from relevant studies and reviews. The planned search combines craft terms (e.g., ceramic\*, pottery, glassblow\*, woodwork\*, weav\*, knit\*, crochet, filigree, and sew\*) with GenAI terms (e.g., "generative AI," "large language model\*," "vision-language model\*," and "text-to-image") and with terms for feedback, learning, making, or fabrication. In these examples, `*` is a truncation wildcard that matches different word endings. For each database, we will record the execution date, search string, filters, date limit, and number of records returned. We will also record the source of each record identified through citation tracing and any database we could not access.
+| **Source role** | **Basis for selection** | **Use in this review** |
+| --- | --- | --- |
+| Core craft study | Applies GenAI to a specified human craft task and reports an implementation, making activity, or evaluation. | Supports claims about the design, material, maker, or learning outcome actually examined. |
+| Adjacent study | Addresses a shared decision in art, sensing, robotics, simulation, or training. | Clarifies one comparison. Findings apply to the actor and setting tested. |
+| Background or methods | Defines a concept, technology, or method needed to interpret a case. | Supplies terminology or an interpretive criterion, such as retention after practice [\[12\]](references.md#ref-12). |
 
-## 3.3 Screening and Eligibility
+## 3.3 Basis for Comparing Decisions
 
-We will remove duplicate records using a recorded matching rule, screen titles and abstracts, and assess potentially eligible reports in full text. We will record counts at each stage and the reason for each full-text exclusion. We will list a report whose full text we cannot obtain as awaiting retrieval, not as excluded. A flow diagram will report the counts once screening is complete.
-
-A core study must meet the condition in Table 1. A physical craft task involves a maker shaping, assembling, or finishing material through skilled action. Digitally controlled fabrication falls within this scope when the maker interprets material behavior and makes decisions that affect the work. Eligible GenAI uses span craft practice and education, including design before fabrication. A study of industrial partnerships alone falls outside this scope. For example, Lee and Lee classify partnerships by the craftsperson’s contribution to product development [14]. We will code internet connectivity for every included function (Section 3.4).
-
-We will code a function as in-process feedback only when a report identifies both the information about the current task that informed the guidance and the point during physical work at which the maker received it (Section 2.1). We will code separately guidance delivered after a task and guidance whose information source the report does not identify.
-
-## 3.4 Data Extraction and Coding
-
-We will assign separate identifiers to reports, studies, and systems and record one entry for each reported function within a task and evaluation condition. Reports that describe the same study will share a study identifier. Reports of distinct studies that use the same system will share a system identifier. We will link documented maker decisions to the relevant function and task. Each entry will cite its source version and location in the report, such as a section, page, table, or figure.
-
-The extraction fields follow the framework in Fig. 1; **Table 2** lists them. For information sources (RQ1), we will code each input by source: a current measurement, an expert record, or a maker's input. For a current measurement, we will also record the capture device, such as an external camera or a wearable sensor, and the state or action it represents. We will code separately the representations a system derives from these inputs, such as simulations, model inferences, and generated designs, which correspond to the "Interpret inputs" step in Fig. 1. This distinction separates what a system observes from what it infers.
-
-We will code connectivity for each component of a function rather than for the system as a whole, because one system can combine remote and local processing (Section 2.2). For each connection, we will code which of the functions defined in Section 2.2 it supports: remote model inference, retrieval from a remote repository, or exchange of information between makers and instructors or among makers. We will also record where each component runs: on the maker's device, on a server operated by the research team or institution, or through a third-party service. We will record the study date with the model and version, because a remotely accessed model can change between studies. Where a learning platform appears, we will record whether it hosts content, supports exchange between people, or executes the guidance function. We will record response delay and the system's behavior when a connection fails only when a report states them.
-
-For guidance and judgment (RQ2), we will first code the provider of each piece of guidance: the system, an instructor or expert, another maker, or a combination. When a person and a system both contribute, we will record which provider produced which part of the guidance and whether a person reviewed or reframed the system's output before the maker received it. This distinction serves RQ2: an instructor who reviews system output can apply a criterion that the system does not. We will also record the target, trigger, timing, and delivery interface of each piece of guidance and the information source the report links it to.
-
-We will code judgment apart from provision by recording who proposed a change, who set the criterion, which component applied it, and who decided how to act (Section 2.3). We will code the criterion as a target geometry, a functional requirement, or an intent the maker expressed. We will record whether the maker accepts, rejects, corrects, preserves, or extends a variation only when the study documents that choice. For a generated design, we will code how the study validates it: by visual inspection, expert judgment of feasibility, an executable procedure, or a completed physical artifact.
-
-For evaluation (RQ3), we will record the fields in Table 2 for each reported outcome. We will distinguish technical performance, maker experience, and the quality or feasibility of a design or artifact from assisted task performance, independent performance or judgment, retention, and transfer. We will classify each outcome under the support, task, and timing conditions in which it was assessed.
-
-Entries will use *unreported*, *not assessed*, or *not applicable* according to the evidence for each field. We will code a processing location, a guidance provider, or a maker decision only when a report states it. Two reviewers will pilot the codebook on six seed studies that together cover live sensing, retrieval of expert records, simulation, and instructor-mediated feedback, and will reconcile differences before applying it to the full set.
-
-**Table 2.** Extraction fields by group in the framework
-
-| Field group | Fields | Research question |
-|---|---|---|
-| Context | Report, study, system, and function identifiers; craft task; materials and tools; making phase; setting; source location in the report | All |
-| Information sources | Input source (current measurement, expert record, or maker input); capture device; state or action represented; derived representation (simulation, model inference, or generated design) | RQ1 |
-| Connectivity | Function (remote model inference, remote retrieval, or exchange between people); service or platform; model, version, and study date; data sent and returned; processing location; platform role; response delay and behavior on connection failure | RQ1, RQ2 |
-| Guidance | Provider (system, instructor or expert, another maker, or a combination); review or reframing of system output by a person; target; content; trigger; timing relative to physical work; modality and delivery interface; linked information source; uncertainty stated | RQ2 |
-| Maker judgment | Proposer; criterion and who set it; component that applied it; decision maker; documented response to the variation; validation of generated designs | RQ2 |
-| Evaluation | Claimed outcome; unit of analysis; sample; comparison condition; metric and denominator; assessor (automatic metric, expert rating, or self-report); support during assessment; timing and setting; outcome type | RQ3 |
-
-## 3.5 Cross-Study Synthesis
-
-We will organize the synthesis by the three research questions. Following the selected SWiM items [13], we will explain the study groupings and comparison methods, identify which studies contribute to each comparison, and discuss the limitations of the synthesis. Adjacent studies will appear only in comparisons labeled as such and will not support conclusions about GenAI in physical craft.
-
-For RQ1, we will cross-tabulate the information a system uses (its sources, timing, and coverage) and the representations it derives from that information against the provider, timing, and target of its guidance. For each function, we will note whether the report links the guidance to its source, whether the source captures the state the guidance addresses, and whether the evaluation tests the guidance against that state. We will compare connected components by function and processing location and identify which guidance depends on a remote service.
-
-For RQ2, we will compare direct system guidance with guidance that an instructor mediates, and compare who sets the criteria for correction, who interprets the variation, and who decides how to act. In design and fabrication studies, RQ2 also covers how each study validates a generated representation through fabrication procedures and physical outcomes.
-
-For RQ3, we will compare technical performance, maker experience, the quality of finished work, and physical task performance alongside any assessments of independent judgment, delayed retention, or transfer. Each comparison will preserve the reported units, denominators, and evaluation conditions and identify where differences in study design limit inference.
+We used [Table 1](S2-analytical-framework.md#table-1) to compare the decisions described in the craft studies. For RQ1, we identified what the system measured, retrieved, or inferred. For RQ2, we traced who set the criterion and who could change the work in time to affect the outcome. An outline guided the potter’s hands [\[6\]](references.md#ref-6), while SculptDiff used a measured shape to select a robot grasp [\[18\]](references.md#ref-18). Lee and Lee distinguish carrying out a commission from helping develop a product [\[20\]](references.md#ref-20). We likewise examined who could revise the goal as well as who executed the action. For RQ3, we recorded whose performance was assessed, what help was available, what comparison was made, and when the assessment took place.
