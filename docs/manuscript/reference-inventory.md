@@ -12,7 +12,7 @@
 
 ### v6 Word 원고 인용번호와 GitHub 근거 노트
 
-OneDrive의 `TIIS_Craft_GenAI_Survey_Manuscript_v6_revised.docx`와 63편 대조표를 기준으로 한다. v6 참고문헌 63편의 GitHub 근거 노트를 모두 연결한다. 번호가 없는 노트는 v6에서 인용하지 않은 문헌이며 파일명에 `Uncited`를 쓴다. 이전 판본의 번호는 아래 기존 기록에 남긴다.
+OneDrive의 `TIIS_Craft_GenAI_Survey_Manuscript_v6_revised.docx`와 63편 대조표를 기준으로 한다. v6 참고문헌 63편의 GitHub 근거 노트를 모두 연결한다. 이 표와 파일명은 2026-12-08 v6 형광펜본 번호를 따른다. 2026-12-09 일반본에서 일부 번호가 바뀌었으므로 최신 번호는 OneDrive `docs/manuscript/reference-inventory.md`의 일반본 열을 확인한다. [16] R23은 두 판본에서 동일하다. 번호가 없는 노트는 v6에서 인용하지 않은 문헌이며 파일명에 `Uncited`를 쓴다. 이전 판본의 번호는 아래 기존 기록에 남긴다.
 
 | v6 | v5·장문판 | 문헌 ID | GitHub 근거 노트 |
 |---|---|---|---|
@@ -31,7 +31,7 @@ OneDrive의 `TIIS_Craft_GenAI_Survey_Manuscript_v6_revised.docx`와 63편 대조
 | [13] | — | Sennett 2008 | [근거 노트](../literature/notes/13%20The%20Craftsman.md) · OneDrive PDF: `The Craftsman - Sennett - Prologue excerpt.pdf` (서문 등을 포함한 스캔 발췌본(49 PDF쪽; 전문 아님)) |
 | [14] | — | Polanyi 1966 | [근거 노트](../literature/notes/14%20The%20Tacit%20Dimension.md) · OneDrive PDF: `The Tacit Dimension - Polanyi - chapter excerpt - course scan.pdf` (제1장 발췌 스캔(23 PDF쪽; Peter Smith 표기, 판본 추가 확인)) |
 | [15] | — | Pye 1968 / 1995 개정판 | [근거 노트](../literature/notes/15%20The%20Nature%20and%20Art%20of%20Workmanship.md) · OneDrive PDF: `The Nature and Art of Workmanship - Pye - 1995 revised edition.pdf` (1995년 개정판 스캔(144 PDF쪽)) |
-| [16] | [13] | R23 | [근거 노트](../literature/notes/16%20Sewing%20Sequence%20Planning.md) |
+| [16] | [13] | R23 | [출판 원문·근거 노트](../literature/notes/16%20Sewing%20Sequence%20Planning.md) · OneDrive 출판 PDF 확보, 2026-12-09 |
 | [17] | [14] | v6·v5 Baethge 2019 / v4·장문판 R28 | [근거 노트](../literature/notes/17%20SANRA.md) · OneDrive PDF: `SANRA - A Scale for the Quality Assessment of Narrative Review Articles.pdf` (공개 원문 PDF) |
 | [18] | [15] | R30 | [근거 노트](../literature/notes/18%20Strategic%20Collaboration.md) |
 | [19] | [16] | Rao 2026 (광둥 자수 스티치) | [근거 노트](../literature/notes/19%20Stitch%20Recognition.md) · OneDrive PDF: `A Stitch Recognition for Cantonese Embroidery - author manuscript.pdf` (출판사 공개 편집 전 원고) |
@@ -107,7 +107,7 @@ OneDrive의 `TIIS_Craft_GenAI_Survey_Manuscript_v6_revised.docx`와 63편 대조
 | [9] | Min 2026 | [근거 노트](../literature/notes/09%20Algorithmic%20Waves.md) |
 | [10] | R14 | [공개 초록 근거 노트](../literature/notes/11%20Generative%20AI-Supported.md) · §1.1 수업 전 준비 |
 | [11] | R27 | [근거 노트](../literature/notes/12%20Learning%20Versus%20Performance.md) |
-| [12] | R23 | [공개 초록 근거 노트](../literature/notes/16%20Sewing%20Sequence%20Planning.md) · §2.1 계획 단계 |
+| [12] | R23 | [출판 원문·근거 노트](../literature/notes/16%20Sewing%20Sequence%20Planning.md) · 당시 §2.1 계획 단계 |
 | [13] | R28 | [근거 노트](../literature/notes/Uncited%20Synthesis%20without%20meta-analysis.md) |
 | [14] | R30 | [근거 노트](../literature/notes/18%20Strategic%20Collaboration.md) · §3.3 범위 경계 예시 |
 | [15] | R03 | [근거 노트](../literature/notes/21%20A%20Digitally%20Enhanced.md) |
@@ -148,7 +148,7 @@ Vaswani 2017, Ho 2020, Lewis 2020, Liu 2023은 v3의 31건에 포함되지 않�
 
 2026-12-06 중간 확인: 당시 `references/`에 Dalsgaard 2026 및 기존 R03·R08 PDF가 더해져 논문 PDF가 8건이었다. Dalsgaard는 본문과 선택 지면을 검토했다. 이후 R03의 서론 관련 본문과 R08의 15쪽 본문을 확인했다. R03의 둘째 저자 표기는 [R03 근거 노트](../literature/notes/21%20A%20Digitally%20Enhanced.md)의 출판사·소속기관 대조를 따른다.
 
-2026-12-06 전체 재대조 및 추가 확보: 최초 39개 파일 중 A5 PDF 2개가 SHA-256까지 일치하여 사용자 허용에 따라 긴 파일명 중복본을 삭제했다. 이후 R29, 교재 두 권, SIGraDi 논문 4편을 추가했다. 현재 논문 43개 저작과 교재 2권의 파일이 있다. 논문은 v3 31개 중 29개(그중 R09는 LaTeX 원고), 교수 추천 중 신규 9개, Dalsgaard 1개, SIGraDi 4개다. 제안서의 R14·R23은 미확보이며 사용자가 교내에서 확보할 예정이다. 이는 파일 확보·첫 페이지 중심 식별 결과이지 원문 전체의 내용과 수치가 검증되었다는 뜻이 아니다. 아래 로컬 PDF·ZIP 링크는 OneDrive 작업 폴더를 기준으로 하며 원문을 올리지 않은 GitHub에서는 열리지 않을 수 있다.
+2026-12-06 전체 재대조 및 추가 확보: 최초 39개 파일 중 A5 PDF 2개가 SHA-256까지 일치하여 사용자 허용에 따라 긴 파일명 중복본을 삭제했다. 이후 R29, 교재 두 권, SIGraDi 논문 4편을 추가했다. 당시 논문 43개 저작과 교재 2권의 파일이 있었다. 논문은 v3 31개 중 29개(그중 R09는 LaTeX 원고), 교수 추천 중 신규 9개, Dalsgaard 1개, SIGraDi 4개다. 그 당시 R14·R23은 미확보였다. R23은 2026-12-09 사용자가 확보했다. 이는 파일 확보·첫 페이지 중심 식별 결과이지 원문 전체의 내용과 수치가 검증되었다는 뜻이 아니다. 아래 로컬 PDF·ZIP 링크는 OneDrive 작업 폴더를 기준으로 하며 원문을 올리지 않은 GitHub에서는 열리지 않을 수 있다.
 
 이전 30건 대비 v3의 [31]이 추가되었다. R29의 제목·저자·DOI와 2161–2190쪽은 새 PDF의 첫·마지막 페이지 텍스트로 대조했으며, 이후 2162쪽 도입부를 지면 확인했다. R14의 2026년과 366–376쪽은 [저자 소속기관 기록](https://scholar.lib.ntnu.edu.tw/en/publications/a-generative-ai-supported-flipped-classroom-model-for-personalize/)에 부합한다. R12의 제목·저자·DOI는 [J-STAGE 기록](https://www.jstage.jst.go.jp/article/adada/29/2/29_45/_article)과 로컬 PDF 첫 페이지 추출 텍스트로 대조했다.
 
@@ -163,7 +163,7 @@ Vaswani 2017, Ho 2020, Lewis 2020, Liu 2023은 v3의 31건에 포함되지 않�
 - v3 [7] **[R30]** J. Lee and H.-K. Lee, “A Study on the Strategic Collaboration System between Craftspeople and Enterprises for Sustainable Development in the Center of Creative Metropolitan City,” Archives of Design Research, vol. 35, no. 4, pp. 73-89, Nov. 2022. DOI: https://doi.org/10.15187/adr.2022.11.35.4.73 — [로컬 PDF](../../references/A%20Study%20on%20the%20Strategic%20Collaboration%20System%20between%20Craftspeople%20and%20Enterprises%20for%20Sustainable%20Development%20in%20the%20Center%20of%20Creative%20Metropolitan%20City.pdf) · [원문·근거 노트](../literature/notes/18%20Strategic%20Collaboration.md) (저자 결정으로 분석 범위 밖. §3.3 [14]에서 포함 범위의 경계 예시로만 인용).
 - v3 [8] **[R05]** N. Partarakis, P. Koutlemanis, I. Demeridou, D. Zourarakis, A. Makris, A. Roussos, and X. Zabulis, “Externalizing Tacit Craft Knowledge Through Semantic Graphs and Real-Time VR Simulation,” Electronics, vol. 15, no. 6, Art. no. 1294, Mar. 2026. DOI: https://doi.org/10.3390/electronics15061294 — [원문·근거 노트](../literature/notes/36%20Externalizing%20Tacit%20Craft.md) (부분 확인) — [로컬 PDF](../../references/Externalizing%20Tacit%20Craft%20Knowledge%20Through%20Semantic%20Graphs%20and%20Real-Time%20VR%20Simulation.pdf) Section 4 임시 [14].
 - v3 [9] **[R12]** S. Ahn, “Generative Restoration of Traditional Ceramics,” International Journal of Asia Digital Art and Design, vol. 29, no. 2, pp. 45-52, 2025. DOI: https://doi.org/10.20668/adada.29.2_45 — [로컬 PDF](../../references/Generative%20Restoration%20of%20Traditional%20Ceramics.pdf) · [원문·근거 노트](../literature/notes/43%20Generative%20Restoration.md) (J-STAGE 출판본 인쇄 49–51쪽 §4.2와 그림 9–15 대조. §5.3 [33]의 인접 사례로 인용).
-- v3 [10] **[R23]** H. Park and S. Kim, “Development of an LLM-Based Multi-Agent System for Sewing Sequence Planning,” Clothing and Textiles Research Journal, Sep. 2026 (OnlineFirst). DOI: https://doi.org/10.1177/0887302X261487373 — 원문 미확보, [출판사 초록](https://journals.sagepub.com/doi/10.1177/0887302X261487373)만 확인 · [공개 초록 근거 노트](../literature/notes/16%20Sewing%20Sequence%20Planning.md) (§2.1 [12]의 계획 단계 예시).
+- v3 [10] **[R23]** H. Park and S. Kim, “Development of an LLM-Based Multi-Agent System for Sewing Sequence Planning,” Clothing and Textiles Research Journal, Sep. 2026 (OnlineFirst). DOI: https://doi.org/10.1177/0887302X261487373 — 2026-12-09 OneDrive에서 출판 PDF 확보 · [원문·근거 노트](../literature/notes/16%20Sewing%20Sequence%20Planning.md). 최신 v6 일반본 [16]의 계획 단계 예시.
 - v3 [11] **[R14]** H.-C. Lin, “A Generative AI-Supported Flipped Classroom Model for Personalized Skill Training in Engineering Woodworking Education,” in Innovative Technologies and Learning (ICITL 2025), Lecture Notes in Computer Science, vol. 15914, Cham, Switzerland: Springer, pp. 366-376, 2026. DOI: https://doi.org/10.1007/978-3-031-98197-5_39 — 원문 미확보, [서지·초록](https://scholar.lib.ntnu.edu.tw/en/publications/a-generative-ai-supported-flipped-classroom-model-for-personalize/)만 확인 · [공개 초록 근거 노트](../literature/notes/11%20Generative%20AI-Supported.md) (§1.1 [10]의 수업 전 준비 예시).
 - v3 [12] **[R15]** H. Vartiainen and M. Tedre, “Using Artificial Intelligence in Craft Education: Crafting with Text-to-Image Generative Models,” Digital Creativity, vol. 34, no. 1, pp. 1-21, 2023. DOI: https://doi.org/10.1080/14626268.2023.2174557 — [로컬 PDF](../../references/Using%20artificial%20intelligence%20in%20craft%20education%20-%20crafting%20with%20text-to-image%20generative%20models.pdf) · [원문·근거 노트](../literature/notes/51%20Using%20artificial%20intelligence.md). 원고 [33].
 - v3 [13] **[R16]** D. Jung and S. Suh, “Enhancing Soft Skills through Generative AI in Sustainable Fashion Textile Design Education,” Sustainability, vol. 16, no. 16, Art. no. 6973, Aug. 2024. DOI: https://doi.org/10.3390/su16166973 — [로컬 PDF](../../references/Enhancing%20Soft%20Skills%20through%20Generative%20AI%20in%20Sustainable%20Fashion%20Textile%20Design%20Education.pdf) · [원문·근거 노트](../literature/notes/52%20Enhancing%20Soft%20Skills.md) (2026-12-07: 물리적 제작·수행 검사 없이 사후 자기보고만 있음; 2026-12-07 저자 결정으로 [인접]).
@@ -237,7 +237,7 @@ Vaswani 2017, Ho 2020, Lewis 2020, Liu 2023은 v3의 31건에 포함되지 않�
 
 - v3 29건의 로컬 파일을 위 각 항목에 연결했다. R09는 제목과 저자가 일치하는 LaTeX ZIP이며 DOI가 원고에 확인되지 않고 출판본과의 판본 차이는 미확인이다. `content/`·`figures/` 경로와 ZIP 실제 위치가 달라 그대로 PDF로 조판되지는 않는다.
 - **R14**: 전문 미확보. [Springer 공개 초록](https://link.springer.com/chapter/10.1007/978-3-031-98197-5_39)과 [저자 소속기관 기록](https://scholar.lib.ntnu.edu.tw/en/publications/a-generative-ai-supported-flipped-classroom-model-for-personalize/)을 확인했다. 표본 및 결과 등은 초록의 진술 범위로만 다루고 방법·비교 조건·수치·유지/전이의 본문 확인 전에는 검증 완료로 표시하지 않는다.
-- **R23**: 로컬 원문 없음. [출판사 서지·초록](https://journals.sagepub.com/doi/10.1177/0887302X261487373) 확인, 본문 접근 제한. 초록의 설명 이상의 세부 방법·결과는 확인 전이다.
+- **R23**: 2026-12-09 OneDrive에서 SAGE 출판 PDF 확보. 2, 5–6, 8–11, 13쪽 관련 본문·표·그림을 지면 확인했다. [원문·근거 노트](../literature/notes/16%20Sewing%20Sequence%20Planning.md).
 - **R29**: 로컬 원문 확보. 첫·마지막 페이지의 텍스트로 서지와 쪽수를 확인했으나 본문 및 인용 근거 검토는 남아 있다.
 - 교수 추천 A1–A6·B7–B12에 해당하는 파일을 확보했다. B8 파일은 arXiv:2601.12538v2; 파일 첫 페이지와 [arXiv v2의 제목](https://arxiv.org/abs/2601.12538)이 달라 버전별 서지를 유지하고 최종 인용 전 확인한다. B7은 arXiv:2412.10047v2다. 2026-12-07에 A6과 B7–B12의 근거 노트를 작성했다(각 항목 링크).
 - 동일한 A5 PDF 두 개 중 SHA-256 동일성을 확인한 뒤 `Is hands-on learning still necessary in the age of AI - A thematic review.pdf`를 사용자 허용에 따라 삭제하고 기존 노트가 참조하는 파일을 남겼다.
@@ -247,7 +247,7 @@ Vaswani 2017, Ho 2020, Lewis 2020, Liu 2023은 v3의 31건에 포함되지 않�
 
 ## 관리 및 확보 절차
 
-- 보유한 문헌의 본문 및 근거 지면을 순차적으로 확인한다. R14·R23은 사용자가 교내에서 원문을 확보하면 추가한다. R29의 관련 본문도 확인한다. 출판본·원고·프리프린트의 차이를 구분한다.
+- 보유한 문헌의 본문 및 근거 지면을 순차적으로 확인한다. R14 원문은 확보가 남아 있다. R23은 2026-12-09에 출판 PDF를 확보했다. R29의 관련 본문도 확인한다. 출판본·원고·프리프린트의 차이를 구분한다.
 - 본 목록을 유일한 문헌 등록부로 사용한다. 신규 문헌, 서지 수정, 추천·확보·검증 상태는 이 문서에만 기록한다. 연구별 근거는 `docs/literature/notes/`에 기록하고 안정적인 ID로 이 목록에 연결한다.
 - 강의자료 자체는 참고문헌으로 인용하지 않는다. 각 주장에 적합한 출판 원문을 확인한다.
 
