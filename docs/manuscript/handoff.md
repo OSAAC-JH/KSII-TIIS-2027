@@ -1,5 +1,9 @@
 # KSII-TIIS 2027 원고 이어쓰기 지시문
 
+## v7 §5.2 황동 CNC 가공 사례 · 2026-12-09
+
+[§5.2](S5-feedback-and-judgment.md)의 황동 사례 뒤에 Pye, Schön, Ingold를 연결한 세 문장을 추가했다. [Min 근거 노트](../literature/notes/09%20Algorithmic%20Waves.md)에 프로그램본 8·9·13쪽과 해석의 주체를 기록했다. 본문·표·캡션의 인용은 179개이며 참고문헌 65편의 첫 인용 순서는 유지된다.
+
 ## v7 §2의 Schön·Ingold 원전 및 §5.2 연결 · 2026-12-09
 
 - [v7 원고](../../TIIS_Craft_GenAI_Survey_Manuscript_v7.docx)의 [§2](S2-analytical-framework.md)에서 Schön [16]의 행위 중 성찰(68–69쪽)과 Ingold [17]의 버드나무 바구니(22–23쪽)를 Table 1 직전에 연결했다. [§5.2](S5-feedback-and-judgment.md)의 사례 출처는 황동 절삭 Min [9]과 갈대를 인쇄 격자에 엮은 Basket III의 Zoran [49]이다.
