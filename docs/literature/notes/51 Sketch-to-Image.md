@@ -34,7 +34,7 @@ Sittiphong Pornudomthap, Ronnagorn Rattanatamma, Patsorn Sangkloy. Chiang Mai Jo
 
 ## 본문 활용 및 연결
 
-이번 원고 [46], §§5.4, 6.2, 7.5. 공예 설계·제작의 핵심 근거로 인용했다.
+이전 장문판 [46], §§5.4, 6.2, 7.5. 공예 설계·제작의 핵심 근거로 인용했다.
 
 > A Thai textile study carried one generated motif through design refinement, yarn preparation and weaving to a finished dress.
 

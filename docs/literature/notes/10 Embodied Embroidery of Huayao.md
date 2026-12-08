@@ -34,7 +34,7 @@ University of the Arts London에 기탁된 ACM 학회 양식의 확장초록 전
 
 ## 본문 활용 및 연결
 
-이번 원고 [10], §§1.1, 5.2, 6.2, 7.2. 공예 설계·제작의 핵심 근거로 인용했다.
+이전 장문판 [10], §§1.1, 5.2, 6.2, 7.2. 공예 설계·제작의 핵심 근거로 인용했다.
 
 > Huayao embroiderers assessed generated motifs against local visual conventions and adjusted selected designs as they translated them into stitches.
 

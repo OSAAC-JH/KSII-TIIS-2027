@@ -34,7 +34,7 @@ arXiv:2403.10401v1 저자 원고. IROS 출판 서지와 구별. 2026-12-07 웹�
 
 ## 본문 활용 및 연결
 
-이번 원고 [37], §§4.5, 7.1. 이 절에서 비교하는 인접 연구로 인용했다.
+이전 장문판 [37], §§4.5, 7.1. 이 절에서 비교하는 인접 연구로 인용했다.
 
 > SculptDiff observes clay before and after each grasp because the gripper obscures the contact region. This sets a temporal limit on what the policy can sense during deformation.
 

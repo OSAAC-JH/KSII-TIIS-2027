@@ -34,7 +34,7 @@ KAIST 연구실 공개 ACM 학회 양식 전문. 2026-12-07 웹에서 원문 중
 
 ## 본문 활용 및 연결
 
-이번 원고 [17], §§4.1, 7.1. 이 절에서 비교하는 인접 연구로 인용했다.
+이전 장문판 [17], §§4.1, 7.1. 이 절에서 비교하는 인접 연구로 인용했다.
 
 > StitchFlow classifies crochet-hook movements and infers likely connections between stitches. Makers can edit the resulting record as they decide how to continue a piece.
 

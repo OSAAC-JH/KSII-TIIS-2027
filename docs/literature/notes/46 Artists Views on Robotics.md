@@ -34,7 +34,7 @@ Francesca Cocchella, Nilay Roy Choudhury, Eric Chen, Patrícia Alves-Oliveira. *
 
 ## 본문 활용 및 연결
 
-이번 원고 [41], §§5.3, 7.5–7.6 및 Fig. 4. 작가의 즉흥 대응과 로봇의 고정된 획 시퀀스를 구분하는 인접 연구다.
+이전 장문판 [41], §§5.3, 7.5–7.6 및 Fig. 4. 작가의 즉흥 대응과 로봇의 고정된 획 시퀀스를 구분하는 인접 연구다.
 
 > In a three-week painting study, artists improvised around a robot that replayed strokes prepared before each session. The artists’ responses document adaptation even though the robot’s sequence was fixed.
 

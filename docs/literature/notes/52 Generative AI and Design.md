@@ -34,7 +34,7 @@ Meijun Liu, Qiang Liu, Lisi You, Xiao Yu. Humanities and Social Sciences Communi
 
 ## 본문 활용 및 연결
 
-이번 원고 [47], §§5.4, 6.2, 7.2. 공예 설계·제작의 핵심 근거로 인용했다.
+이전 장문판 [47], §§5.4, 6.2, 7.2. 공예 설계·제작의 핵심 근거로 인용했다.
 
 > In a feather-painting workshop, participants screened generated motifs for boundaries they could divide into sections and matched those sections to available feathers.
 

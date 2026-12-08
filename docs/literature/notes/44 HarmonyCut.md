@@ -34,7 +34,7 @@ Huanchen Wang, Tianrun Qiu, Jiaping Li, Zhicong Lu, Yuxin Ma. *Proceedings of th
 
 ## 본문 활용 및 연결
 
-이번 원고 [39], §5.2. 공예 설계·제작의 핵심 근거로 인용했다.
+이전 장문판 [39], §5.2. 공예 설계·제작의 핵심 근거로 인용했다.
 
 > HarmonyCut let participants refine the composition and cultural meaning of a monochrome paper-cutting design. Its evaluation ended before cutting.
 

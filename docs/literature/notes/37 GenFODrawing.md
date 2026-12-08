@@ -34,7 +34,7 @@ Jiaye Leng, Hui Ye, Pengfei Xu, Miu-Ling Lam, Hongbo Fu. IEEE Transactions on Vi
 
 ## 본문 활용 및 연결
 
-이번 원고 [30], §§4.2, 6.1. 이 절에서 비교하는 인접 연구로 인용했다.
+이전 장문판 [30], §§4.2, 6.1. 이 절에서 비교하는 인접 연구로 인용했다.
 
 > Participants in the found-object drawing study reported greater control over composition with a dedicated tool. All twelve also used ChatGPT in the comparison condition.
 
