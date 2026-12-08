@@ -1,11 +1,12 @@
 # KSII-TIIS 2027 원고 이어쓰기 지시문
 
-## 다음 작업은 v9에서 시작
+## 다음 작업은 v10에서 시작
 
-> `claude/vibrant-hawking-l3nb7h` 브랜치의 최신 커밋에서 [v9 Word 원고](../../TIIS_Craft_GenAI_Survey_Manuscript_v9.docx)와 [절별 원고](../../README.md#start-or-resume-manuscript-work)를 열어 작업을 이어간다. 인용번호와 근거 노트는 [v9 대조표](reference-inventory.md#v9-word-원고-인용번호와-github-근거-노트)에서 확인한다.
+> `claude/vibrant-hawking-l3nb7h` 브랜치의 최신 커밋에서 [v10 Word 원고](../../TIIS_Craft_GenAI_Survey_Manuscript_v10.docx)와 [절별 원고](../../README.md#start-or-resume-manuscript-work)를 열어 작업을 이어간다. 인용번호와 근거 노트는 [v10 대조표](reference-inventory.md#v10-word-원고-인용번호와-github-근거-노트)에서 확인한다.
 
+- [§2.1](S2-analytical-framework.md#21-theoretical-foundations-of-craft-expertise)은 Sennett, Polanyi, Pye, Schön, Ingold의 논지를 세 문단으로 연결한다. [§2.2](S2-analytical-framework.md#22-analytical-framework-for-ai-assisted-craft)는 Figure 1과 Table 1을 포함한다. 물레 사례를 통해 Table 1이 제안하는 독립 수행 평가와 [Table 5](S6-performance-and-learning.md#table-5)에 보고된 보조 수행 관찰·과제 후 응답을 구분한다. Figure 1은 Word 3쪽, Table 1은 4쪽이다.
 - [초록](abstract-and-keywords.md)은 Table 5에서 확인한 평가 결과와 독립 수행·유지·전이의 근거 한계를 첫 두 문장에 제시한다. [서론](S1-introduction.md)은 상호 강화 제안을 미리 언급하던 문장 한 개를 덜어냈고 RQ1–RQ3의 문구를 유지했다.
-- [참고문헌](references.md)은 65건이며 Word와 번호·서지·링크가 일치한다. [1]은 NeurIPS 공식 링크에 인쇄본 5999–6009쪽을 추가했다. v9는 21쪽이며 본문·표·캡션의 인용은 179회, 참고문헌 링크는 68개다.
+- [참고문헌](references.md)은 65건이며 Word와 번호·서지·링크가 일치한다. [1]은 NeurIPS 공식 링크에 인쇄본 5999–6009쪽을 추가했다. v10은 21쪽이며 본문·표·캡션의 인용은 179회, 참고문헌 링크는 68개다.
 - [9], [26], [27], [35]는 SIGraDi 프로그램본으로 인용했다. 정식 논문집의 DOI나 쪽수를 확인하면 해당 항목을 갱신한다.
 
 ## v7 §5.2 황동 CNC 가공 사례 · 2026-12-09
@@ -42,7 +43,7 @@
 
 ## 문헌 노트 파일명과 v6 기준 · 2026-12-08
 
-- 2026-12-08 당시 일반본은 OneDrive의 `TIIS_Craft_GenAI_Survey_Manuscript_v6_revised.docx`였으며 참고문헌은 63편이다. 현재 원고와 절별 Markdown은 문서 첫머리의 v9 링크에서 확인한다.
+- 2026-12-08 당시 일반본은 OneDrive의 `TIIS_Craft_GenAI_Survey_Manuscript_v6_revised.docx`였으며 참고문헌은 63편이다. 현재 원고와 절별 Markdown은 문서 첫머리의 v10 링크에서 확인한다.
 - GitHub `docs/literature/notes/`의 기존 노트는 `06 Reshaping Craft Learning.md`처럼 v6 본문 인용번호 두 자리와 제목 일부를 사용한다. [이전 v6 번호를 포함한 대조표](reference-inventory.md#v7-word-원고-인용번호와-github-근거-노트)에서 ID와 링크를 확인한다. v6에 인용되지 않은 노트는 `Uncited`로 시작하며, 과거 판본에서 인용된 사실은 그대로 남는다. 2026-12-08에 누락되어 있던 18편을 OneDrive에서 추가하여 v6 참고문헌 63편의 근거 노트를 모두 연결했다.
 - 추후 첫 인용 순서가 바뀌면 노트 파일명과 저장소 안의 관련 링크, 대조표를 함께 갱신한다. OneDrive의 노트 파일명은 이 GitHub 정리와 별개이므로 기존 로컬 링크를 따른다.
 

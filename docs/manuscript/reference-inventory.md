@@ -12,13 +12,15 @@
 
 <a name="v7-word-원고-인용번호와-github-근거-노트"></a>
 
-### v9 Word 원고 인용번호와 GitHub 근거 노트
+<a name="v9-word-원고-인용번호와-github-근거-노트"></a>
 
-현재 [v9 Word 원고](../../TIIS_Craft_GenAI_Survey_Manuscript_v9.docx)와 [참고문헌](references.md)은 같은 65편을 첫 인용 순으로 수록한다. v7부터 v9까지 인용번호는 같다. 아래 표는 v9 번호와 문헌 ID를 GitHub 근거 노트에 연결한다. v6 형광펜본과 v5·장문판 번호는 이전 원고를 대조할 때 사용한다.
+### v10 Word 원고 인용번호와 GitHub 근거 노트
+
+현재 [v10 Word 원고](../../TIIS_Craft_GenAI_Survey_Manuscript_v10.docx)와 [참고문헌](references.md)은 같은 65편을 첫 인용 순으로 수록한다. v7부터 v10까지 인용번호는 같다. 아래 표는 v10 번호와 문헌 ID를 GitHub 근거 노트에 연결한다. v6 형광펜본과 v5·장문판 번호는 이전 원고를 대조할 때 사용한다.
 
 최초 인용 범위는 §1 [1]–[12], §2 [13]–[20], §3 [21]–[22], §4 [23]–[42], §5 [43]–[52], §6 [53]–[56], §7 [57]–[65]이다. §8은 앞서 인용한 문헌을 재사용한다.
 
-| v9 | v6 형광펜본 | v5·장문판 | 문헌 ID | GitHub 근거 노트 |
+| v10 | v6 형광펜본 | v5·장문판 | 문헌 ID | GitHub 근거 노트 |
 |---|---|---|---|---|
 | [1] | [1] | [1] | Vaswani 2017 | [근거 노트](../literature/notes/01%20Attention%20Is%20All%20You%20Need.md) · OneDrive PDF: `Attention Is All You Need.pdf` (공개 원문 PDF) |
 | [2] | [2] | [2] | Ho 2020 | [근거 노트](../literature/notes/02%20Denoising%20Diffusion.md) · OneDrive PDF: `Denoising Diffusion Probabilistic Models.pdf` (공개 원문 PDF) |
@@ -88,7 +90,9 @@
 
 <a name="v7-미인용-후보"></a>
 
-### v9 미인용 후보
+<a name="v9-미인용-후보"></a>
+
+### v10 미인용 후보
 
 - Pyakurel et al. (2023), *Cogcues: Shifting Perception through Interactive Projected Cues in Still Life Drawing*, DOI [10.1145/3591196.3593332](https://doi.org/10.1145/3591196.3593332). [근거 노트](../literature/notes/Uncited%20Cogcues.md). 규칙 기반 투사 단서 연구로 AI 사례 비교에서는 보류했다. OneDrive `references/`의 PDF 첫 페이지에서 제목·저자·DOI를 확인했다.
 
@@ -100,7 +104,7 @@
 
 ### v3 반영 작업본의 본문 인용번호 대조
 
-이 표는 2026-12-07의 45편 작업본 기록이다. 현재 서지는 위 v9 표와 [참고문헌](references.md)에 있다. 당시 최초 인용은 Section 1 [1]–[11], Section 2 [12], Section 3 [13]–[14], Section 4 [15]–[31], Section 5 [32]–[36], Section 6 [37]–[40], Section 7 [41]–[45] 순이다. R09 [31]의 세부 사례는 LaTeX 원고에서 확인했다. 출판사 공개 초록에서 저자·DOI·연구 개요를 대조했으며 출판본 전문 대조는 남아 있다.
+이 표는 2026-12-07의 45편 작업본 기록이다. 현재 서지는 위 v10 표와 [참고문헌](references.md)에 있다. 당시 최초 인용은 Section 1 [1]–[11], Section 2 [12], Section 3 [13]–[14], Section 4 [15]–[31], Section 5 [32]–[36], Section 6 [37]–[40], Section 7 [41]–[45] 순이다. R09 [31]의 세부 사례는 LaTeX 원고에서 확인했다. 출판사 공개 초록에서 저자·DOI·연구 개요를 대조했으며 출판본 전문 대조는 남아 있다.
 
 | 임시 번호 | 문헌 ID | 원문과 근거 |
 |---|---|---|

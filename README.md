@@ -9,7 +9,7 @@ The manuscript builds on the authors’ previous TIIS survey of generative AI an
 
 ## Start or resume manuscript work
 
-Start each new round of edits from the [v9 Word manuscript](TIIS_Craft_GenAI_Survey_Manuscript_v9.docx). The abstract, manuscript sections, and references are linked below.
+Start each new round of edits from the [v10 Word manuscript](TIIS_Craft_GenAI_Survey_Manuscript_v10.docx). The abstract, manuscript sections, and references are linked below.
 
 Work on `claude/vibrant-hawking-l3nb7h`. Read the [repository instructions](AGENTS.md) first. They identify the current writing workflow, local OneDrive materials, and rules for evidence, citations, figures, and GitHub updates.
 
@@ -18,8 +18,8 @@ Work on `claude/vibrant-hawking-l3nb7h`. Read the [repository instructions](AGEN
 | [Session handoff](docs/manuscript/handoff.md) | Copyable prompt, current progress, and next task |
 | [TIIS Word template guide](docs/manuscript/tiis-template-notes.md) | Submission layout, citation formatting, and items to verify with TIIS |
 | [Submission outline](docs/manuscript/submission-outline.md) | Planning outline and earlier decisions |
-| [Abstract and keywords](docs/manuscript/abstract-and-keywords.md) | v9 abstract and keywords |
-| [Section 1](docs/manuscript/S1-introduction.md), [Section 2 (Analytical Framework)](docs/manuscript/S2-analytical-framework.md), [Section 3 (Review Methodology, §3.1–3.3)](docs/manuscript/S3-review-methodology.md), and [Section 4 (Observation and Representation)](docs/manuscript/S4-observation-and-representation.md) | Research questions, framework, methods, and observation evidence |
+| [Abstract and keywords](docs/manuscript/abstract-and-keywords.md) | Abstract and keywords |
+| [Section 1](docs/manuscript/S1-introduction.md), [Section 2 (Analytical Framework, §2.1–2.2)](docs/manuscript/S2-analytical-framework.md), [Section 3 (Review Methodology, §3.1–3.3)](docs/manuscript/S3-review-methodology.md), and [Section 4 (Observation and Representation)](docs/manuscript/S4-observation-and-representation.md) | Research questions, framework, methods, and observation evidence |
 | [Section 5](docs/manuscript/S5-feedback-and-judgment.md), [Section 6](docs/manuscript/S6-performance-and-learning.md), [Section 7](docs/manuscript/S7-discussion.md), and [Section 8](docs/manuscript/S8-conclusion.md) | Guidance, learning evidence, discussion, and conclusion |
 | [References](docs/manuscript/references.md) | Numbered references in first-citation order |
 | [Reference inventory](docs/manuscript/reference-inventory.md) | Reference IDs, citation numbers, source access, and inclusion decisions |

@@ -1,6 +1,6 @@
 # 투고 원고 아웃라인 — 검토용 작업안
 
-계획 단계 기록이다. v9의 실제 절 구성은 [README의 본문 링크](../../README.md#start-or-resume-manuscript-work)에서 확인한다.
+계획 단계 기록이다. v10의 실제 절 구성은 [README의 본문 링크](../../README.md#start-or-resume-manuscript-work)에서 확인한다.
 
 당시 상태: 두 교수의 검토를 받은 `TIIS_Craft_GenAI_Proposal_Draft_v3.docx`의 목표와 RQ를 토대로, 기존 투고 아웃라인과 2026년 SIGraDi 추가 사례를 반영한 잠정 구성이다. 최종 코퍼스·검색 결과·결론은 미확정이다. 각 자료의 신원·확보·원문 근거는 [통합 문헌 목록](reference-inventory.md)에 둔다. 본 아웃라인은 참고문헌 번호를 확정하지 않는다.
 
