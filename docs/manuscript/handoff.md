@@ -1,5 +1,13 @@
 # KSII-TIIS 2027 원고 이어쓰기 지시문
 
+## 다음 작업은 v9에서 시작
+
+> `claude/vibrant-hawking-l3nb7h` 브랜치의 최신 커밋에서 [v9 Word 원고](../../TIIS_Craft_GenAI_Survey_Manuscript_v9.docx)와 [절별 원고](../../README.md#start-or-resume-manuscript-work)를 열어 작업을 이어간다. 인용번호와 근거 노트는 [v9 대조표](reference-inventory.md#v9-word-원고-인용번호와-github-근거-노트)에서 확인한다.
+
+- [초록](abstract-and-keywords.md)은 Table 5에서 확인한 평가 결과와 독립 수행·유지·전이의 근거 한계를 첫 두 문장에 제시한다. [서론](S1-introduction.md)은 상호 강화 제안을 미리 언급하던 문장 한 개를 덜어냈고 RQ1–RQ3의 문구를 유지했다.
+- [참고문헌](references.md)은 65건이며 Word와 번호·서지·링크가 일치한다. [1]은 NeurIPS 공식 링크에 인쇄본 5999–6009쪽을 추가했다. v9는 21쪽이며 본문·표·캡션의 인용은 179회, 참고문헌 링크는 68개다.
+- [9], [26], [27], [35]는 SIGraDi 프로그램본으로 인용했다. 정식 논문집의 DOI나 쪽수를 확인하면 해당 항목을 갱신한다.
+
 ## v7 §5.2 황동 CNC 가공 사례 · 2026-12-09
 
 [§5.2](S5-feedback-and-judgment.md)의 황동 사례 뒤에 Pye, Schön, Ingold를 연결한 세 문장을 추가했다. [Min 근거 노트](../literature/notes/09%20Algorithmic%20Waves.md)에 프로그램본 8·9·13쪽과 해석의 주체를 기록했다. 본문·표·캡션의 인용은 179개이며 참고문헌 65편의 첫 인용 순서는 유지된다.
@@ -34,17 +42,17 @@
 
 ## 문헌 노트 파일명과 v6 기준 · 2026-12-08
 
-- 2026-12-08 당시 일반본은 OneDrive의 `TIIS_Craft_GenAI_Survey_Manuscript_v6_revised.docx`였으며 참고문헌은 63편이다. 현재 원고와 절별 Markdown은 위의 v7 동기화 기록에서 확인한다.
+- 2026-12-08 당시 일반본은 OneDrive의 `TIIS_Craft_GenAI_Survey_Manuscript_v6_revised.docx`였으며 참고문헌은 63편이다. 현재 원고와 절별 Markdown은 문서 첫머리의 v9 링크에서 확인한다.
 - GitHub `docs/literature/notes/`의 기존 노트는 `06 Reshaping Craft Learning.md`처럼 v6 본문 인용번호 두 자리와 제목 일부를 사용한다. [이전 v6 번호를 포함한 대조표](reference-inventory.md#v7-word-원고-인용번호와-github-근거-노트)에서 ID와 링크를 확인한다. v6에 인용되지 않은 노트는 `Uncited`로 시작하며, 과거 판본에서 인용된 사실은 그대로 남는다. 2026-12-08에 누락되어 있던 18편을 OneDrive에서 추가하여 v6 참고문헌 63편의 근거 노트를 모두 연결했다.
 - 추후 첫 인용 순서가 바뀌면 노트 파일명과 저장소 안의 관련 링크, 대조표를 함께 갱신한다. OneDrive의 노트 파일명은 이 GitHub 정리와 별개이므로 기존 로컬 링크를 따른다.
 
-아래 인용 블록은 이전 판본의 작업 기록이다.
+아래 인용 블록과 이후의 작업 계획은 2026-12-07 판본의 기록이다.
 
 > KSII-TIIS-2027 서베이 원고를 이어서 작업해 줘. `OSAAC-JH/KSII-TIIS-2027`의 `claude/vibrant-hawking-l3nb7h` 최신 브랜치에서 `AGENTS.md`와 이 handoff를 읽어. v3 문헌 31편의 본문 인용 반영을 완료했으니 아래 저자 결정 대기 항목과 검색·선별 작업부터 이어가. 통합 문헌 목록의 근거 상태를 따르고, 초록은 TIIS 무인용 형식을 유지해.
 
-## 현재 원고 상태
+## 2026-12-07 원고 상태
 
-- 최신 인용 번호와 근거 범위는 아래 [완료 기록](#v3-문헌-인용-반영-및-검증-완료-2026-12-07)을 따른다. 과거 재작성 기록의 번호는 당시 기준이다.
+- 해당 판본의 인용 번호와 근거 범위는 아래 [완료 기록](#v3-문헌-인용-반영-및-검증-완료-2026-12-07)을 따른다. 과거 재작성 기록의 번호는 당시 기준이다.
 
 - 잠정 제목은 *Internet-Connected Generative AI for Human Making in Craft: A Critical Review of In-Process Feedback and Learning*이다. 세 연구 질문은 관찰·표현, 피드백·제작자 판단, 수행·학습이다.
 - [Introduction](S1-introduction.md)은 연구 동기와 세 RQ를 제시한다. [Analytical Framework](S2-analytical-framework.md)는 도입 문단과 2.1 제작 중 피드백과 정보 출처, 2.2 인터넷 연결의 기능, 2.3 Fig. 1 분석 틀로 마무리했다(2026-12-07). 각 소절은 해당 RQ로 끝난다.
@@ -62,7 +70,7 @@
 - 2026-12-06 OneDrive 재대조에서 R14 (woodworking flipped classroom)와 R23 (sewing sequence planning)의 원문은 아직 확인되지 않았다. Min [9]과 비교 후보 Hou는 SIGraDi 2026 학회 프로그램 원문을 확보했다. 두 문헌의 최종 DOI와 논문집 쪽수 확인이 남아 있다. 문헌별 결정과 원문 접근 상태는 [통합 문헌 목록](reference-inventory.md)에 둔다.
 - 제공된 [두 TIIS Word 양식](tiis-template-notes.md)은 확인했다. 안내문의 용지 크기와 DOCX의 실제 페이지 설정 차이는 제출 전에 해소한다.
 
-## 저자 결정 대기: 선별 담당 방식과 검색 기간 제한
+## 2026-12-07 선별 담당 방식과 검색 기간 논의
 
 두 항목은 검색을 실행하기 전에 저자가 정한다. 정한 뒤에는 아래 영문 초안 중 하나를 §3.2와 §3.3에 넣고, 이 절과 위 "Section 3에서 저자 결정이 남은 항목"의 (1)·(2)를 결정 내용으로 바꾼다. 진행 상태에 해당하므로 `AGENTS.md`가 아니라 이 문서에 둔다.
 
@@ -120,7 +128,7 @@
 - A안이나 B안을 고르면 실행 후 그릴 검색·선별 흐름도(S3.3)에 단계별 불일치 해소 과정을 표시할지 정한다.
 - 관련 미정 사항: §3.4 파일럿 뒤 전체 추출을 2인 독립으로 할지, 1인 추출 + 2인 확인으로 할지도 같은 방식으로 정해 두면 §3.4를 함께 마무리할 수 있다.
 
-## 새 세션에서 이어서 할 일
+## 2026-12-07 후속 작업 기록
 
 ### v3 문헌 인용 반영 및 검증 완료 (2026-12-07)
 
