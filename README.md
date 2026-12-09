@@ -9,7 +9,7 @@ The manuscript builds on the authors’ previous TIIS survey of generative AI an
 
 ## Start or resume manuscript work
 
-Start each new round of edits from the [v10 Word manuscript](TIIS_Craft_GenAI_Survey_Manuscript_v10.docx). The abstract, manuscript sections, and references are linked below.
+Start each new round of edits from the [v16 Word manuscript](TIIS_Craft_GenAI_Survey_Manuscript_v16.docx). The abstract, sections, and numbered references below match v16.
 
 Work on `claude/vibrant-hawking-l3nb7h`. Read the [repository instructions](AGENTS.md) first. They identify the current writing workflow, local OneDrive materials, and rules for evidence, citations, figures, and GitHub updates.
 
@@ -29,6 +29,6 @@ Work on `claude/vibrant-hawking-l3nb7h`. Read the [repository instructions](AGEN
 
 - **RQ1. Observation and representation.** What information about makers' actions, material states, and intentions do the systems capture, retrieve, or infer?
 - **RQ2. Feedback and judgment.** What evidence supports their guidance, and how are decisions to correct, preserve, or extend a variation distributed between the system and the maker?
-- **RQ3. Performance and learning.** What evidence is available for performance with assistance and for independent understanding, judgment, retention, or transfer?
+- **RQ3. Performance and learning.** What evidence is available for AI-assisted performance and the development of human craft expertise, including understanding, judgment, retention, and transfer?
 
 The [Section 2 figure](docs/manuscript/figures/craft-feedback-framework.svg) is the manuscript’s Fig. 1. The older diagram in `figures/` and documents in `proposal/` belong to the proposal. `data/` contains the seed DOI list and saved Crossref metadata. The manuscript’s source and citation status is maintained in the reference inventory.

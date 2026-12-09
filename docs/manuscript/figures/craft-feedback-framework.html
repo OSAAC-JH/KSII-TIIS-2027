@@ -6,82 +6,56 @@
   <title>AI support in physical craft</title>
   <style>
     body { margin: 0; background: #fff; color: #17202a; font-family: Arial, sans-serif; }
-    main { max-width: 1280px; margin: 0 auto; }
+    main { max-width: 864px; margin: 0 auto; }
     .frame { overflow-x: auto; }
-    svg { display: block; width: 100%; min-width: 1280px; height: auto; }
+    svg { display: block; width: 100%; min-width: 864px; height: auto; }
   </style>
 </head>
 <body>
 <main>
   <figure style="margin: 0;">
   <div class="frame">
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 432" role="img" aria-labelledby="craft-feedback-framework-title craft-feedback-framework-desc" font-family="Arial, sans-serif" fill="#17202a" id="craft-feedback-framework-root">
-      <title id="craft-feedback-framework-title">AI support in physical craft</title>
-      <desc id="craft-feedback-framework-desc">System guidance may use several evidence sources, while the maker also observes the work directly, acts on it, and contributes outcomes that can be evaluated.</desc>
-      <defs>
-      <style>
-      #craft-feedback-framework-root { color: #17202a; font-family: Arial, sans-serif; }</style>
-        <marker id="craft-feedback-framework-arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto">
-          <path d="M0 0 L8 4 L0 8 Z" fill="#475569"/>
-        </marker>
-        <marker id="craft-feedback-framework-arrow-blue" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto">
-          <path d="M0 0 L8 4 L0 8 Z" fill="#24538a"/>
-        </marker>
-      </defs>
-      <rect width="1280" height="432" fill="#fff"/>
-      <g font-size="23" font-weight="700">
-        <text x="32" y="36">RQ1  Evidence sources</text>
-        <text x="360" y="36">RQ2  Guidance and judgment</text>
-        <text x="992" y="36">RQ3  Evaluation</text>
-      </g>
-      <g fill="none" stroke="#475569" stroke-width="2.5" marker-end="url(#craft-feedback-framework-arrow)">
-        <path d="M292 148 H324 Q332 148 332 156 V192 Q332 200 340 200 H360"/>
-        <path d="M292 240 H360"/>
-        <path d="M292 332 H324 Q332 332 332 324 V288 Q332 280 340 280 H360"/>
-        <path d="M916 240 H992"/>
-      </g>
-      <g fill="none" stroke="#24538a" stroke-width="2.5" marker-end="url(#craft-feedback-framework-arrow-blue)">
-        <path d="M156 116 V88 Q156 80 164 80 H776 Q784 80 784 88 V172"/>
-        <path d="M600 240 H656"/>
-        <path d="M840 312 V396 Q840 404 832 404 H24 Q16 404 16 396 V156 Q16 148 24 148 H32" stroke="#475569" stroke-dasharray="7 5" marker-end="url(#craft-feedback-framework-arrow)"/>
-      </g>
-      <g font-size="18" font-weight="700" text-anchor="middle">
-        <rect x="372" y="52" width="204" height="20" fill="#fff"/>
-        <text x="474" y="68" fill="#24538a">DIRECT VIEW</text>
-        <rect x="368" y="376" width="272" height="20" fill="#fff"/>
-        <text x="504" y="392" fill="#475569">CHANGED STATE</text>
-      </g>
-      <g stroke="#64748b" stroke-width="1.5" fill="#f7f9fc">
-        <rect x="32" y="116" width="260" height="64" rx="6"/>
-        <rect x="32" y="208" width="260" height="64" rx="6"/>
-        <rect x="32" y="300" width="260" height="64" rx="6"/>
-        <rect x="360" y="172" width="240" height="140" rx="6"/>
-        <rect x="992" y="172" width="256" height="140" rx="6"/>
-      </g>
-      <rect x="656" y="172" width="260" height="140" rx="6" fill="#edf4fc" stroke="#24538a" stroke-width="2.5"/>
-      <g font-size="24" font-weight="700">
-        <text x="48" y="141">Current task</text>
-        <text x="48" y="233">Expert records</text>
-        <text x="48" y="325">Maker input</text>
-        <text x="376" y="208">System guidance</text>
-        <text x="672" y="208" fill="#24538a">Maker judgment</text>
-        <text x="1008" y="208">Evidence assessed</text>
-      </g>
-      <g font-size="20" fill="#394655">
-        <text x="48" y="166">Actions, material</text>
-        <text x="48" y="258">Video and notes</text>
-        <text x="48" y="350">Questions, intent</text>
-        <text x="376" y="240">Interpret inputs</text>
-        <text x="376" y="277">Remote access,</text>
-        <text x="376" y="300">if reported</text>
-        <text x="672" y="240">Read the variation</text>
-        <text x="672" y="272">Correct, preserve,</text>
-        <text x="672" y="295">or extend it</text>
-        <text x="1008" y="240">Assisted performance</text>
-        <text x="1008" y="267">Independent judgment</text>
-        <text x="1008" y="294">Retention, transfer</text>
-      </g>
-    </svg>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 864 320" role="img" aria-labelledby="craft-title craft-desc" font-family="Arial, sans-serif" fill="#17202a" id="craft-framework">
+  <title id="craft-title">How guidance enters craft decisions and how its effects could be tested</title>
+  <desc id="craft-desc">The upper row links information to action and assessment. A solid return arrow follows the changed workpiece. In the lower row, dashed arrows connect a maker’s recorded revision to later guidance and judgment on a new piece. These links require longitudinal testing.</desc>
+  <defs>
+    <marker id="solid-arrow" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L8 5 L0 10 Z" fill="#475569"/></marker>
+    <marker id="trial-arrow" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L8 5 L0 10 Z" fill="#24538a"/></marker>
+  </defs>
+  <rect width="864" height="320" fill="#ffffff"/>
+  <g fill="none" stroke="#475569" stroke-width="2" marker-end="url(#solid-arrow)">
+    <path d="M268 100 H303"/><path d="M560 100 H595"/>
+    <path d="M432 160 V176 Q432 180 428 180 H144 Q140 180 140 176 V160"/>
+  </g>
+  <g fill="none" stroke="#24538a" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#trial-arrow)">
+    <path d="M268 276 H303"/><path d="M560 276 H595"/>
+  </g>
+  <g font-size="19" font-weight="700">
+    <text x="12" y="30">RQ1  Observation</text><text x="304" y="30">RQ2  Judgment</text><text x="596" y="30">RQ3  Assessment</text>
+  </g>
+  <g stroke-width="1.6" fill="#f7f9fc" stroke="#64748b">
+    <rect x="12" y="44" width="256" height="116" rx="6"/><rect x="596" y="44" width="256" height="116" rx="6"/>
+    <rect x="304" y="44" width="256" height="116" rx="6" fill="#edf4fc" stroke="#24538a"/>
+  </g>
+  <g font-size="19" font-weight="700">
+    <text x="24" y="71">Evidence sources</text><text x="316" y="71" fill="#24538a">Maker’s decision</text><text x="608" y="71">What to assess</text>
+  </g>
+  <g font-size="17">
+    <text x="24" y="97">Workpiece and gesture</text><text x="24" y="122">Expert records</text><text x="24" y="146">Maker’s question or aim</text>
+    <text x="316" y="97">Local or remote advice</text><text x="316" y="122">Inspect the piece.</text><text x="316" y="146">Correct, keep, extend.</text>
+    <text x="608" y="97">Assisted performance</text><text x="608" y="122">Aided or unaided skill</text><text x="608" y="146">Retention and transfer</text>
+  </g>
+  <rect x="178" y="168" width="216" height="24" fill="#fff"/><text x="286" y="185" font-size="16" text-anchor="middle" fill="#394655">Changed workpiece</text>
+  <g font-size="19" fill="#24538a" font-weight="700"><text x="12" y="225">Across projects</text></g>
+  <text x="172" y="225" font-size="17" fill="#394655">Dashed arrows mark relationships to test over time.</text>
+  <g stroke="#7792ae" stroke-width="1.5" fill="#fff">
+    <rect x="12" y="240" width="256" height="72" rx="6"/><rect x="304" y="240" width="256" height="72" rx="6"/><rect x="596" y="240" width="256" height="72" rx="6"/>
+  </g>
+  <g font-size="19" font-weight="700">
+    <text x="24" y="268">Maker’s record</text><text x="316" y="268">Later system guidance</text><text x="608" y="268">Later maker judgment</text>
+  </g>
+  <g font-size="17"><text x="24" y="294">Revision and reason</text><text x="316" y="294">Does the advice improve?</text><text x="608" y="294">On an unfamiliar piece</text></g>
+</svg>
   </div>
   <figcaption>Fig. 1. Conceptual framework for reviewing AI support in physical craft.</figcaption>
   </figure>

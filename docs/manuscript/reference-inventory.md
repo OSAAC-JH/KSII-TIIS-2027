@@ -14,13 +14,17 @@
 
 <a name="v9-word-원고-인용번호와-github-근거-노트"></a>
 
-### v10 Word 원고 인용번호와 GitHub 근거 노트
+<a name="v10-word-원고-인용번호와-github-근거-노트"></a>
 
-현재 [v10 Word 원고](../../TIIS_Craft_GenAI_Survey_Manuscript_v10.docx)와 [참고문헌](references.md)은 같은 65편을 첫 인용 순으로 수록한다. v7부터 v10까지 인용번호는 같다. 아래 표는 v10 번호와 문헌 ID를 GitHub 근거 노트에 연결한다. v6 형광펜본과 v5·장문판 번호는 이전 원고를 대조할 때 사용한다.
+<a name="v14-word-원고-인용번호와-github-근거-노트"></a>
+
+### v15 Word 원고 인용번호와 GitHub 근거 노트
+
+제출된 [v16 Word 원고](../../TIIS_Craft_GenAI_Survey_Manuscript_v16.docx)와 [참고문헌](references.md)은 같은 65편을 첫 인용 순으로 수록한다. v15에서 v14의 [13]·[14]를 교환했으며 v16에서도 그 번호를 유지했다. 아래 표는 v16 번호와 문헌 ID를 GitHub 근거 노트에 연결한다. v6 형광펜본과 v5·장문판 번호는 이전 원고를 대조할 때 사용한다.
 
 최초 인용 범위는 §1 [1]–[12], §2 [13]–[20], §3 [21]–[22], §4 [23]–[42], §5 [43]–[52], §6 [53]–[56], §7 [57]–[65]이다. §8은 앞서 인용한 문헌을 재사용한다.
 
-| v10 | v6 형광펜본 | v5·장문판 | 문헌 ID | GitHub 근거 노트 |
+| v15 | v6 형광펜본 | v5·장문판 | 문헌 ID | GitHub 근거 노트 |
 |---|---|---|---|---|
 | [1] | [1] | [1] | Vaswani 2017 | [근거 노트](../literature/notes/01%20Attention%20Is%20All%20You%20Need.md) · OneDrive PDF: `Attention Is All You Need.pdf` (공개 원문 PDF) |
 | [2] | [2] | [2] | Ho 2020 | [근거 노트](../literature/notes/02%20Denoising%20Diffusion.md) · OneDrive PDF: `Denoising Diffusion Probabilistic Models.pdf` (공개 원문 PDF) |
@@ -34,8 +38,8 @@
 | [10] | [10] | [10] | Bryan-Kinns et al. 2026 (화야오 자수) | [근거 노트](../literature/notes/10%20Embodied%20Embroidery%20of%20Huayao.md) · OneDrive PDF: `Preliminary Explorations of Generative AI and the Embodied Embroidery of Huayao.pdf` (공개 원문 PDF) |
 | [11] | [11] | [11] | R14 | [근거 노트](../literature/notes/11%20Generative%20AI-Supported.md) |
 | [12] | [12] | [12] | R27 | [근거 노트](../literature/notes/12%20Learning%20Versus%20Performance.md) |
-| [13] | [13] | — | Sennett 2008 | [근거 노트](../literature/notes/13%20The%20Craftsman.md) · OneDrive PDF: `The Craftsman - Sennett - Prologue excerpt.pdf` (서문 등을 포함한 스캔 발췌본(49 PDF쪽; 전문 아님)) |
-| [14] | [14] | — | Polanyi 1966 | [근거 노트](../literature/notes/14%20The%20Tacit%20Dimension.md) · OneDrive PDF: `The Tacit Dimension - Polanyi - chapter excerpt - course scan.pdf` (제1장 발췌 스캔(23 PDF쪽; Peter Smith 표기, 판본 추가 확인)) |
+| [13] | [14] | — | Polanyi 1966 / 1983 재판 | [근거 노트](../literature/notes/14%20The%20Tacit%20Dimension.md) · OneDrive PDF: `The Tacit Dimension - Polanyi - chapter excerpt - course scan.pdf` (제1장 발췌 스캔(23 PDF쪽; Peter Smith 1983 재판)) |
+| [14] | [13] | — | Sennett 2008 | [근거 노트](../literature/notes/13%20The%20Craftsman.md) · OneDrive PDF: `The Craftsman - Sennett - Prologue excerpt.pdf` (서문 등을 포함한 스캔 발췌본(49 PDF쪽; 전문 아님)) |
 | [15] | [15] | — | Pye 1968 / 1995 개정판 | [근거 노트](../literature/notes/15%20The%20Nature%20and%20Art%20of%20Workmanship.md) · OneDrive PDF: `The Nature and Art of Workmanship - Pye - 1995 revised edition.pdf` (1995년 개정판 스캔(144 PDF쪽)) |
 | [16] | — | — | Schön 1983 | [근거 노트](../literature/notes/16%20The%20Reflective%20Practitioner.md) · OneDrive PDF: `Schön - The Reflective Practitioner - How Professionals Think in Action.pdf` |
 | [17] | — | — | Ingold 2013 | [근거 노트](../literature/notes/17%20Making.md) · OneDrive PDF: `Ingold - Making - Anthropology Archaeology Art and Architecture.pdf` |
@@ -95,6 +99,41 @@
 ### v10 미인용 후보
 
 - Pyakurel et al. (2023), *Cogcues: Shifting Perception through Interactive Projected Cues in Still Life Drawing*, DOI [10.1145/3591196.3593332](https://doi.org/10.1145/3591196.3593332). [근거 노트](../literature/notes/Uncited%20Cogcues.md). 규칙 기반 투사 단서 연구로 AI 사례 비교에서는 보류했다. OneDrive `references/`의 PDF 첫 페이지에서 제목·저자·DOI를 확인했다.
+
+<a id="v12의-문헌-구성과-근거-역할"></a>
+
+<a id="v13의-문헌-구성과-근거-역할"></a>
+
+<a id="v14의-문헌-구성과-근거-역할"></a>
+
+## v15의 문헌 구성과 근거 역할
+
+[§3.2](S3-review-methodology.md)의 65편을 첫 인용번호로 대조했다. 같은 추천이 여러 경로에 있으면 초기 목록을 우선하고, SIGraDi는 따로 셌다. 최초 시드 목록은 [DOI 30건](../../data/seed_dois.txt)다. R28(SWiM)은 초기 30편에 있으나 최종 서지에 들지 않았다. 시드의 최초 발견 검색식과 총 반환 건수는 기록되지 않았다. R12는 Crossref에서 확인되지 않아 J-STAGE 출판본과 대조했다.
+
+| 경로 | 편수 | v15 인용번호 |
+|---|---:|---|
+| 초기 DOI 30편에서 인용한 문헌 | 29 | 5, 6, 7, 8, 11, 12, 18, 19, 22, 25, 28, 29, 30, 31, 32, 33, 34, 36, 38, 39, 41, 45, 48, 49, 50, 53, 54, 55, 57 |
+| 초기 목록과 겹치지 않는 A·B 추천 문헌 | 4 | 56, 59, 60, 61 |
+| SIGraDi 프로그램에서 확인한 추천 문헌 | 4 | 9, 26, 27, 35 |
+| 12월 7일 웹 탐색 후보 12편 중 인용 문헌 | 11 | 10, 20, 23, 24, 37, 42, 44, 46, 47, 51, 52 |
+| 그 밖의 자료 | 17 | 1, 2, 3, 4, 13, 14, 15, 16, 17, 21, 40, 43, 58, 62, 63, 64, 65 |
+
+도자 디자인 교육 [43]은 예비 문헌 목록을 확장하면서 추가한 Kang 등의 연구다(v3 제안서 문헌 31번). 드로잉 로봇 [63]은 관찰한 작업면이 다음 동작에 반영되는 사례를 비교하며 Goldsmiths 기관 저장소의 저자 원고로 확인했다. 아래 15편은 집필 과정에서 이론·기술·리뷰 방법을 설명하기 위해 선택했다.
+
+- 당시 60편에 포함된 배경 문헌 10편은 생성형 AI 기초 연구 [1]–[4], SANRA [21], 기술 교재 및 장 [40]·[64], 창작 이론 [58], ReAct [62], 제조 디지털 트윈 표준 [65]이다. 최초 검색어나 최초 발견 URL은 각 자료에서 확인되는 범위로 한정한다.
+- 나중에 추가한 5편은 모두 §2.1 이론서다. 2026-12-08에 Sennett·Polanyi·Pye [13]–[15]를 추가해 60편에서 63편이 됐고, 2026-12-09에 Schön·Ingold [16]–[17]를 더해 65편이 됐다. v5·v6 일반본·v7의 Word 참고문헌과 날짜별 이어쓰기 기록을 대조했다.
+
+12월 8일 점검은 당시 60편 중 출발점 3편과 각 차수 5편씩을 다시 찾았다. 12편은 DOI가 일치하고 [49]는 동일 저작의 다른 판본이었다. 확인된 새 후보 가운데 최종 65편에 추가된 문헌은 0편이다. 원 기록은 OneDrive `docs/literature/searches/2026-12-08/`의 `browser-search-verification.md`와 `citation-search-pilot.md`에 있다.
+
+완성된 원고에서 각 자료가 실제로 뒷받침하는 판단을 기준으로 Table 3의 주된 역할 하나를 배정했다. 이 집계는 v12 개정 때 수행했다. 초기 선별 당시의 독립 코딩 결과로 해석하지 않는다.
+
+| Table 3의 주된 역할 | 편수 | v15 인용번호 |
+|---|---:|---|
+| 핵심 공예 연구 | 17 | 6, 7, 8, 9, 10, 11, 18, 32, 33, 34, 38, 41, 43, 44, 50, 51, 52 |
+| 인접 연구 | 23 | 19, 20, 23, 24, 25, 26, 27, 28, 29, 30, 35, 36, 37, 39, 42, 45, 46, 47, 49, 53, 54, 56, 63 |
+| 배경·방법 | 25 | 1, 2, 3, 4, 5, 12, 13, 14, 15, 16, 17, 21, 22, 31, 40, 48, 55, 57, 58, 59, 60, 61, 62, 64, 65 |
+
+설계·계획만 평가해도 명시된 인간 공예 과업과 판단을 다룬 [18], [32], [38], [43], [44]는 핵심에 포함했다. [36], [39]는 본문에서 패턴·모델의 기술적 성능 비교로, [53], [54]는 공예 교사교육의 이미지 탐색과 가상 의복 과정의 비교로 쓰였다. [11]은 출판 초록에서 확인한 수업 맥락에 한정했다. 두 공간 벤치마크 [60], [61]은 §7.3에서 모델 해석의 한계를 설명하는 기술 배경이다.
 
 ## 본문 인용번호와 서지 관리
 

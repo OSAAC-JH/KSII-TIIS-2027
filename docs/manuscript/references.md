@@ -50,23 +50,23 @@
 
 <a name="ref-13"></a>
 
-\[13\] R. Sennett, *The Craftsman*, New Haven, CT, USA: Yale University Press, 2008, prologue, p. 9. \[Online\]. Available: [https://catalog.freelibrary.org/Record/1637336](https://catalog.freelibrary.org/Record/1637336).
+\[13\] M. Polanyi, *The Tacit Dimension*, Gloucester, MA, USA: Peter Smith, 1983. First published 1966. \[Online\]. Available: [https://catalog.freelibrary.org/Record/27057/Description](https://catalog.freelibrary.org/Record/27057/Description).
 
 <a name="ref-14"></a>
 
-\[14\] M. Polanyi, *The Tacit Dimension*, Garden City, NY, USA: Doubleday, 1966, ch. 1, pp. 12–13. \[Online\]. Available: [https://casbs.stanford.edu/tacit-dimension](https://casbs.stanford.edu/tacit-dimension).
+\[14\] R. Sennett, *The Craftsman*, New Haven, CT, USA: Yale University Press, 2008. \[Online\]. Available: [https://catalog.freelibrary.org/Record/1637336](https://catalog.freelibrary.org/Record/1637336).
 
 <a name="ref-15"></a>
 
-\[15\] D. Pye, *The Nature and Art of Workmanship*, rev. ed. London, UK: The Herbert Press, 1995, ch. 2, p. 20. First published 1968. \[Online\]. Available: [https://www.jonkolko.com/pdf/phd/pye\_workmanship.pdf](https://www.jonkolko.com/pdf/phd/pye_workmanship.pdf).
+\[15\] D. Pye, *The Nature and Art of Workmanship*, rev. ed. London, UK: The Herbert Press, 1995. First published 1968. \[Online\]. Available: [https://www.jonkolko.com/pdf/phd/pye\_workmanship.pdf](https://www.jonkolko.com/pdf/phd/pye_workmanship.pdf).
 
 <a name="ref-16"></a>
 
-\[16\] D. A. Schön, *The Reflective Practitioner: How Professionals Think in Action*, New York, NY, USA: Basic Books, 1983, ch. 2, pp. 68–69. \[Online\]. Available: [https://books.google.com/books?id=oYNHAAAAMAAJ](https://books.google.com/books?id=oYNHAAAAMAAJ).
+\[16\] D. A. Schön, *The Reflective Practitioner: How Professionals Think in Action*, New York, NY, USA: Basic Books, 1983. \[Online\]. Available: [https://books.google.com/books?id=oYNHAAAAMAAJ](https://books.google.com/books?id=oYNHAAAAMAAJ).
 
 <a name="ref-17"></a>
 
-\[17\] T. Ingold, *Making: Anthropology, Archaeology, Art and Architecture*, Abingdon, UK: Routledge, 2013, ch. 2, pp. 22–23. \[Online\]. Available: [https://www.routledge.com/p/book/9780415567237](https://www.routledge.com/p/book/9780415567237). [Article (CrossRef Link)](https://doi.org/10.4324/9780203559055).
+\[17\] T. Ingold, *Making: Anthropology, Archaeology, Art and Architecture*, Abingdon, UK: Routledge, 2013. \[Online\]. Available: [https://www.routledge.com/p/book/9780415567237](https://www.routledge.com/p/book/9780415567237). [Article (CrossRef Link)](https://doi.org/10.4324/9780203559055).
 
 <a name="ref-18"></a>
 
